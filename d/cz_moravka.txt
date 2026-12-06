@@ -1,0 +1,15 @@
+@cz_moravka|49.4|18.4|cz|Morávka
+Pension pod lípou|mh||13||||1py|1d9|o
+Horský hotel Ondráš|h||||||1wp|16y|o
+Hotel Javor|h||||||1ua|1b8|o
+Hotel Řeka|h||||||1uw|1bo|o
+Pension Jízdárna|h||||||1kb|zd|o
+Penzion Jízdárna|mh||||||1kc|ze|o
+Penzion Zátiší|mh||||||1ud|12m|o
+Penzion u přehrady|h||||||1fb|11y|o
+Rekreační středisko Paskov|h||||||1ka|109|o
+Residence Ropička|mh|||374|73904||1no|182|o
+Rodinný turistický hotel Säntis|h||||||1vy|11k|o
+U kata|mh||||||1uz|1bi|o
+Ubytování Partizán|mh||||||1h0|zk|o
+A&B Bungalovy|ch||||||1ij|z3|mo

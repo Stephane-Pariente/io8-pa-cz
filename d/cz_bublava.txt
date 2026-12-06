@@ -1,0 +1,19 @@
+@cz_bublava|50.2|12.4|cz|Bublava
+Bedřiška|mh||5||||11x|sj|o
+Apartmany Bublava 817|mh||||||1d7|s5|o
+Maria|mh||||||1bn|t6|o
+Pension Krista|mh||||||za|vd|o
+Penzion Bublava|mh||||||1bz|v6|o
+Penzion apartmán Hajdy|mo||||||w0|xj|o
+Penzion u Krtka|mh||||||yp|ue|o
+U Kina|mh||||||105|vb|o
+V Horách|mh|||Havlíčkova 8/2|35801||zy|v4|o
+appartmány Javor|mh|||810|35801||1cy|sy|o
+Apartmány Bublava|ap||2|823|35801||1c0|tn|mo
+Apartmán Rybná|ap||||||z2|vx|mo
+Apartmány Ski|ap||||||11i|tn|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1e1|13e|mo
+Chalet Sofia|ch|||ev.36|35801||1e0|te|mo
+Penzion Matylda|ch||||||151|tx|mo
+Rezidence Cedrinum|ch|||ev.162|35801||1e2|tk|mo
+U Sofia|ch||||||1dz|tf|mo

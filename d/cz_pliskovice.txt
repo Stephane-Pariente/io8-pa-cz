@@ -1,0 +1,14 @@
+@cz_pliskovice|49.4|13.9|cz|Plíškovice
+Guesthouse & Cafe Pliskovice|mh|||27|39804||w9|x3|o
+Hotel Orlik|h|||Vystrkov 179|26272||14v|1yc|o
+Hotel Orlík - Dvojdomek|h||||||14a|1u4|o
+Hotel Orlík - Garni|h||||||14k|1xm|o
+Hotel Orlík - Studio|h||||||14j|1xc|o
+Hotel Orlík - Vila 10|h||||||14e|1zd|o
+Hotel Orlík - Vila 11|h||||||14c|1zr|o
+Hotel Orlík - Vila 12|h||||||147|1z4|o
+Hotel Orlík - Vila 13|h||||||13v|1za|o
+Hotel Orlík - Vila 14|h||||||13p|1z3|o
+Hotel Orlík - Vila 15|h||||||13w|1yv|o
+Hotel Orlík - Vila 8|h||||||13n|1yu|o
+Hotel Orlík - Vila 9|h||||||14i|1z3|o

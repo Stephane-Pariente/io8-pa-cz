@@ -1,0 +1,17 @@
+@cz_cernavposumavi|48.5|13.9|cz|Černá v Pošumaví
+Ubytování Štěrbová|mh||3|1|38223||1us|1ny|o
+EA Hotel Lipno|h||||||1o0|1cw|o
+Hotel Jestřábí|h|||ev.551|38226||1r7|1fk|o
+Hotel Racek|h||||||1th|1jl|o
+Hotel Resort Relax|h|4|||||1iu|1d8|o
+Lipno Wave|mh||||||1us|1nu|o
+Pension Antoníček|mh||||38223||1uf|1n9|o
+Pension Calla|mh||||||1j7|1cg|o
+Penzion Augsten|mh||||||1uo|1n6|o
+Penzion Maják|mh||||||1iu|1cs|o
+Penzion Narozi|mh||||||1uh|1n0|o
+Penzion Sen|mh||||||1u6|1mv|o
+Penzion Slunce|mh|||530|38223||1ui|1ni|o
+Villa bohemia|mh||||||1u3|1mg|o
+Apartmán U AKVARISTY|ap||||||1uw|1o9|mo
+Apartmán u Vrbů|ap|||24|38223||1ux|1ni|mo

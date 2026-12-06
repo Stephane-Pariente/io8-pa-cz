@@ -1,0 +1,7 @@
+@cz_stozec|48.7|13.6|cz|Stožec
+Hotel Nové Údolí|h|||69|38444||101|1i9|o
+Pension Pstruh|mh||||||184|1ou|o
+U Mauritzů|h|4||Stožec 42|||18e|1rh|o
+U Čiháků|mh||||||181|1qs|o
+Černy Kríž|mh||||||18x|20b|o
+Černý Kříž 73|ch|||73|38444||18c|204|mo

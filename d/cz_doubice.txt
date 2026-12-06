@@ -1,0 +1,6 @@
+@cz_doubice|50.7|14.3|cz|Doubice
+Hotel Jef|h||40||||1gy|18v|o
+Doubická salaš|mh|||Doubice 207|40747||1fy|16w|o
+Doubické Chalupy|mh|||215|40747||1gb|18g|o
+Hubertus|mh|||163|40747||1gt|18k|o
+Stará Hospoda|mh|||ev.172;172|40747||1gi|17r|o

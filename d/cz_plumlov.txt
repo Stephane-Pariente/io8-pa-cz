@@ -1,0 +1,17 @@
+@cz_plumlov|49.2|16.8|cz|Plumlov
+Statek u kapličky|mh||5||||1kj|2us|o
+Alberta|h||||||223|2a7|o
+Avion|h||||||23m|2fn|o
+Fiesta|mh||||||22x|2em|o
+Grand|h||||||230|2dw|o
+Hotel Zlechov|h|||Zlechov 342|79803||223|1rq|o
+Motorest Podkova|mo||||||1ko|2d7|o
+Na Pinduli|mh||||||11t|2ta|o
+Pension Na Splávku|mh||||||22b|222|o
+Pension V Centru|h||||||23j|2f0|o
+Pension na Trávníku **|mh||||||20z|1ii|o
+Pension u Kláštera|ah||||||23a|1on|o
+Penzion Plumlov|ah|||Hlavní náměstí 281|79803||228|1ng|o
+Penzion U Paroháče|h||||||22s|2fq|o
+Penzion Ve mlýně|mh||||||218|1nj|o
+Ubytování Okleštěk|ah||||||1oa|2lw|o

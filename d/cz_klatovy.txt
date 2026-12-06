@@ -1,0 +1,11 @@
+@cz_klatovy|49.2|13.1|cz|Klatovy
+Country Saloon|h||9|Beňovy 8|33901||1h0|18z|o
+Beránek|h||||||1j6|1hx|o
+Hotel Ennius|h||||||1if|1hj|o
+Hotel Karafiát|h||||||1fb|1is|o
+Klatovský Dvůr|mh||||||1hv|1ec|o
+Pension Kalista|mh|||32|||zb|1kl|o
+Rozvoj|h||||||1ii|1kd|o
+Sport|h|||Domažlická 609/III|33901||1ht|1da|o
+Statek česká lípa|h||||||1lj|28t|o
+U Parku|mh||||||1gu|1ic|o

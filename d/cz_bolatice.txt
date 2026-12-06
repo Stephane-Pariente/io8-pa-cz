@@ -1,0 +1,6 @@
+@cz_bolatice|49.8|17.9|cz|Bolatice
+Hotel Buly Aréna|h||||||10z|101|o
+Penzion Bolatice|mh|||Ke Koupališti 630/21|74723||17t|1db|o
+Penzion a restaurace U Fontány|mh||||||15m|1an|o
+Ubytování na Albertovci|mh||||||19s|19b|o
+Královna|ch||||||1if|1il|mo

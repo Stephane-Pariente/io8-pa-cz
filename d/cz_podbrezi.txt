@@ -1,0 +1,6 @@
+@cz_podbrezi|50.1|16.0|cz|Podbřezí
+Motel Skalka|mo||10|100|51803||17u|1mq|o
+Jordánek|h||||||1c0|sl|o
+Orchidea|mh||||||1ae|w6|o
+Podloubí|mh||||||1a3|vp|o
+U Zámku|mh||||||1a4|vz|o

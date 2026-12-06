@@ -1,0 +1,16 @@
+@cz_ceskalipa|50.5|14.3|cz|Česká Lípa
+Adéla|ah|||Děčínská 1414/10|47001||1g1|1r5|o
+Aldek|h|3||Jiráskova 718/6|47001||1g2|1ua|o
+Galaxy Apartaments|mh||||||1fh|1uk|o
+Hotel Merkur|h|||Kozákova 444/22|47001||1e6|1sk|o
+Hotel Morris Česká Lípa|h|4||náměstí T. G. Masaryka 132/11|47001||1fr|1ts|o
+Hotel Olympia|h|3||Bulharská 853/4|47001||1dy|1tk|o
+Kahan|h||||||1jn|1ti|o
+Minipenzion Heger|mh|||Tržní 162/4|47001||1fr|1tg|o
+Na Kopečku|mh|||5. května 1403/72|47001||1b5|1u3|o
+Penzion Monika|mh|||Jiráskova 636/31|47001||1fn|1ut|o
+Restaurant "Čapkárna"|h||||||1i3|15g|o
+U Madony café & rodinný penzion|mh||||||1fr|1tv|o
+U Palounků|mh|3||Svárovská 2993|47001||1dh|1u0|o
+Ubytovna DiANA|mh|||Jiráskova 709/22|47001||1fx|1um|o
+Vila Morris|h||||||1fk|1to|o

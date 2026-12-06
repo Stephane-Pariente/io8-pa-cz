@@ -1,0 +1,14 @@
+@cz_namestnadoslavou|49.0|15.9|cz|Náměšť nad Oslavou
+Cett|h||25|Podhradí 127|||1mh|20e|o
+chata Velkopolský mlýn|ah||10||||1h4|1zw|o
+Chata Rodinka|mh||||||11c|1q5|o
+Dalešický pivovar|h|3|||||10f|1e2|o
+Hotel Zámek Valeč|h|4|||||14z|11s|o
+Na statku|h||||||1mw|21w|o
+Penzion Hájenka|ah||||||1bk|1gn|o
+Penzion Nad Hájkem|mh|||Nad Tratí 959|67571||1kh|1yr|o
+Penzion Nautilus|h|||Vícenický žleb 25|||1k0|1wh|o
+Penzion U Hostince|mh||||||115|1sn|o
+Ubytovna Koněšín|ah||||||1g7|13o|o
+Zámecký penzion|mh||||||1ly|21b|o
+Chalet (nom non renseigné)|ch||||||1zd|11o|mo

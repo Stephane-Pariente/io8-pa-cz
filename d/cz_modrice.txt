@@ -1,0 +1,9 @@
+@cz_modrice|49.0|16.5|cz|Modřice
+Hotel Lion|h||26|Havlíčkova 1016|66442||ys|u8|o
+Aben & Hana penzion|mh|||náměstí Svobody 79|66442||zk|wm|o
+Bobrava|mo|||Brněnská 536|664 42||tr|s1|o
+Fino club|h||||||yp|tw|o
+Gregor|h|||náměstí Svobody 6|66442||zd|vw|o
+Hotel U Kostela|h|||Benešova 166|66442||zo|vd|o
+Motel Bobrava|mo||||||td|s6|o
+Maison d'hôtes (nom non renseigné)|mh||||||zi|wp|mo

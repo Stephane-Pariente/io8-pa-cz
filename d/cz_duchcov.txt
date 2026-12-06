@@ -1,0 +1,3 @@
+@cz_duchcov|50.5|13.6|cz|Duchcov
+Hotel Casanova|h||||||sh|16g|o
+Motel Sport|mo||||||v0|166|o

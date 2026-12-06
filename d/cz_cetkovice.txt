@@ -1,0 +1,12 @@
+@cz_cetkovice|49.4|16.5|cz|Cetkovice
+Alster|h|3|||||1su|1na|o
+Borotín 130|mh||||||1fl|1be|o
+Eden|mh||||||1tg|1d0|o
+Hotel Morava|h||||||1sg|1ms|o
+PadmaFarma|mh||||||1tq|148|o
+Penzion "43"|mh||||||150|1n1|o
+Penzion Hanácká Krčma|mh||||||1qx|1ye|o
+U apoštola|h||||||1sq|1m9|o
+Ubytování|mo||||||1mq|1ei|o
+Maison d'hôtes (nom non renseigné)|mh|||Pohorská 229|67938||1d8|1r7|mo
+Penzion U Kocoura|ap||||||1hy|185|mo

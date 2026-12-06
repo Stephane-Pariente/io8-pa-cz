@@ -1,0 +1,11 @@
+@cz_ostruzna|50.0|16.9|cz|Ostružná
+La Baita|mh||6||||1bm|14b|o
+Chaloupka na splavu|mh|||170|||1ag|11y|o
+Hotel Ostružná|h|||103|78825||1fh|15w|o
+Hotel Park|h||||||1fo|170|o
+Na mlýně|mh||||||1fe|16c|o
+Penzion Anežka|mh|||127|||1fb|16q|o
+Penzion Ostružník|mh||||||1g2|14w|o
+Penzion pod Šerákem|mh||||||1fk|172|o
+Rodinný penzion Skiland|mh|||102|78825||1fj|15t|o
+Sokolenka|mh||||||1ft|157|o

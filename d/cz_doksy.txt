@@ -1,0 +1,7 @@
+@cz_doksy|50.4|14.5|cz|Doksy
+Hotel Grand|h|3|38|Tyršovo náměstí 434|47201||1al|16u|o
+Bellevue|h||||||1b6|16m|o
+Pension Pegas|h||||||1ai|182|o
+Restaurace a Hotel HELLER|h||||||1a1|16z|o
+Recreační areál Poslův Mlýn|ch||||||17d|1ai|mo
+U Leknínu|ap||||||1ck|1hh|mo

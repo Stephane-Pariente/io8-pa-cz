@@ -1,0 +1,9 @@
+@cz_zdiby|50.0|14.3|cz|Zdiby
+Frýdl|h||||||19g|1ex|o
+Golem|h||||||1b1|1eu|o
+Hostel Herzog|ah|||Průběžná 13|25066||1af|154|o
+Penzion Iva|mh||||||149|15s|o
+Penzion Marek|mh||||||1b5|15v|o
+U Sparťana|mh||||||144|15s|o
+Hôtel (nom non renseigné)|h||||||1ce|15w|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1hm|1hs|mo

@@ -1,0 +1,6 @@
+@cz_ripec|49.1|14.6|cz|Řípec
+Hotel Sloup|h|||Řípec 122|39201||zp|xu|o
+penzion Nikola|mh||||||18x|wi|o
+penzion Ve Mlejně|mh||||||zm|uv|o
+Apartmán Soběslav|ap||||||18k|wq|mo
+Apartmán na náměstí|ap||||||18d|xh|mo

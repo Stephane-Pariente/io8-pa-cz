@@ -1,0 +1,21 @@
+@cz_milovy|49.5|15.8|cz|Milovy
+OREA resort Devět skal|h|4|133||||1ao|28g|o
+Farma U Vojtků|mh||3||||1fb|20r|o
+Chalupa Křižánky|mh||||||1eh|22w|o
+Chalupa na Kyšperce|mh||||||1g8|1zz|o
+Chata VHS Brno|mh||||||168|29g|o
+Chata u řeky Svratky|mh||||||1gw|20t|o
+Hotel Gaudeamus|h|||ev.28|59202||197|2al|o
+Hotel Mánes|h||||||1mz|1tx|o
+Hotel Podlesí|h||||||1ag|2dv|o
+Hotel Svratka|h||||||1n9|1y4|o
+Penzion Javůrek|mh||||||1eu|222|o
+Penzion Na Křižánkách|mh||||||1hl|207|o
+Penzion Pod Drátníkem|h||||||16d|2ax|o
+Penzion pod Bílou skálou|mh||||||1fh|1ze|o
+Poslední míle|mh||||||1av|27s|o
+Solitary|mh||||||18u|2ag|o
+Statek Blatiny|h||||||171|2b4|o
+Ubytování Henychovi|mh||||||16e|27k|o
+Žákova Hora|h||||||1gx|1i3|o
+Penzion U Šlechtičen|ap||||||1aa|29t|mo

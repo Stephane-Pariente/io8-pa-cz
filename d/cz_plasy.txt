@@ -1,0 +1,7 @@
+@cz_plasy|49.8|13.1|cz|Plasy
+Levande Ranč|h||||||1kt|1ms|o
+Penzion U Svaté Barbory|mh||||||1hp|13v|o
+Penzion U Zámku|mh||||||1xv|1qz|o
+Pivovarský dvůr Plasy|mh|||Plzeňská 37|33101||10y|28a|o
+Stenly|mh||||||177|1de|o
+Zámecký penzion Chyše|mh|||Chyše 54|||2cw|14z|o

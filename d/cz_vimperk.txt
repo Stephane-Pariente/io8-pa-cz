@@ -1,0 +1,21 @@
+@cz_vimperk|48.9|13.6|cz|Vimperk
+Amber Hotel Anna|h|||Kaplířova 168|38501||16g|1de|o
+Apartmá Apet|mh|||Krátká 545|38501||171|1e5|o
+Haus Ried|mo||||||16t|1bf|o
+Hotel Boubín|h|||Špidrova 45/3|38501||178|1hc|o
+Hotel Terasa|h|||Pasovská 34|38501||163|1cj|o
+Hotel Vodník|h|||K Vodníku 614|38501||187|18x|o
+Hotel Zlatá Hvězda|h|||1. máje 103/12|38501||16x|1dg|o
+Pension U Jiroušků|mh||||||13h|1lf|o
+Penzion Kamenný Dvůr|mh|||Hrabice 1|38501||1a6|19b|o
+Penzion Lipka|mh||||||xj|119|o
+Penzion Volyňka|mh||||||163|1cq|o
+Penzion Šumavous|mh|||U Sloupů 11|38501||17s|11s|o
+Rekreační středisko Křesánov|mh||||||1ap|13g|o
+Ubytování Marcela Malá|mh||||||1ly|1n0|o
+zámek Skalice|mh||||||1i2|1nc|o
+Apartman Kublovi|ap|||K. Světlé 583|38501||16b|1fc|mo
+Apartmán U Štefků|ap|||Svatá Maří 120|38501||1aa|1sn|mo
+Apartmán s výhledem na zámek|ap||||||16h|1cv|mo
+Apartmány Zámek - Vimperk|ap|||Zámek 650|38501||173|1bx|mo
+Dům U Jelena|ap|||Pivovarská 61|385 01||16o|1ci|mo

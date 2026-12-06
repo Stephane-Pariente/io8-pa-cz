@@ -1,0 +1,5 @@
+@cz_horice|50.2|15.5|cz|Hořice
+Hotel Dachova|h|||Dachova 1792|50801||1ff|12g|o
+Hotel Královský Dvůr|h||||||1as|10y|o
+Restaurant U Jízdárny|mh||||||199|z8|o
+Ubytovani chatky|ah||||||1eu|12y|o

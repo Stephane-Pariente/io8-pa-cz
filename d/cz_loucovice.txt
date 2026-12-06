@@ -1,0 +1,9 @@
+@cz_loucovice|48.5|14.1|cz|Loučovice
+Kilián|h||||38276||x6|18n|o
+Pod Lipou|mh||||||xc|13a|o
+Ubytování Loučovice 301|mh|||301|38276||xg|18d|o
+Apartmán Lipno|ap|||155|38276||xl|156|mo
+Apartmán Maria|ap|||276|38276||xv|17y|mo
+Apartmány Na samotě u lesa|ap|||256|38276||wj|14e|mo
+Ubytování Stanislav Marek|ap||||38276||xk|15n|mo
+Čertovy proudy|ap|||234|38276||y0|18q|mo

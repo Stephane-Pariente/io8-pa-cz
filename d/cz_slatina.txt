@@ -1,0 +1,5 @@
+@cz_slatina|49.6|17.7|cz|Slatina
+Hotel Amos|h||||||ut|1je|o
+Hotel Holub|h||||||18h|2gu|o
+Penzion Pod sjezdovkou|mh|||203|74293||1gy|23z|o
+Chalet (nom non renseigné)|ch||||||13s|2a1|mo

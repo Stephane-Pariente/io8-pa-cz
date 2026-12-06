@@ -1,0 +1,5 @@
+@cz_placky|50.1|15.7|cz|Plácky
+Hertz|h|||Kydlinovská 335/46a|50301||yk|wt|o
+Motel Arkus|mo||||||1pu|1b7|o
+Penzion Nad Oborou|mh||||||102|11j|o
+Černigov|h||||||vs|vj|o

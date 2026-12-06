@@ -1,0 +1,9 @@
+@cz_zadverice|49.0|17.6|cz|Zádveřice
+ActivityPark Hotel Všemina|h|3|||||294|210|o
+Elko|mh||||||1ze|17e|o
+Motel Golf Start|mo||||||1zr|1k1|o
+Penzion Zádveřice-Raková|h|||Zádveřice 460|||1o7|1ky|o
+Pod Zamkem|h||||||1pb|1xn|o
+Revika|mh||||||1ir|1v8|o
+U Krmelca|mh||||||23h|2d4|o
+Auberge de jeunesse (nom non renseigné)|ah|||265|76312||1nu|1lx|mo

@@ -1,0 +1,22 @@
+@cz_uhelna|50.2|16.8|cz|Uhelná
+Apartmány|mh||||||1bl|2yx|o
+Apartmány Javorník|mh||||||1h6|1kb|o
+Chata Vladimir|mh|||172|79070||19e|1sp|o
+Hotel Pod Zámkem|h||||||1gv|1k7|o
+Modrý jelen|mh||||||1be|2ys|o
+Penzion Stodola|mh||||||1i9|1n4|o
+Penzion U Gladišů|mh||||||1eu|23o|o
+Penzion Vidnava|mh|2|||||1bp|2yw|o
+Turistická ubytovna KČT|ah||||||1bp|2yy|o
+Ubytován í Eliška Stavrovská|mh||||||1h8|1kg|o
+Ubytování Daniel|mh|||Nádražní 190|79065||tb|2cj|o
+Ubytování U Ivana|mh||||||1i3|1n7|o
+Ubytování u Tančírny|h||||||1ay|1ig|o
+Wellness Rychleby|mh||||||1ha|1kf|o
+Chalupa u Hastrmana|ch||6||||18o|115|mo
+Habina|ch|||Velká Kraš 441|||16h|2ss|mo
+Hôtel (nom non renseigné)|h||||||1hb|1km|mo
+Hříbkova chalupa|ch||||||x4|1qk|mo
+Nová Vysokohorská Chata|ch||||||18v|12p|mo
+Račí údolí s.r.o.|ch||||||1bn|1jm|mo
+RyZá|ch||||||18l|11d|mo

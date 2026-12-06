@@ -1,0 +1,5 @@
+@cz_hurka|48.6|13.9|cz|Hurka
+Hotel Michala|mh||||||1dt|1hm|o
+Pension Adler|mh||||||13p|1fi|o
+Penzion restaurant U Méďů|mh|||72|||14c|1f5|o
+Pauch Huts|ch||||||15c|1h0|mo

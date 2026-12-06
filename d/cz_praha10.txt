@@ -1,0 +1,8 @@
+@cz_praha10|49.9|14.3|cz|Praha 10
+Uno Prague|h|3|258||||1bp|1jj|o
+Villa Betty|mh|3|6|Královická 15|100 00||1a2|1lz|o
+Hotel Astra|h|3||Mukařovská 1740/22|100 00||19m|1le|o
+Hotel Baroko|h|||Tomsova 11/13|||1fm|1nd|o
+Hotel Skalka|h|3|||||1b3|1lh|o
+Villa Marit|mh|||Úvalská 3186/8E|100 00||1bt|1lx|o
+Auberge de jeunesse (nom non renseigné)|ah||||||17k|1lv|mo

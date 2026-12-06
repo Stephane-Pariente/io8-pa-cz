@@ -1,0 +1,10 @@
+@cz_uherskybrod|48.9|17.4|cz|Uherský Brod
+Hotel Kaunic|h|||Kaunicova 900|68801||ys|1wk|o
+Hotel Monde|h|||Moravská 80|68801||yt|1x1|o
+Pasát|mh|||Močidla 2663|68801||yt|20m|o
+Penzion Javořina|h|3|||||yx|1vf|o
+Penzion U Holuba|mh||||||14z|1eh|o
+Pepčín|mo||||||z6|1p6|o
+Polyfunkční Pasát|mh||||||yt|20m|o
+Ubytovna za Sokolovnou|mh|||U Stadionu 2373|||z8|1v4|o
+hotel U Brány|h||||||xu|1wu|o

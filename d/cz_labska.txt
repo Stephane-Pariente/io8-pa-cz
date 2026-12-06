@@ -1,0 +1,24 @@
+@cz_labska|50.5|15.4|cz|Labská
+Alenka|mh|||9|54351||1ou|1d7|o
+Amenity Resort Špindlerův Mlýn|mh|||92|54351||1nz|1cc|o
+Buffalo|mh|||28|54351||1n5|1dm|o
+Chata|h|||22|54351||1nx|1e9|o
+Chata Solunka|mh|||61|54351||1e6|1df|o
+Krausovy boudy|mh|||13|54351||1oi|1ck|o
+Labská|mh|||86|54351||1nr|1er|o
+Labská vyhlídka|mh|||18|54351||1os|1e5|o
+Lovochemie|mh|||20|54351||1oh|1ee|o
+Nico|h|||87|54351||1nm|1ek|o
+Pension Krakonoš|mh||||||1o0|1ct|o
+Pinia Hotel & Resort|h|4||Labská 111|54351||1nn|1df|o
+Protěž|mh|||10|54351||1ot|1do|o
+Skála|h||||||1mo|118|o
+Sporthotel Švýcarská bouda|h|3||1|54351||1o7|1bt|o
+Styl|h|3||83|54351||1mh|1f4|o
+Toman|mh|||31|54351||1mm|1e2|o
+U Novotných|mh|||24|54351||1oe|1dp|o
+Velveta|h|||110|54351||1ei|1ew|o
+chata Jasanka|mh|||7|54351||1os|1ci|o
+Maison d'hôtes (nom non renseigné)|mh|||103|54351||1eg|1f8|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1pp|147|mo
+Turistická chata Lajdáček|ch|||4|54351||1om|1c3|mo

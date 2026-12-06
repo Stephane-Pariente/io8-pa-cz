@@ -1,0 +1,5 @@
+@cz_bravantice|49.6|17.9|cz|Bravantice
+Hotel Vagónka|h||||||tr|15t|o
+Hotýlek & Café Antler|h||||||tt|15r|o
+Motobar Bravantice - U Haničky|mh|||248|74281||16f|1g4|o
+Penzion Krásná Marie|mh||||||ts|1b5|o

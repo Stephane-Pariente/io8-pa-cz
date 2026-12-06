@@ -1,0 +1,9 @@
+@cz_solanecpodsolanem|49.2|18.1|cz|Solanec pod Soláněm
+Horský hotel Soláň|h|4|45||||1h5|158|o
+Hotel Bečva|h||||||1t6|14u|o
+Hotel Zavadilka|h||||||1u4|19r|o
+Myslivna|mh||||||1s8|vk|o
+Penzion Solanec|mh|||620|75662||1rf|yn|o
+Sport Art Centrum|h||||||1vb|z4|o
+Chalupa na Hutisku|ap||||||1t9|t8|mo
+Na Kameni|ch||||||1r8|yc|mo

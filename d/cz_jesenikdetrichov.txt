@@ -1,0 +1,5 @@
+@cz_jesenikdetrichov|50.1|17.0|cz|Jeseník - Dětřichov
+Cyklohotel Starý mlýn|h||15|K Vodě 430|79001||v0|1qp|o
+Penzion a Restaurace Na Kovárně|mh||4||||wd|1le|o
+Penzion Mlýnky|mh||||||rw|1fl|o
+Chalupa Na kopečku|ch||||||vd|1pz|mo

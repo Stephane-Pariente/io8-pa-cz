@@ -1,0 +1,11 @@
+@cz_mladaboleslav|50.2|14.6|cz|Mladá Boleslav
+Ubytovna Na Letišti|ah||56|Regnerova 1199|||1k2|2aq|o
+Hotel OSVIT|h||46|17. listopadu 1477|29301||1sx|2ey|o
+Hotel Hejtmanka|h|||Pražská 92/67|29301||1ki|2c7|o
+Hotel Na Statku|h||||||1d6|2fn|o
+Hotel Pod břízami|h||||||19h|1hr|o
+Motel R10|mo||||||1f6|2a3|o
+Penzion Debř|mh|||Josefodolská 49|29301||1uy|294|o
+Penzion pro seniory|mh||||||1rl|2d3|o
+Sand Martin|h||||||1tl|26a|o
+hotel plaza|h||||||1sq|2da|o

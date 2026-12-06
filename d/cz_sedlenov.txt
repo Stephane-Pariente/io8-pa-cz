@@ -1,0 +1,7 @@
+@cz_sedlenov|50.2|16.1|cz|Sedleňov
+Penzion Na Staré Škole|mh||10|Polom 106|51791||16r|1ld|o
+Chata Horalka|h||||||12w|1eq|o
+Hotel Hartman|h||||||1d6|1nq|o
+Rekreační areál Hrádek|mh||||||1as|1a2|o
+Apartmány Olešnice|ap||||||1bx|1m0|mo
+Chatky u potoka|ch||||||1ch|1py|mo

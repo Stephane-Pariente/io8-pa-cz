@@ -1,0 +1,5 @@
+@cz_mostkovice|49.3|16.9|cz|Mostkovice
+Hotel Gól|h|3|||||1ds|1kb|o
+Hotel Plumlov|h|||980|798 02||1bj|zq|o
+Penzion Ema|h||||||1dq|1pe|o
+Penzion a restaurace U Chmelů|h||||||1dp|1la|o

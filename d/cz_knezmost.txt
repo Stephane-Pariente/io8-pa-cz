@@ -1,0 +1,11 @@
+@cz_knezmost|50.3|14.9|cz|Kněžmost
+Hotel Podkost|h||11||||1gr|1tu|o
+Buškovský mlýn|mh||||||1ad|1sz|o
+Ort|h||||||1eu|22g|o
+Penzion Aroma Gold|h|||Bechov 65|29404||12v|1ek|o
+Penzion Slunečno|mh||||||1gp|1mp|o
+Rekreační zařízení Drhleny|h|||Čížovka 20|||1g1|1dd|o
+Vila Kost|mh||||||1gl|1u0|o
+Vila Čapek|h||||||1kn|18g|o
+Černá louže|mh||||||1l4|19m|o
+Ráj Srbsko|ch||||||1l3|1iy|mo

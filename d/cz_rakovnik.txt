@@ -1,0 +1,19 @@
+@cz_rakovnik|49.9|13.4|cz|Rakovník
+Ubytování Cafex|h||55||||1kp|2fb|o
+Chateau Šanov|h|5|50||||1ia|1um|o
+Hotel Svoboda|h||||||1kg|2k2|o
+Na Rychtě|mh||||||1k4|2hy|o
+Panský Mlýn|mh|||Dukelských hrdinů 65|26901||1l6|2hc|o
+Penzion Bezděkov|mh||||||1kl|2n4|o
+Penzion Na Statku|mh||||||1gm|1rz|o
+Rozmaryn|h||||||1ke|2ll|o
+Ubytovna Rakovník|ah||||||1jt|2eq|o
+Ubytování HC Rakovník|ah|||nábřeží Dr. Beneše 2332|26901||1j9|2mo|o
+penzion Šéba|h||||||1kb|2lw|o
+Maison d'hôtes (nom non renseigné)|mh||10||||1lr|1j0|mo
+Maison d'hôtes (nom non renseigné)|mh||4||||1nd|2l8|mo
+Vinný apartmán|ap||4|U Hluboké studny 138|26901||1l5|2jy|mo
+Apartmány Rozmarýn|ap|||V Jamce 2657|26901||1lf|2ju|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1k1|2h0|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1jv|2ix|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ab|1u3|mo

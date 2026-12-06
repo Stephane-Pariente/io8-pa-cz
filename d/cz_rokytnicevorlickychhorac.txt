@@ -1,0 +1,9 @@
+@cz_rokytnicevorlickychhorac|50.0|16.3|cz|Rokytnice v Orlických horách
+Horský Hotel Rokytenka|h||||||191|1af|o
+Hotel Eduard|h||||||1ag|1ae|o
+Hotel Orličan|h|||náměstí T. G. Masaryka 102|51761||19v|1a8|o
+Pension Severák|mh||||||1fr|1ca|o
+Penzion Rampušák|h||||||19y|1a3|o
+U Adama|ah||||||19t|19p|o
+U Medvěda|ah||||||19u|19h|o
+Usedlost Hamernice|mh||||||1cu|10g|o

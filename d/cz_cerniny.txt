@@ -1,0 +1,4 @@
+@cz_cerniny|49.6|15.0|cz|Černíny
+Pension Hetlín|mh||7|Hetlín 1|28401||1sd|1fq|o
+Hotel Agnes|h||||||1e3|1qb|o
+Hotel Hubert|h||||||1nt|1gt|o

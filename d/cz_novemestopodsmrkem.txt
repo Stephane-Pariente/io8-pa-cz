@@ -1,0 +1,9 @@
+@cz_novemestopodsmrkem|50.8|15.1|cz|Nové Město pod Smrkem
+Bajkovna Na Výsluní|mh|||Na výsluní 1016|46365||10u|zs|o
+Hotel Měděnec|h||||||xy|10b|o
+U Všech Andělů Stylový Penzion & Bike Bistro|mh|||Revoluční 42|46365||yk|10s|o
+Apartmány Smrk.eu|ap||3|Ludvíkov pod Smrkem 8|46365||w7|t9|mo
+Apartmany HABR|ap||2|Celní 1064|463 65||ya|13t|mo
+Bike Haven|ch|||5. května 1070|46365||xh|11c|mo
+Chalet (nom non renseigné)|ch|||Plovárenská 117|||z1|145|mo
+JCamp|ap||||||x1|11i|mo

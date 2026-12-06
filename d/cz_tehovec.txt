@@ -1,0 +1,12 @@
+@cz_tehovec|49.8|14.5|cz|Tehovec
+Horizont|h||||||1kc|18u|o
+Hotel Myšlín|h||||||12q|1ta|o
+Hotel Sedmikráska|h|||K Mýtu 47|25162||1fp|1ny|o
+Mejto|mo||||||1nr|167|o
+Na Rychtě|mo||||||1hv|1fc|o
+Oáza|h||||||1el|17p|o
+Pavilon|h|||Bezručova 222/68|25101||1hs|1e8|o
+Penzion Centrum|h||||||1hi|17s|o
+Penzion Variant|mh||||||1mf|1p0|o
+Touha|h||||||1a3|17z|o
+U Sapíků|mh||||||17o|1ok|o

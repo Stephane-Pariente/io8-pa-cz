@@ -1,0 +1,27 @@
+@cz_jachymov|50.2|12.7|cz|Jáchymov
+Akademik Běhounek|h|3||Lidická 1015|36251||18p|1sc|o
+Bellevue|h|||42|36301||1b0|1k6|o
+Berghof|h|||ev.45|36301||1b4|1hw|o
+Curie|h|3||Agrikolovo náměstí 1036|36251||191|1ss|o
+Depandance Bellevue 2|h|||ev.25|36301||1b2|1k5|o
+Elektra|h|||K Lanovce 912|36251||197|1sv|o
+Havlovka|mh||||||198|1jk|o
+Horská chata Pam|h|||ev.8|36301||1b2|1ka|o
+Hotel Astoria|h|3||T. G. Masaryka 386|36251||18i|1sv|o
+Hotel Petr|h|||84|36301||1b3|1jy|o
+Lužice|h|||K Lanovce 886|36251||198|1t0|o
+M&m|h|||41|36301||1ax|1k6|o
+Orix|h|||Dvořákova 648|36251||18i|1tm|o
+Panorama|h|3||Dvořákova 931|36251||17v|1u6|o
+Pension "H"|h||||||1cj|19p|o
+Pension Robin|h||||||19i|1qd|o
+Penzion Blaník|h||||||197|1rb|o
+Penzion Dagmar|h|||Palackého 712|36251||19e|1sx|o
+Penzion Dalibor|h|||Lidická 919|36251||18l|1sn|o
+Penzion Jitřenka|h|||Lidická 901|36251||18f|1sp|o
+Pod Lanovkou|mh||||||1d1|1un|o
+Praha|h|||třída Dukelských hrdinů 669|36251||190|1sj|o
+Radium Palace|h|4||T. G. Masaryka 413|36251||181|1t1|o
+U Karla|mh||||||1ai|17v|o
+Villa Thomayer|mh||||||17y|1ud|o
+chalet gamma|h|||ev.42|36301||1ay|1k2|o

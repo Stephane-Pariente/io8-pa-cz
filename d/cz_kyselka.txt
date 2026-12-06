@@ -1,0 +1,7 @@
+@cz_kyselka|50.1|12.8|cz|Kyselka
+Penzion Radošov|mh||6||36272||1d8|1i6|o
+Hospoda U Lípy|h||||||1f5|1mg|o
+Na Špici|h|||Radosov 78|36272||1ba|1i1|o
+Penzion U Lípy|mh||||||1f0|1mi|o
+Penzion u Mostu|mh|||38|362 72||1cw|1ie|o
+Statek Jakubov|mo||||||1mc|1sv|o

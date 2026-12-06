@@ -1,0 +1,13 @@
+@cz_slavkovubrna|49.0|16.7|cz|Slavkov u Brna
+Motorest Bonaparte|h||7||||1hc|1dr|o
+Florian|h||||||145|1cb|o
+Golf Hotel Austerlitz|h||||||17w|1bt|o
+Hostel / ubytovna SKR|ah||||||144|1c7|o
+Hotel Napoleon|h||||||16c|1d9|o
+Hotel Olga|h|3|||||16e|1dn|o
+Na zeleném statku|mh||||||yn|1t8|o
+Stará Pošta|h||||||1fg|z2|o
+Ubytovna Austerlitz|mh|||Nerudova 1139|68401||15p|1ci|o
+Ubytovna Slavkov|mh||||||15x|1ck|o
+Vila Austerlitz|h||||||14i|1dl|o
+Apartmán V aleji|ap||||||16a|19d|mo

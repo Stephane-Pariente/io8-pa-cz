@@ -1,0 +1,11 @@
+@cz_zdar|50.3|14.9|cz|Žďár
+Penzion Aneta|mh||14||||1xv|1am|o
+U Skokovské báby|mh||7|Skokovy 13|29412||1s7|1mc|o
+Penzion Helga|mh||5|32|29412||1we|1cu|o
+Chalupa 63|mh||||||1vh|1eu|o
+Hotel Svijany|h||||||241|176|o
+Hotel Český Ráj|h||||||1h7|20y|o
+Penzion Agáta|mh||||||1vm|1fc|o
+Penzion Burda|mh||||||1vr|1dq|o
+Penzion No. 30|mh||||||27n|13y|o
+U Kašpárků|mh||||||1vk|1fo|o

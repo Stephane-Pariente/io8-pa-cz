@@ -1,0 +1,8 @@
+@cz_rovecne|49.4|16.2|cz|Rovečné
+Forest Resort|h|5|||||17r|v4|o
+Hotel Vír|h||||||16z|zl|o
+Penzion u Lípy|mh||||59265||1do|19n|o
+Ponzion u Šikulů|mh||||||13p|18u|o
+U Klujů|mh||||||1ao|141|o
+U pramene Vírského Vánku|mh||||||172|zo|o
+Chalet (nom non renseigné)|ch||||||122|17x|mo

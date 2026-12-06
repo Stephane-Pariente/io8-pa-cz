@@ -1,0 +1,28 @@
+@cz_valtice|48.6|16.6|cz|Valtice
+Antika|mh|||Polní 243|69142||12z|17z|o
+Apartmán Ema|mh|||1. máje 617|69142||145|194|o
+Besední Dům|h||||||13t|17e|o
+Hotel Hubertus|h|||Zámek 1|69142||12t|17h|o
+Irena|mh|||Kopečná 984|69142||12y|16m|o
+Na Vinici|mh||||||155|1bu|o
+P. Bezruče|h||||||14l|18r|o
+Penzion Diana Valtice|mh||||||14l|19k|o
+Penzion Duo|mh||||||138|169|o
+Penzion Klaret|h||||||135|15e|o
+Penzion Moravská Oáza|mh||||||12m|198|o
+Penzion Rendezvous|h|||Střelecká 155|||13e|162|o
+Penzion V Aleji|mh|||P. Bezruče 512|69142||154|18z|o
+Penzion Valtice|mh|||nám. Svobody 15|69142||13g|17e|o
+Pod Zámkem|mh|||Zámecká 1060|69142||12z|17q|o
+Prim|mh|||Jabloňová 698|69142||147|18i|o
+Prinz|mh|||nám. Svobody 1111|69142||13h|17k|o
+Privat U Lesika|mh|||K Lesíku 807|69142||14i|19x|o
+Salety|h|||Zámecká 239|69142||133|17l|o
+Siesta|mh|||Břeclavská 630|69142||146|1b3|o
+U Kazíků|mh|||1. máje 548|69142||13x|190|o
+U Zámku|mh|||Zámecká 234|69142||137|17x|o
+Ubytování u Grbavčiců|mh||||||12l|160|o
+Villa Daniela|mh||||||141|se|o
+Čech|mh||||||13c|15z|o
+Šťastný sklep|mh||||||12w|15p|o
+Na knížecí cestě|ap||||||133|17i|mo

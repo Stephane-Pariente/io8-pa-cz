@@ -1,0 +1,6 @@
+@cz_mnisekpodbrdy|49.6|14.0|cz|Mníšek pod Brdy
+Malý mnich|mh||1|náměstí F. X. Svobody 54|25210||21r|200|o
+Atrium-Accomm|h||||||288|267|o
+Maruška|h||||||1fu|29p|o
+Penzion Rochota - depandance|mh||||||23t|1gw|o
+Restaurace & Penzion Rochota|mh|||Rochoty 930|||23w|1gj|o

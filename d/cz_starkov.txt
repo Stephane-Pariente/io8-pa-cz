@@ -1,0 +1,7 @@
+@cz_starkov|50.4|16.0|cz|Stárkov
+Apartmány Pod Vysákem|mh|||113|54936||11f|183|o
+Apartmány U tety Hedy|mh|||109|54936||11k|17y|o
+Green Valley park Stárkov|mh|||11|54936||109|1b5|o
+Pension Jívka|mh||||||11h|ua|o
+Ubytování chalupa Skalka|mh||||||170|17y|o
+Camp Pod Vysákem|ch||||||11s|17k|mo

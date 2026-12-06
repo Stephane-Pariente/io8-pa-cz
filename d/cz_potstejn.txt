@@ -1,0 +1,9 @@
+@cz_potstejn|49.9|16.1|cz|Potštejn
+Apartmány na vršku|mh||||||w8|254|o
+Chata na Vyhlídce|h||||||1os|1pq|o
+Hotel Krajka|h|4|||||1og|1gy|o
+Hotel Praha Potštejn|h|||Kaštanová 40|51743||1eg|1m3|o
+Penzion Pod Hradem|h||||||1e9|1nn|o
+Penzion Stará pošta|h||||||1ek|1mc|o
+Penzion Trnka|mh|||Lázeňská 384|51743||1er|1lh|o
+Ubytování U Splavu|ah||||||1fg|1l5|o

@@ -1,0 +1,9 @@
+@cz_bystricepodlopenikem|48.8|17.6|cz|Bystřice pod Lopeníkem
+Chata Lopeník|mh||18||||12e|184|o
+MonteLope|ah||17|bystřice pod Lopeníkem 390|68755||15j|1f3|o
+Dům u Stolárny|mh||||||ze|136|o
+Penzion Berdina|mh||||||1ay|ws|o
+Penzion Kobra|mh||||||1b8|sa|o
+Zámeček|mh||||||sb|tm|o
+Auberge de jeunesse (nom non renseigné)|ah||||||14z|1ds|mo
+Ubytování Na Baště|ap||||||1ah|yr|mo

@@ -1,0 +1,13 @@
+@cz_polubny|50.6|15.2|cz|Polubný
+Apartmány Podkůvka|mh||||||1br|14y|o
+Chalupa Podlesí|h||||||1cc|16b|o
+Chalupa U Smrků|h||||||1cf|16e|o
+Chata Jizerka|h||||||1o4|156|o
+Hospoda na Jizerce|mh||||||1mw|16c|o
+Hotel Sport|h||||||1bo|151|o
+Panský dům Jizerka|h||||||1oq|14g|o
+Penzion Horní Polubný|mh||||||1bl|156|o
+Penzion sklárna|h||||||1ov|145|o
+Pyramida|h||||||1oo|14t|o
+Stará pila|ah||||||1p3|150|o
+U křížku|mh|||920|46850||1c8|13u|o

@@ -1,0 +1,5 @@
+@cz_kladne|48.7|14.1|cz|Kladné
+Selský dvůr|mh|||10|38221||u8|1bu|o
+Apartmán L M|ap|||6|38221||uh|1cd|mo
+MiJa apartmán|ap|||9|38221||u6|1by|mo
+U Svatého Petra|ap||||38221||u5|1bl|mo

@@ -1,0 +1,11 @@
+@cz_velkepavlovice|48.7|16.6|cz|Velké Pavlovice
+Hotel Lotrinský|h||42|Dlouhá 1177/69|69106||1j4|1o9|o
+Ekocentrum Trkmanka|mh||||||1ii|1ow|o
+Penzion André|mh||||||1lr|1pz|o
+Penzion Pod Slunečnou|mh||||||1jw|1p6|o
+Penzion U Palečků|mh||||||1cq|1ah|o
+Penzion Vinařství Buchtovi|mh||||||1l7|1nf|o
+U Hiclů|mh||||||1hx|1ok|o
+U Šutráku|h||||||16c|1pg|o
+Vinařský dům Dominant|mh||||||19w|1nx|o
+Opilé Sklepy|ap||||||1lw|1n8|mo

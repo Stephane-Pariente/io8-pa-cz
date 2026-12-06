@@ -1,0 +1,22 @@
+@cz_tabor|49.2|14.5|cz|Tábor
+Alfa|mh||||||1n7|17o|o
+Beseda|h||||||1nn|183|o
+Dáša|mh||||||1mt|1cj|o
+Hostel Bernarda Bolzana|ah||||||1n6|18o|o
+Hotel Elzet|h||||||1ks|1oi|o
+Hotel Grand|h||||||1n6|19q|o
+Hotel Slavia|h||||||1nb|1cz|o
+Hotel Tábor|h||||||1mz|1bl|o
+Niagara|ah||||||1ob|199|o
+Palcát|h|1|||||1n7|1aa|o
+Penzion 7|mh|||Bílkova 783|||1ms|1ck|o
+Penzion Báječný domov|mh||||||1lm|1d3|o
+Penzion Hradební|mh||||||1n6|18h|o
+Penzion Kostnický dům|mh||||||1ne|18d|o
+Penzion Milena|mh||||||1n8|1cs|o
+Penzion Thir|mh||||||1nc|18b|o
+Relax|h|3||Varšavská 2708|39005||1h1|1gp|o
+Stárkův dům|ah||||||1nd|18f|o
+Ubytovna|ah||||||1lt|1gn|o
+Ubytování Tábor|ah||||||1mb|1cn|o
+Vojenské ubytovací zařízení|ah||||||1mu|1bm|o

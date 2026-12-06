@@ -1,0 +1,10 @@
+@cz_roudnicenadlabem|50.2|14.0|cz|Roudnice nad Labem
+Hotel Amálka|h||||||17u|1x9|o
+Hotel Galerie|h|||Barákova 796|||1p9|1xy|o
+Hotel Koruna|h|||Náměstí Jana z Dražic 103|||1qv|203|o
+Hotel Magnolia|h|||Karlovo náměstí 20|||1q7|20g|o
+Pension PILLER|mh|||13|41301||1tl|1is|o
+Sam|mh|||Žižkova 706|41301||1of|1xb|o
+Sport Hotel "BK" Pod Lipou|h||||||1rk|21p|o
+U Kapra|mh||||||1qe|1zq|o
+Apartmány Caffe & Grill|ap||||||1pc|1y2|mo

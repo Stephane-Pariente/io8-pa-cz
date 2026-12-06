@@ -1,0 +1,5 @@
+@cz_prichovice|50.6|15.2|cz|Příchovice
+Apartmán Na Slunci|mh|||638|46848||15g|182|o
+Pension Na Zalozne|h||||||14i|16d|o
+Turnovská chata|mh||||||143|1af|o
+chata Hvězda|mh||||||140|19k|o

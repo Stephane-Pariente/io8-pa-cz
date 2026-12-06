@@ -1,0 +1,6 @@
+@cz_krupka|50.5|13.7|cz|Krupka
+Horský hotel Komáří Vížka|h||||||1lg|17i|o
+Hotel & Restaurant Pod Kaštany - areál|h||||||1fc|1en|o
+Hotel Horal|h||||||1ep|1ba|o
+Mini Hotel|h||||||1g5|1jv|o
+U Žida|h|||1. Máje 34|41741||1ei|165|o

@@ -1,0 +1,9 @@
+@cz_praha7|50.0|14.3|cz|Praha 7
+Absolutum Wellness Hotel|h|4|||||ts|137|o
+Art Hotel Praha|h|||Nad Královskou oborou 53|17000||s3|w7|o
+Expo|h||||||tw|11a|o
+Klára|mh||||||s7|116|o
+Mama Shelter Prague|h||||||sj|10l|o
+Minimino|h|||U Výstaviště 1|17000||tm|11r|o
+Olga|h|||Janovského|170 00||sv|110|o
+Penzion Bristol|mh|||Šmeralova 128/7|17000||s0|xw|o

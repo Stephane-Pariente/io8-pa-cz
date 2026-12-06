@@ -1,0 +1,20 @@
+@cz_pisek|49.0|13.9|cz|Písek
+Art|h|3|18|Fráni Šrámka 158|39701||2d9|1wl|o
+U Zlatého býka|h|3|14||||2cy|1wj|o
+Bilá růže|h|3||Fráni Šrámka 169|39701||2dc|1wj|o
+Biograf|h|3|||||2cw|1x9|o
+Chata Živec|mh||||||2eh|29n|o
+City Hotel|h||||||2dc|1x0|o
+Hotel Buly|h|2||Na Výstavišti 371|39701||2de|1v0|o
+Hotel OtavArena|h|||Burketova 303|39701||2dp|1td|o
+Hotel U Kapličky|h||||||2cb|1zw|o
+Hotel U Smetáka|h||||||2dk|1qh|o
+Hotel Villa Conti|h|3||Lesní 1277|39701||2dy|21s|o
+Interhotel Amerika|h||||||2em|222|o
+Penzion Muzika|mh||||||2t8|16t|o
+Penzion Ostrov|mh||||||2d1|1v6|o
+Penzion U Kloudů|mh|||Nerudova 66/8|39701||2dq|1xo|o
+Penzion U Malířských|mh||||||2ez|24f|o
+Tvrz Skočice|h||||||1fi|1lu|o
+Auberge de jeunesse (nom non renseigné)|ah|||Ke Statku 18|39701||2hl|1sq|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||2ct|1sa|mo

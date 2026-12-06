@@ -1,0 +1,28 @@
+@cz_hradeckralove|50.0|15.6|cz|Hradec Králové
+Awam|h|||Na Brně 370|50006||1hf|1xd|o
+Break|h||||||1i5|21l|o
+Casa|mh||||||1ma|1t7|o
+Gonda Apartments, s.r.o.|mh||||||1g0|1ra|o
+Hnízdo snů|mh||||||1mg|1t5|o
+Hotel Grand|h|4|||||1mg|1rt|o
+Hotel Okresní dům|h|4||Palackého 6|50003||1mj|1rr|o
+Hotel Pod Věží|h||||||1m3|1sa|o
+Hotel Stadion|h|3|||||1lj|1ry|o
+Hotel U Královny Elišky|h|4||Malé náměstí 117/10|50003||1mj|1to|o
+Hotelový dům Academic|h||||||1k0|1t0|o
+Koloťuk|ah||||||1mi|1m4|o
+Nové Adalbertinum|h|||Velké náměstí 32/40|50003||1m2|1su|o
+Park Hotel|h|4|||||1cn|1r8|o
+Pension U Labe|mh||||||1g1|1r5|o
+Penzion & Restaurace Hubert|mh||||||162|1uv|o
+Penzion AXA|mh|||Fričova 269/13a|50006||1g1|1xp|o
+Penzion Amátka|mh|||Malé náměstí 120/13|50003||1mk|1tr|o
+Penzion MAR|mh||||||1nc|1nc|o
+Penzion Pupendo|mh||||||1nb|1nm|o
+Penzion UNO|mh||||||1ll|1j8|o
+Penzion Zámeček|mh||||||u0|2xb|o
+Tereziánský dvůr|h|4|||||1lv|1tw|o
+U České koruny|h||||||1me|1st|o
+Ubytovna Realka|ah||||||1cj|213|o
+Apartments Tomkova|ap||||||1mf|1t3|mo
+Hessova chata|ch||||||1g0|2ot|mo

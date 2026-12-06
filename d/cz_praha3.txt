@@ -1,0 +1,20 @@
+@cz_praha3|49.9|14.3|cz|Praha 3
+Three Crowns hotel|h|3|78|Cimburkova 35|||1fu|161|o
+Prague City Stay|h||22|Roháčova 9|130 00||1fw|16t|o
+Prague City Stay Jagellonská ApartHotel|h||18|Jagellonská 1062/11|13000||1dw|16h|o
+Aron|h||||||1ga|19f|o
+Brix Bar & Hostel|ah|||Roháčova 132/15|13000||1fw|16y|o
+Columbo|h||||||1fk|162|o
+Ehrlich|h||||||1gm|19a|o
+Eurowings Hotel|h|3||Milíčova 415/5|130 00||1fc|15v|o
+Hejtman|h||||||1gd|19a|o
+Hostel Marabou|ah||||||1gg|18j|o
+Hotel Dalimil|h|||Prokopovo náměstí 540/2|130 00||1fw|16a|o
+Hotel Gloria|h|||Prokopova 118/20|130 00||1fy|164|o
+Hotel Prokop Square|h||||||1ft|169|o
+Hotel Seifert|h||||||1g0|16u|o
+Limes Apartments|h||||||1fu|16r|o
+Merrion Hotel|h||||||1g0|192|o
+Prokopka|h||||||1fk|16n|o
+Appartement touristique (nom non renseigné)|ap||||||1ff|15w|mo
+Maison d'hôtes (nom non renseigné)|mh|||Kališnická 379/10|||1gp|198|mo

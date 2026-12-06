@@ -1,0 +1,10 @@
+@cz_svojanov|49.5|16.2|cz|Svojanov
+Hotel Bystré|h|3|19|nám. Na podkově 84|56992||zy|14d|o
+Vomočil|h||8||||zy|14n|o
+Cykloubytovna|ah||||||173|10j|o
+Hotel Otakar|mh||||||12d|1h3|o
+Palla|mh|||115|56973||yg|1ll|o
+Penzion na Vysočině|mh||||||yg|1d0|o
+Rekreační areál Motýlek|mh||||||27i|4f1|o
+Apartmány Bystré|ap||||||zt|14q|mo
+Hôtel (nom non renseigné)|h|||12|57101||24y|4hy|mo

@@ -1,0 +1,4 @@
+@cz_dolniprim|50.1|15.5|cz|Dolní Přím
+Petříkův Statek|mh||||||1lf|1lr|o
+Venkovský dům Dolní Přím|mh|||hlavní 43|503 16||12v|1n0|o
+Chalet (nom non renseigné)|ch||||||1az|th|mo

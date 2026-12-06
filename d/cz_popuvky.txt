@@ -1,0 +1,15 @@
+@cz_popuvky|49.0|16.2|cz|Popůvky
+Penzion Jaroš|mh||5|Školní 219/15|66441||1d1|293|o
+Admiral|h||||||1p3|1ex|o
+Casino Victory|h||||||1f5|24j|o
+F-bifé|mh||||||19y|1j6|o
+Grid|h||||||1kp|1wv|o
+Hotel Harmonie|h||||||1g0|1a6|o
+Hotel Motorsport|h||||||1l4|1rg|o
+Hotel Restaurant Na Návsi|h||||||1nl|1i2|o
+Kobero|mo||||||1n4|1kv|o
+Penzion Cristal|mh||||||1f0|1h9|o
+U Crlíků|h||||||1b7|1l5|o
+U Osady|mh||||||1tu|1jh|o
+Vintrovna|mh||||||1ee|28x|o
+Myslivna|ch||||||1eo|2fz|mo

@@ -1,0 +1,45 @@
+@cz_destnevorlickychhorach|50.1|16.2|cz|Deštné v Orlických horách
+Alba|h||||||1j6|1bf|o
+Amenity Resort|h|4||Nad Cementárnou|||1n4|121|o
+Apartmán Bělá|mh||||||1jj|1c0|o
+Apartmány Sněženka|mh||||||1kh|16t|o
+Apartmány u Bittnerů|mh||||||1kf|15t|o
+Arnika|mh||||||1ke|16x|o
+Chata Jedlová|mh||||||1hh|14v|o
+Chata Markétka|mh||||||1hw|v3|o
+Chata Na konci světa|mh||||||1ek|16a|o
+Chata Prim|mh||||||1jc|15y|o
+Domeček|mh||||||1ky|161|o
+Domov|mh|||178|51791||1j8|1ar|o
+Hofman|mh||||||1lf|15h|o
+Hotel Praha|h|||175|51791||1jm|1a0|o
+Karel Disman|mh||||||1kx|151|o
+Karolina|mh||||||1j6|1ao|o
+Kačenka|mh|||418|51791||1qy|1bm|o
+Kozí chlívek|mh|||220|51791||1jj|16d|o
+Kukačka|mh|||29|51791||1je|122|o
+Na Staré cestě|h||||||1kg|17d|o
+Orlice|h||||||1je|1c3|o
+Panorama|h|||19|51791||1jk|13i|o
+Penzion Anička|mh||||||1ln|188|o
+Penzion Disk|mh||||||1kq|162|o
+Penzion Köhler|mh||||51791||1l2|16j|o
+Penzion Liebich|mh|||143|51791||1ki|176|o
+Penzion Pod strání|mh||||||1ji|19j|o
+Penzion Satelit|mh||||||1lt|17p|o
+Penzion Sport|mh|||187|51791||1ja|1ca|o
+Penzion Verner|mh||||||1hf|14k|o
+Penzion Zámeček|h||||||1b0|1b7|o
+Penzion a autocamp Zákoutí|mh||||||1jg|1an|o
+Prázova bouda|h||||||1hw|ux|o
+Start|mh||||||1hd|152|o
+U Supa|mh|||ev.112|51791||1je|12w|o
+U Vihanky|mh||||||1ly|17w|o
+Ubytování u Valentů|mh|||384|51791||1kx|14k|o
+chata Deštná|mh||||||1kk|14s|o
+Šedý vlk|mh|||183|51791||1jb|1bt|o
+Šerlišský mlýn|h||||||1re|1bh|o
+Roubenka Petra|ap||3|442|51791||1j8|1bo|mo
+Chalet (nom non renseigné)|ch||||||1je|1aq|mo
+Horská chata Radost|ch||||||1nn|wp|mo
+Mlýn u skály|ch||||||1gj|143|mo

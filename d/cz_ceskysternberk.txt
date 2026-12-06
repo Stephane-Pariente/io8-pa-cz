@@ -1,0 +1,4 @@
+@cz_ceskysternberk|49.6|14.8|cz|Český Šternberk
+Park Hotel|h|||46|25726||1lw|10h|o
+Uniq|h||||||1mw|zr|o
+Chata v klidném údolí|ch|||Český Šternberk ev.29|25726||1i5|136|mo

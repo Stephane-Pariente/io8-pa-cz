@@ -1,0 +1,28 @@
+@cz_korenov|50.6|15.2|cz|Kořenov
+ABCD Sporthotel|h||||||183|1da|o
+Adria|h|||ev.1379|46849||17b|16f|o
+Apartmány Lestarka|mh||||||18y|1ff|o
+Chata Lesni|h||||||19i|1d4|o
+Chata Panorama|h||||||11e|18p|o
+Chata Pohoda|mh||||||1br|1et|o
+Chata Sport Ski|mh||||||1bt|1ep|o
+Chata Zvonice|h||||||19j|1a1|o
+Chata u Korene|mh|||629|||17w|19l|o
+Chata v srdci Krkonoš|mh|||11|46849||17y|1aa|o
+Horska Chata U Slunce|ah||||||1c3|19f|o
+Hospoda U Rudolfa|mh||||||1bx|17y|o
+Hotel Příchovice|h|3||378|46848||170|180|o
+Hotýlek Na mýtě|h||||||190|1iy|o
+Pension Karlos|h||||||1b0|1c0|o
+Penzion Kapitánka|h|||328|46850||1a4|167|o
+Penzion Pila|h||||||wh|161|o
+Penzion Sandra|mh||||||1b3|1dp|o
+Penzion Triola|mh||||||1b0|1ak|o
+Penzion Zelinka|mh||||||1b0|1ao|o
+Penzion na Mýtinách|mh||||||1bc|1h8|o
+Poezie|mh||||||17r|193|o
+Rodinný hotel Kaiser|h|||26|46849||186|19u|o
+U Zvonku|mh|||173|46848||170|18b|o
+U Čápa|h|||1|46848||12t|14n|o
+V nebi, wellness hotel|h|||Příchovice 627|46848||13h|16i|o
+Izolka|ch||||||18d|1e3|mo

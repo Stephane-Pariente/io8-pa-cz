@@ -1,0 +1,3 @@
+@cz_sepekov|49.3|14.2|cz|Sepekov
+Hotel Smrž|h||7|Sepekov 122|39851||zc|1od|o
+Penzion Stodola|h|||Masarykova 160|||16n|190|o

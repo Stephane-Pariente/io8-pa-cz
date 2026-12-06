@@ -1,0 +1,7 @@
+@cz_novavesvhorach|50.4|13.2|cz|Nová Ves v Horách
+Horský hotel Lesná|h||||||19r|1s2|o
+Horský hotel Svahová|h||||||166|1mx|o
+Hotel Zámeček Kalek|h||||||1cm|10h|o
+Koliba|mh||||||1kg|1vb|o
+Penzion Na Čáře|mh||||||1xj|1c0|o
+Penzion Pod Lipou|mh|||127|43545||1i0|26h|o

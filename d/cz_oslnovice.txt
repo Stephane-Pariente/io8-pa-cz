@@ -1,0 +1,8 @@
+@cz_oslnovice|48.8|15.4|cz|Oslnovice
+Penzion pod hradem Cornštejn|mh||7|54|67107||10y|2eh|o
+Penzion Domino|mh||||||v6|1s1|o
+Penzion Na Kolářce|mh|||Uherčice 4|67107||vl|1su|o
+Penzion Pod Cornštejnem|mh||||||10x|2e3|o
+Česká hospoda|mh||||||17s|14d|o
+Auberge de jeunesse (nom non renseigné)|ah||||||v2|1r0|mo
+Hatinov/Chmelnice|ch|||Oslnovice 62 62|||10r|2ej|mo

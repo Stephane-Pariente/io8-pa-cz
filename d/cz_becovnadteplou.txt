@@ -1,0 +1,8 @@
+@cz_becovnadteplou|49.9|12.7|cz|Bečov nad Teplou
+Pension Hradní bašta|mh||17|nám. 5. května 19|36464||1fb|12l|o
+Golf Resort Cihelny|h|||Cihelny 7|36464||25f|12d|o
+Pension St. Maur|mh|||nám. 5. května 28|36464||1f4|12k|o
+Penzion Riĉ|mh|||nám. 5. května 23|36464||1f8|12m|o
+Penzion Stará Pošta|mh|||Nádražní 112|36464||1f5|11i|o
+Royal Golf|h|4|||||24q|12v|o
+Appartement touristique (nom non renseigné)|ap||||||1ej|yg|mo

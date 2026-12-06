@@ -1,0 +1,9 @@
+@cz_hodonin|48.7|17.0|cz|Hodonín
+Hotel Grand|h|||Wilsonova 2273/6|69501||17b|y3|o
+Hotel Krystal|h|3|||||15r|xs|o
+Hotel Panon|h||||||143|z8|o
+Kubra|ah||||||14i|zv|o
+Lipovka|mh||||||17s|wq|o
+Penzion Budvarka Hodonín|mh|||Měšťanská 1174/10|695 01||16a|10g|o
+Ubytování Lábadi|mh||||||1d9|1dy|o
+hotelový dům Eva|h||||||19l|13q|o

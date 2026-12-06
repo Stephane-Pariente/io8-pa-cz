@@ -1,0 +1,16 @@
+@cz_breclav|48.6|16.7|cz|Břeclav
+Centrum Ubytování Břeclav|ah||||||175|1hk|o
+Cyklosféra|mh||||||18a|1cn|o
+Domov mládeže|ah||||||17e|1es|o
+Hotel Celnice|h||||||wr|123|o
+Hotel Lanžhot|h||||||10q|20x|o
+Hotel Rose|h||||||19l|1ei|o
+Imos|h|3|||||16x|1f1|o
+Penzion Soutok|mh||||||108|214|o
+Penzion Stroodel|mh||||||vd|1on|o
+Penzion Toscana|mh||||||yk|22e|o
+U Michlů|mh||||||14u|1bm|o
+Domov|ap|||Jiráskova 1218/33|69002||166|1gj|mo
+Hôtel (nom non renseigné)|h||||||173|151|mo
+Hôtel (nom non renseigné)|h||||||19j|1eh|mo
+Hôtel (nom non renseigné)|h||||||17h|1fw|mo

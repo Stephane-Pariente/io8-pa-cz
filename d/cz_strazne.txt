@@ -1,0 +1,23 @@
+@cz_strazne|50.5|15.4|cz|Strážné
+Alpský dům|mh||||||19b|1n5|o
+Andula|mh||||||1jm|1wc|o
+Bouda U lesa|mh||||||1cb|1nf|o
+Chata Baraba|mh||||||1a7|1n7|o
+Chata Opavia|mh||||||19q|1od|o
+Chata Popelka|mh||||||1a6|1n2|o
+Chata Úvaly|mh||||||1ar|1l1|o
+Friesovy boudy|h||||||1jm|1xw|o
+Grohmanova bouda|mh||||||1jk|21u|o
+Horský domov Herlíkovice|mh||||||1b7|1k1|o
+Hříběcí Bouda|h||||||1de|1r0|o
+Pension Hana|mh|||Strážné 138|54352||18u|1m6|o
+Pension Věra|mh|||61|54352||1du|1rh|o
+Penzion Cirf|mh|||126|54352||19f|1nn|o
+Penzion U Kopeckých|mh|||40|54352||1bc|1nk|o
+Petski|h||||||1cd|1p5|o
+Stará škola|mh||||||1a7|1nz|o
+bouda Šestidomí|mh||||||1bj|1ni|o
+Chata Botas|ch|||Strážné 161|54352||1bt|1jt|mo
+Java|ch||||||1jd|1wk|mo
+Jawa|ch||||||1bo|1j6|mo
+Ministerská|ch|1|||||1j1|1wh|mo

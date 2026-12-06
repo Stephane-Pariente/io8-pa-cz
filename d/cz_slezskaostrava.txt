@@ -1,0 +1,3 @@
+@cz_slezskaostrava|49.7|18.2|cz|Slezská Ostrava
+Hotel Slezská|h|||Keltičkova 1297/60|71000||136|t2|o
+Studentská Residence Slezská, a.s.|ah||||||13e|102|o

@@ -1,0 +1,11 @@
+@cz_janov|50.6|14.1|cz|Janov
+Grand Hotel Pražák|h||||||18d|3hp|o
+Hotel Devítka|h|||237|40502||20b|1bk|o
+Parkhotel Morris|h||||||18z|3iw|o
+Pension " U Václava"|h|||226|40502||217|19d|o
+Pension 51|mh||||||1zh|1ah|o
+Penzion Druhy Domov|mh|||56|47301||12q|3me|o
+Penzion Sklář|mh|||nám. Míru|473 01||18e|3ip|o
+Rezidence Pihel|h||||||w7|3hb|o
+U Zeleného stromu|h||||||20a|19w|o
+Ubytování Čalouníka|mh||||||1zi|1a3|o

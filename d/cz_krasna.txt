@@ -1,0 +1,13 @@
+@cz_krasna|49.3|18.3|cz|Krásná
+Bezručova škola|mh||10||||1gd|1ep|o
+Chalupa Zlatník|mh|||ev.557|73904||1td|1je|o
+Chaty Krásné chvíle|mh|||274|73904||1tq|1j2|o
+Dům svatého Josefa|mh||||||1gd|1ey|o
+Hotel Visalaje|h|||255|73904||1oz|1r6|o
+Myslivna Zlatník|mh|||249|73904||1th|1jd|o
+Penzion Lukáš|mh|||113|73904||1tj|1ji|o
+Bačovská Chyža|ap||||||1gy|1jc|mo
+Chalupa Visalaje|ch||||||1p0|1qv|mo
+Doroťanka|ch||||||1cj|1vi|mo
+Maison d'hôtes (nom non renseigné)|mh||||||16e|1ps|mo
+Šikmina|ch||||||1fm|1dg|mo

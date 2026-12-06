@@ -1,0 +1,12 @@
+@cz_havlickuvbrod|49.4|15.4|cz|Havlíčkův Brod
+Ariány|ah|||Nádražní 40|58001||1ki|1e3|o
+Dočkalův mlýn|h||||||1cd|wj|o
+Hostinec Na Lipce|h||||||1gg|13d|o
+Hotel Brixen|h||||||1ja|1e1|o
+Penzion Hurikán|mh|||U Stadionu 2116|58001||1mh|1ev|o
+Penzion Jantar|mh|||Bezručova 143|58001||1k0|1e4|o
+Penzion Pelestrov|mh||||||1uj|142|o
+Penzion Starr|mh|||Žižkova 3070|58001||1ks|1g5|o
+U Kroupů|h||||||1jt|1fm|o
+U Palánů|h|||Žďárská 1717|58001||1oh|147|o
+U Zlatého Lva|h|||Havlíčkovo náměstí 176|58001||1lo|1dx|o

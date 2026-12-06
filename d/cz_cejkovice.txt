@@ -1,0 +1,13 @@
+@cz_cejkovice|48.8|16.7|cz|Čejkovice
+Hotel Zámek|h||30|Templářská 1|69615||sy|1wc|o
+Adalbert penzion Čejkovice|h||||||tv|1vd|o
+Boutique hotel Škrobák|h|||Příhon 942|||si|1xe|o
+Hotel Zámek Čejkovice|h||||||t0|1wf|o
+Hotel-Penzion Albor|h||||||sf|1ul|o
+Na Zlatém Kopečku|mh||||||tz|1ut|o
+Penzion U Zámecké Zahrady Čejkovice|mh||||||t0|1wu|o
+Penzion Vinopol|mh||||||t1|1w6|o
+U Fojtíků|mh|||Pod Novosady 955|69615||tn|1sn|o
+U Tří Růží|mh||||||vv|1jb|o
+Ubytování Na Zlatém kopečku|mh||||||tz|1us|o
+Ubytování Pavel Koliba|mh||||||si|1vb|o

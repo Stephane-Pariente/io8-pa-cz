@@ -1,0 +1,5 @@
+@cz_zderaz|49.7|16.0|cz|Zderaz
+Hotel Renospond|h|||119|53944||y8|t4|o
+Turistická ubytovna Vranice|ah||||||zg|15c|o
+Apartmány Toulovcovy Maštale "Na Šumavě"|ap||||||u6|vp|mo
+Maison d'hôtes (nom non renseigné)|mh||||||162|141|mo

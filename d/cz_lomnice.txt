@@ -1,0 +1,4 @@
+@cz_lomnice|49.2|16.1|cz|Lomnice
+Pension Pod sýpkou|mh|||Tišnovská 3|67923||1ka|2e2|o
+Zámecký mlýn|mh||||||1k9|2fs|o
+Šafránkův mlýn|mh||||||1hr|1e8|o

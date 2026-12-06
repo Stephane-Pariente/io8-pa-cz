@@ -1,0 +1,11 @@
+@cz_krivoklat|49.8|13.7|cz|Křivoklát
+Hotel Diana|h||||||1dr|1vf|o
+Hotel Roztoky|h||||||1ri|1ac|o
+Hotel Sýkora|h|||87|27023||1tw|1b9|o
+Ludmila|mh||||||1pv|186|o
+Lékárna|mh||||||1tn|1c0|o
+U Kolečka|h||||||1uw|1cm|o
+U Přívozu|mh||||||1oq|180|o
+Relax apartmán Mlejnice|ap||1||||2oo|1lk|mo
+Château Novák|ch||||||1t3|154|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ez|19s|mo

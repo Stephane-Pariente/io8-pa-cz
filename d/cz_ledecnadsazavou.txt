@@ -1,0 +1,9 @@
+@cz_ledecnadsazavou|49.5|15.1|cz|Ledeč nad Sázavou
+Hotel Luna|h|3|63||||12i|1ja|o
+Hotel Kouty|h||23|20|58401||10r|1ke|o
+Hotel Stadion|h||||||1i4|1dz|o
+Hotel Sázava|h||||||1io|1dh|o
+Kaskáda|h|||Husovo náměstí 17|58401||1i1|1cz|o
+Penzion a restaurace U REKY|mh||||||1id|1dt|o
+Vila Markéta|mh||||||1hu|1fd|o
+Kempu Marin|ch||||||1kq|1eg|mo

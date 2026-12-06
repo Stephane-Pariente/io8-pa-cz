@@ -1,0 +1,8 @@
+@cz_ruzova|50.7|14.1|cz|Růžová
+Penzion Růžová - Nový Svět|h||4||||10s|1fs|o
+Chalupa Arosa|mh||3||40714||14d|1hm|o
+Penzion Arosa|mh||3|298|40714||149|1h8|o
+Pension Růžák|mh||||||14o|1fs|o
+Penzion a hospůdka 21|mh|||121|40502||14e|1h3|o
+Větrný mlýn|mh||||||11x|1gv|o
+Maison d'hôtes (nom non renseigné)|mh||||||14w|1h6|mo

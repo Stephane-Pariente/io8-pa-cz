@@ -1,0 +1,29 @@
+@cz_senovunovehojicina|49.4|17.6|cz|Šenov u Nového Jičína
+Na Skalkách|h||11||||1dv|35g|o
+Srub U Medvěda|h|5|4||||1e0|35n|o
+Abacie|h||||||1gt|331|o
+Hotel & Restaurant Graphic|h||||||1h3|34b|o
+Hotel Heipark Tošovice|h||||||29f|1uf|o
+Komunitní centrum Klášter|ah||||||1f5|23f|o
+McLimon|h|||Malostranská 583|74242||1lq|33y|o
+Mendel - Rodný dům|ah||||||1oy|1t9|o
+Motorest Starý Jičín|mo||||||1df|2ui|o
+Na Fojství|ah|||Dukelská 107|74242||1n4|325|o
+Na konci světa|mh||||||28x|1r3|o
+Pension Lamberk|mh||||||1iz|38y|o
+Pension U Horáků|mh||||||15u|2gw|o
+Penzion Bocheta|h||||||1fl|34c|o
+Penzion Poodří|mh|||Komenského 260|||1wr|2lh|o
+Penzion a Kavarna u Holubu|h||||||1ib|369|o
+Penzion na zámku Bartošovice|mh||||||23f|3h7|o
+Salaš|h||||||1nv|2ve|o
+Turistická ubytovna „Na lesní“|ah|||Lesní 787/53|74101||1gn|37g|o
+U Dobré Hraběnky|mh||||||1ve|30d|o
+U Zdeňků|mh||||||21w|1t4|o
+Ubytovna Nová|ah||||||21g|1t8|o
+Ubytovna na koupališti|ah||||||1z8|1tj|o
+Vodní mlýn Wesselsky|ah||||||27c|1iz|o
+Zámek Jeseník nad Odrou|h||||||1om|2eg|o
+Zámeček pod Hradem|h||||||1df|2td|o
+Hôtel (nom non renseigné)|h||||||20t|1r4|mo
+Relaxační centrum U-rybničku|ch||||||1g2|39d|mo

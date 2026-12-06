@@ -1,0 +1,6 @@
+@cz_sloup|49.3|16.6|cz|Sloup
+Hotel Broušek|h|||248|67913||ti|128|o
+Hotel Stará škola|h|||30|679 13||w7|12n|o
+Penzion Sloup|mh|||291|67913||x3|11h|o
+Apartmány Broušek|ap||3|246|67913||td|12h|mo
+Apartmány U jeskyni|ap||||||u3|122|mo

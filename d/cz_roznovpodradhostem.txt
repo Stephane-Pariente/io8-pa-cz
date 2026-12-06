@@ -1,0 +1,24 @@
+@cz_roznovpodradhostem|49.3|18.0|cz|Rožnov pod Radhoštěm
+Hotel Bečva|h|3|60|Meziříčská 1652|75661||18a|107|o
+Anděl|mh||||||19o|195|o
+Apartmány Kinských|h||||||1co|1ao|o
+Apartmány centrum|ah|||Sokolská 56|75661||17i|13i|o
+Apartmány u pivovaru|h||||||17s|11t|o
+Apartmány u Červeného stromu|mh||||||19q|15v|o
+Energetic|h||||||1av|14t|o
+Eroplán|h||||||1a5|17v|o
+Forman|h||||||1ax|155|o
+Horal|h||||||1a9|18w|o
+Hotel AGH|h||||||186|13x|o
+Ibis Styles Relax|h|||Lesní 1689|75661||1aw|17k|o
+Na Hradisku|mh||||||169|x5|o
+Na výsluní - garni hotel|h||||||1b9|16y|o
+Penzion Beskyd|mh||||||1an|13f|o
+Penzion Garni|mh||||||1al|13l|o
+Penzion Janoštík|mh||||||1eq|1b0|o
+Penzion Travinář|mh||||||18q|11e|o
+Rožnovský jezdecký areál|mh||||||169|x5|o
+Rožnovský pivovar|h||||||17k|11y|o
+Taxi Koruna|h||||||18p|14j|o
+Apartmány u Holubů|ap||||||17w|12s|mo
+Vila Rosenaw|ap||||||17q|12l|mo

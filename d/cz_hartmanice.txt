@@ -1,0 +1,16 @@
+@cz_hartmanice|49.0|13.2|cz|Hartmanice
+Apartmány Stará Pošta|h|||Hartmanice 68|34201||1b8|1yq|o
+Busil|mh||||||1ed|1g9|o
+Chata Barborka|h|||5|34201||1bu|1zc|o
+Dům sv. Vintíře|mh|||4|34201||178|1tw|o
+Penzion Dobrá Voda|mh|||Dobrá voda 2|34201||178|1u0|o
+Penzion Lípa|h||||||1fy|1qc|o
+Penzion Pod Hamižnou|h||||||1b9|1z8|o
+Apartmán Mourek|ap||||||1b9|1zl|mo
+Apartmán Sýkorka|ap||||||1ba|1zl|mo
+Apartmán Červenka|ap||||||1b9|1zk|mo
+Apartmány U vlny|ap||||||1ae|1xq|mo
+Apartmány u Koláčků|ap||||||1bk|1z3|mo
+Penzion Keply a ekofarma Bílek|ap||||||1k0|16c|mo
+Ubytování u Volenců|ap||||||1ac|1xs|mo
+Ubytování v Hartmanicích|ap||||||1b7|1yp|mo

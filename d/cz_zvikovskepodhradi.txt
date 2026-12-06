@@ -1,0 +1,8 @@
+@cz_zvikovskepodhradi|49.2|14.0|cz|Zvíkovské Podhradí
+Pension Ivanek|h||||||1qh|1kr|o
+Pivovarský dvůr|h||||||1s6|1j5|o
+Zvikov Hotel|h|||43|39701||1qx|1ja|o
+Chalet (nom non renseigné)|ch||||||1p4|1hp|mo
+Chata Jistec|ap||||||1ew|155|mo
+Chata Vráž|ap||||||1f7|14y|mo
+Chata Šimterka|ch||||||1f7|18v|mo

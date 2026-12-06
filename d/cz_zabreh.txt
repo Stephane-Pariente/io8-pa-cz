@@ -1,0 +1,5 @@
+@cz_zabreh|49.7|16.7|cz|Zábřeh
+Hotel Amco Zábřeh|h|3||Masarykovo náměstí 43/3|78901||1eo|1bg|o
+Na Hřišti|mh||||||1a5|1qt|o
+Penzion Tučňák|mh||||||1eq|1b6|o
+U Kováře|mo||||||1fi|1ge|o

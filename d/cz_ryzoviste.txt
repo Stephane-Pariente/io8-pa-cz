@@ -1,0 +1,5 @@
+@cz_ryzoviste|50.6|15.3|cz|Ryžoviště
+Hotel Fit Fun|h|3|166||||18a|14l|o
+Parkhotel Harrachov|h|3||485|51246||194|14r|o
+Penzion Renata|h|||493|51246||193|14z|o
+Pytloun, wellness hotel|h|||489|51246||18z|14q|o

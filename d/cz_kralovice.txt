@@ -1,0 +1,7 @@
+@cz_kralovice|49.8|13.3|cz|Kralovice
+Penzion Na Výsluní|mh||8|Na Výsluní 940|33141||1df|1g9|o
+Hotel Berounka|h||||||wo|1we|o
+Jesenice|h||||||26v|19p|o
+Kateřina|mh||||||1e1|1g7|o
+Penzion Na Cháti|h||||||29c|1b9|o
+Rekreační středisko Vojtův mlýn|ch||||||1ua|1vk|mo

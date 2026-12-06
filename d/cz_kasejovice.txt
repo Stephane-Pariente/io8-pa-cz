@@ -1,0 +1,9 @@
+@cz_kasejovice|49.3|13.4|cz|Kasejovice
+AGRO motel|mo|||384|33544||19t|2f0|o
+Hotel U zeleného stromu|h||||||1fw|1en|o
+Motel Pyramida Nepomuk|mo|||539|33501||1ej|1g2|o
+Na Panské|h||||||17s|2ye|o
+Na Statku|mh||||||w2|2xj|o
+Pension S|mo|||Husova 140|33501||1f9|1f4|o
+Pivni|h||||||1g6|1ep|o
+Maison d'hôtes (nom non renseigné)|mh||||||197|15v|mo

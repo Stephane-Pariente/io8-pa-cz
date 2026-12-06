@@ -1,0 +1,9 @@
+@cz_rasna|49.0|15.2|cz|Řásná
+Modrá Kotva|ah||||||1g2|1d0|o
+Penzion Pod Borovicí|mh|||ev.102|58856||1rl|1ff|o
+Penzion Sluníčko|mh||||||1p5|1hz|o
+Penzion Vanůvecký Dvůr|mh||||||1q2|1px|o
+Statek pod Javořicí|mh||||||1lv|10f|o
+Usedlost Pod javorem|mh||||||1pd|1hm|o
+Šiškův mlýn|h||||||1n0|1py|o
+Dům Skala|ap||||||1ts|1kd|mo

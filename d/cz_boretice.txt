@@ -1,0 +1,5 @@
+@cz_boretice|48.8|16.7|cz|Bořetice
+Hotel Kraví hora|h||||||x6|14n|o
+Modré hory|h|3|||69108||w2|17x|o
+Pension V Zahraničí|mh||||||xa|148|o
+Ubytování Na Cihelně|mh||||||x9|14m|o

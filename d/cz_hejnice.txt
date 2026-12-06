@@ -1,0 +1,6 @@
+@cz_hejnice|50.7|15.0|cz|Hejnice
+Mezinárodní centrum duchovní obnovy|mh||||||1cu|1er|o
+Pension u Tygra|mh|||47|46362||1co|1f6|o
+Hôtel (nom non renseigné)|h||||||1d6|1eu|mo
+Maison d'hôtes (nom non renseigné)|mh|||Skřivánek 158|46362||1el|1e9|mo
+Rekreační středisko Bílý Potok|ch||||||1bx|1ly|mo

@@ -1,0 +1,7 @@
+@cz_bor|49.5|12.6|cz|Bor
+Hotel Merica|h|||náměstí Republiky 670|34802||1mv|1cz|o
+Penzion 43|mh||||||1mr|1df|o
+Rustica|h||||||19x|21b|o
+Budova fary|ap||||||1os|201|mo
+Ekoška Jemnice|ch||||||23h|15i|mo
+Hôtel (nom non renseigné)|h||||||1ng|1nf|mo

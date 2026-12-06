@@ -1,0 +1,7 @@
+@cz_rajhrad|48.9|16.5|cz|Rajhrad
+Dobrá škola|mh||||||15l|ub|o
+Hotel Národní Dům|h||||||120|wo|o
+Penzion Ajka|mh|||Masarykova 468|66461||1hm|si|o
+Penzion Casiopea|mh|||Masarykova 149|66461||1hq|sj|o
+Penzion Garden|mh||||||1ht|sq|o
+Restaurace Pension Xaver|mh||||||171|155|o

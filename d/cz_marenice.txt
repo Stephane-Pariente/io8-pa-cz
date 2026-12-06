@@ -1,0 +1,13 @@
+@cz_marenice|50.7|14.5|cz|Mařenice
+Celnice|mh|||133|47157||129|1aj|o
+Chata Luž|mh|||75|47157||13k|156|o
+Chata Lužanka|mh|||86|47157||117|16j|o
+Chata U Myšáka|mh||||||11f|156|o
+Lužická Bouda|mh|||81|47157||13q|15f|o
+Na Hřebenovce|mh||||||11a|1kg|o
+Petrova bouda|mh|||66|47157||11j|161|o
+U  Černých|mh||||||125|1ak|o
+U Novotných|mh|||30|47156||tx|1d5|o
+U Tří lip|mh|||173|47156||u5|1da|o
+Ubytování Mařenice|mh|||16|47156||tw|1dk|o
+penzion Maxmillian|mh|||49|47157||11t|1ak|o

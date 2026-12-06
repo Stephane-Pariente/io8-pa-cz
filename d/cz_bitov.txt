@@ -1,0 +1,27 @@
+@cz_bitov|48.7|15.6|cz|Bítov
+Hotel Bítov|h|3|35|Bítov 87|67110||1v6|z8|o
+Rumburak|mh||21|Bítov 106|67110||1vm|vq|o
+Penzion Port Bítov|mh||5|Bítov 83|67110||1v0|zc|o
+Domek u lesa|ah||3|25|67110||1tg|zr|o
+Kafe v obýváku|mh||2|Bítov 57|67110||1u9|zq|o
+Apartmán Chvalatice|mh||||||1x1|158|o
+Chata Lucka|mh|||Bítov ev.228|67110||1u6|w9|o
+Herold|mh||||||1ip|1nj|o
+Hotel Stern|h||||||2r8|1l4|o
+Hotel pod Zámek|h||||||1i0|1mu|o
+Jelen|mh||||||1io|1mq|o
+Pension Grasel|h||||||2g3|1br|o
+Penzion Helena|mh||||||1jg|1me|o
+Penzion Kormorán|mh|||Havlíčkovo nábřeží 410|||1jg|1op|o
+Penzion Nova|mh||||||1wa|17m|o
+Penzion Relax|mh||||||1i5|1nv|o
+Penzion Venuše|mh||||||2pr|1m6|o
+Penziony a restaurace Gaudeo|mh||||||1ni|1oa|o
+Sportclub|ah||||||1ij|1mg|o
+Statek Vranč|mh||||||1vy|wh|o
+Volareza - hotel Vranov|h|3|||||1no|1mr|o
+Zámecký Hotel|h||||||1il|1n3|o
+Apartmány Vranov|ap|||ev.368|67110||1tv|vx|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1yz|1f7|mo
+Chata U rybáře|ch|||ev.108|67110||1sp|103|mo
+Chaty U Tesařů|ch|||ev.401|67110||1uh|x0|mo

@@ -1,0 +1,4 @@
+@cz_rokytno|49.5|15.9|cz|Rokytno
+Penzion Studnice|mh||||||t4|1h6|o
+Penzion u Martina|h|||51|59231||tx|1ca|o
+Rokytno|h||||||rt|1bi|o

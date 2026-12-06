@@ -1,0 +1,8 @@
+@cz_adamov|49.1|16.4|cz|Adamov
+Hotel restaurant Babí lom|h||||||1h7|1dm|o
+Na Gruntě|mh||||||1mm|1ln|o
+Penzion Gallus|mh||||||1lf|1pt|o
+Pod Horkou|h|||Pod Horkou 5|67904||1k4|1yl|o
+Pod Ronovem|mh||||||1da|23x|o
+Vranov|h|3|||||1m2|1p5|o
+Švýcárna|ah||||||1l9|25p|o

@@ -1,0 +1,14 @@
+@cz_bystrice|49.5|18.5|cz|Bystřice
+Penzion Svět|mh||11||||1db|1be|o
+Terra|mh||3||||1dc|1a0|o
+Ovečka|mh||||||1a5|222|o
+Penzion Doktor|mh|||410|73995||11p|1oq|o
+Penzion Stadion|mh|||1238|73995||12t|1pa|o
+Penzion Tori's Inn|mh|3|||||142|16x|o
+Penzion Tyra|mh||||||z8|16g|o
+Penzion a ubytovna SVĚT 2|ah||||||1c1|1bh|o
+Pod břehem - hotel Třinec|h||||||1by|1c4|o
+Steelhouse|h|3|||||1b2|1cl|o
+Veranda pod Čantoryjí|mh||||||184|21i|o
+Vitality|h||||||17z|1is|o
+Motel (nom non renseigné)|mo||||||17x|1hw|mo

@@ -1,0 +1,11 @@
+@cz_nyrsko|49.1|12.9|cz|Nýrsko
+Apartmány Koryťák|mh|||19|34022||1ch|1w4|o
+Hotel Kollerhof|h|||Hamry na Šumavě 29|34022||100|207|o
+Hotel Zach|h||||||15n|257|o
+Jas|mh||||||1a1|2fy|o
+Penzion Kollerhof|mh||||||zx|209|o
+Penzion Královský Hvozd|mh||||||105|20d|o
+Penzion Renshof|ah|||Zelená Lhota 106|34022||13o|23t|o
+Penzion St. Leonhard|h|||Uhliště 21|34022||1hb|1g9|o
+Pod mezí|mh||||||1iq|1xr|o
+Račín|mh||||||1by|1a5|o

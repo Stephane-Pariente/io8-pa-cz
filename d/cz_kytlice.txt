@@ -1,0 +1,6 @@
+@cz_kytlice|50.7|14.4|cz|Kytlice
+Pension Helene|mh|||120|40745||vb|10n|o
+Penzion pod Skalou|mh||||||xv|14i|o
+U Lucerny|mh|||35|40745||vq|10w|o
+Villa Josefina|h|||30|40745||vg|11h|o
+Lesní Chaty Kytlice "hogo Fogo"|ch||||||wd|12p|mo

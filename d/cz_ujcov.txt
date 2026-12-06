@@ -1,0 +1,7 @@
+@cz_ujcov|49.3|16.2|cz|Ujčov
+Hotel U Nádraží|h||||||178|125|o
+Penzion Barborka|h||||||17h|10u|o
+Penzion Hodůnka|mh||||||1kn|123|o
+Penzion Zubr|mh|||46|59262||1gc|10u|o
+Rekreační středisko Zámeček|h||||||1jo|1mm|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1bf|191|mo

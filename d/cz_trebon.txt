@@ -1,0 +1,27 @@
+@cz_trebon|48.9|14.6|cz|Třeboň
+Design Hotel Romantick|h||||||tj|1c7|o
+Garni Hotel|h|3|||||sl|174|o
+Hotel Regent|h||||||s8|17u|o
+Hotel Svět|h||||||s3|17x|o
+Matějka|ah||||||to|17x|o
+Motel Petra Voka|mo||||||tt|1jr|o
+Na Hradečku|mh||||||t6|1iu|o
+Na Seníku|mh||||||tn|1dd|o
+Na Statku|mh||||||19a|17c|o
+Panda Penzion|mh||||||t1|18r|o
+Penzion Alfa|mh||||||tg|18n|o
+Penzion Cyklista|mh|||Vodarenska 543|||v5|1fe|o
+Renata|mh||||||uh|1gs|o
+U Báby|mh||||||st|19c|o
+U Kubalů|mh|||Husova 13|||t5|1bk|o
+U Míšků|mh|||Husova 11|37901||t6|1bh|o
+U Radostů|mh||||||198|172|o
+U Čápa|mh||||||uq|1fk|o
+Ubytování Greko|mh||||||19a|170|o
+Vila Jasmína|mh|||Jablonského 571|37901||ts|19n|o
+Vratislavský dům|mh||||||su|1b8|o
+Wellness Hotel Harmonie|h|||K Bertě 195|37901||tb|1cg|o
+Apartmany Na sadech|ap||5|Na sadech 450|37901||t1|1a5|mo
+Apartmány Elzet|ap||||||st|19e|mo
+Apartmány Přeseka|ap||||||12m|107|mo
+Maison d'hôtes (nom non renseigné)|mh||||||x4|1eb|mo

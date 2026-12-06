@@ -1,0 +1,20 @@
+@cz_trojanovice|49.3|18.1|cz|Trojanovice
+Beskyd|h||||||1pb|125|o
+Chalupa u Zvonka|mh||||||1pg|10z|o
+Hotel Gurmán|h|||571|74401||1lq|za|o
+Hotel Maralák|h||||||1q4|1el|o
+Koksař|h|||541|74401||1mr|147|o
+Na Dolině|mh|||94|74401||1mu|wr|o
+Penzion Babička|mh||||||1nn|14o|o
+Penzion Kutil|mh||||||1pj|11x|o
+Penzion U Lip|mh||||||1mi|13s|o
+Rozkvět|mh|||174|74401||1l3|14u|o
+Ráztoka|h|3||364|74401||1l0|150|o
+Skalíkova Louka|mh||||||1bt|188|o
+Troyer|h|5|||||1lf|167|o
+U Kociána|h|||183|74401||1nd|13d|o
+býv. hotel Banka|h|||246|74401||1pm|14t|o
+Chalet (nom non renseigné)|ch||||||1nn|14j|mo
+Hôtel (nom non renseigné)|h||||||1mr|wt|mo
+Radhošťský rybník|ch||||||1pf|zj|mo
+Trojanka|ch||||||1la|14f|mo

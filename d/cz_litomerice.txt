@@ -1,0 +1,22 @@
+@cz_litomerice|50.4|14.0|cz|Litoměřice
+Anděl|mh|||Jarošova 13/43|41201||10q|10k|o
+Hostel U sv. Štěpána|ah|||Komenského 748/4|41201||127|za|o
+Hotel Apollon|h|||Na Valech 2094/25|41201||11m|11i|o
+Hotel Dejmalík|h||||||121|10j|o
+Hotel Koliba|h||||||11y|16l|o
+Hotel Labe|h||||||122|13b|o
+Hotel Roosevelt|h|||Rooseveltova 962/18|41201||11x|11j|o
+Memorial|h||||||uj|15p|o
+Parkhotel Terezín|h||||||v6|156|o
+Pension Relax|mh|1||Stránského 6|41201||11n|yp|o
+Penzion Laterna|mh||||||11d|11k|o
+Penzion Mácha|mh|||Pekařská 496/17|41201||11a|z9|o
+Penzion Na Statku|mh||||||1ex|1g8|o
+Pivovarský sál|h||||||11k|zx|o
+Skautská základna Mentaurov|ah||||||1bm|y0|o
+Sokol|ah||||||12n|111|o
+U Borovičku|h||||||11f|111|o
+U Svatého Václava|h||||||113|za|o
+litometice|mh||||41201||11w|z9|o
+Apartmány Atrium|ap||||||11p|10p|mo
+Appartement touristique (nom non renseigné)|ap||||||1k1|1l1|mo

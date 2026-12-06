@@ -1,0 +1,5 @@
+@cz_ratajenadsazavou|49.7|14.8|cz|Rataje nad Sázavou
+Hotel U Zámku|h||||||13c|17s|o
+Apartmán Kampelička|ch||||||13c|172|mo
+Chalet (nom non renseigné)|ch|||Na Břečkárně ev.123|28507||13s|15u|mo
+Pension Čtrnáctka|ch||||||13c|16z|mo

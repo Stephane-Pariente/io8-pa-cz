@@ -1,0 +1,5 @@
+@cz_hradeknadnisou|50.7|14.7|cz|Hrádek nad Nisou
+Hotel Jimmy|h|3||Školní 440|46334||16s|14k|o
+Martilka|mh||||||166|13j|o
+Áčko|mh||||||194|yn|o
+Maison d'hôtes (nom non renseigné)|mh||||||17p|125|mo

@@ -1,0 +1,5 @@
+@cz_stankov|49.4|12.8|cz|Staňkov
+David Nosek - Roubenka U Říhů|h|||12|50782||8d6|lvl|o
+Hotel Gurmán|h||||||104|13r|o
+Na Mlýnské|mh|||Mlýnská 33|34561||15w|23n|o
+Apartmánový dům Americká|ap||3|Americká 122|34561||16h|22r|mo

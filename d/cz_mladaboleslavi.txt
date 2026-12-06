@@ -1,0 +1,7 @@
+@cz_mladaboleslavi|50.3|14.8|cz|Mladá Boleslav I
+Hotel U Hradu|h|3|31|Staroměstské náměstí 108|29301||ue|s4|o
+Hotel Zimní stadion|h|||Viničná 31|||up|tn|o
+Hotel Zlatý Kohout|h|||Staroměstské náměstí 31|29301||ut|sr|o
+JD Penzion - Jiří Novák|mh|||Čechova 1277|29301||xw|so|o
+Pension telephone|h||||||wt|tr|o
+Residence Morris|h|4||náměstí Míru 47/9|||vc|tn|o

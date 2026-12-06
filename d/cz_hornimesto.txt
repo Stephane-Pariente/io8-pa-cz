@@ -1,0 +1,12 @@
+@cz_hornimesto|49.7|16.9|cz|Horní Město
+Hotel "Slunce"|h||||||1tu|2v6|o
+Hotel Excelent|h||||||1s4|2us|o
+Hotel Praděd|h||||||1sj|2ul|o
+Penszion Argenta, Skály|mh||||||1p3|2j4|o
+Penzion Nad Vodopády|mh||||||1e5|2gr|o
+Penzion U Kobzů|mh||||||12g|1f4|o
+Penzion-Restaurant-Wellness Pod Hůrkou|mh||||||11y|1ej|o
+Pod Křížovým vrchem|mh||||||19e|27x|o
+U Křížové cesty|mh||||||19f|27o|o
+chata na Mlýně|mh|||178|79344||1kt|2ga|o
+Horská chata Rabštejn|ch||||||1y2|1x4|mo

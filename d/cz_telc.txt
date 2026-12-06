@@ -1,0 +1,14 @@
+@cz_telc|48.9|15.2|cz|Telč
+Ubytování na faře|ah||5|Velká Lhota 31|38001||1us|11q|o
+Ubytování na faře|ah||3|náměstí Zachariáše z Hradce 21|58856||26s|1yj|o
+Danuše|mh||||||26o|1ym|o
+Hotel Antoň|h|3|||||27p|1wx|o
+Hotel Telč|h|||Na Můstku 37|||26p|1yu|o
+Hotel U Stadionu|h||||||1fl|1ts|o
+Hotel u hraběnky|h||||||27o|1xm|o
+Pangea|h|3|||||27n|1y3|o
+Penzion Na Kocandě|mh||||||25x|1na|o
+Penzion za Vrškem|mh||||||266|1ld|o
+Privat Marcela Provazníková|h|||Komenského 310|58856||267|1wl|o
+Steidler|mh||||||26y|1yr|o
+U Černého Orla|h||||||271|1y6|o

@@ -1,0 +1,5 @@
+@cz_laznekundratice|50.4|14.8|cz|Lázně Kundratice
+U Koníčka|ah||5||||1ha|100|o
+Slunce|h||||||29w|xu|o
+Ubytování v muzeu|mh||||||20q|tm|o
+Statek Pod Sluncem|ap||7|Podvrší 301|46352||28b|t0|mo

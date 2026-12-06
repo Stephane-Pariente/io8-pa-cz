@@ -1,0 +1,7 @@
+@cz_hornidubenky|49.1|15.1|cz|Horní Dubenky
+Chadimův mlýn|mh||3||58852||16t|1kz|o
+Penzion Pod Javořicí|mh||2|170|58852||17x|1o8|o
+Hotel Garnison|h||||||1be|1cs|o
+Hotel Gymnasion|h||||||1b6|1cs|o
+Letohrádek svatý Vojtěch|mh||||||1a9|168|o
+Resort Svatá Kateřina|h||||||1bl|1cu|o

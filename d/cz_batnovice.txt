@@ -1,0 +1,6 @@
+@cz_batnovice|50.3|15.8|cz|Batňovice
+Vila Barbora|mh||6||||152|1is|o
+Ubytovna Domova mládeže SOŠ OOM|ah|1|||||1tf|1vq|o
+Chata Mateřidouška|ap||3|Alšova ev.29|54237||1mr|1qu|mo
+Jestřebí bouda|ch||||||20k|1tl|mo
+Ubytovna TJ Sokol Havlovice|ch||||||1hk|1rq|mo

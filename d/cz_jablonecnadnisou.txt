@@ -1,0 +1,21 @@
+@cz_jablonecnadnisou|50.6|15.0|cz|Jablonec nad Nisou
+Agátha|mh||||||141|1kt|o
+Apart Hotel Jablonec|h|||Svatopluka Čecha 210/59|46602||105|1dj|o
+Hotel Břízky|h||||||12y|1dc|o
+Hotel Rehavital|h||||||yv|1as|o
+Hotel Zlatý Lev|h|4||Kostelní 19|466 01||y9|1au|o
+Merkur|h|||Anenské náměstí 4340/8|46601||y3|1ak|o
+Muhu|mh||||||15z|1ht|o
+Nordik|h||||||yk|1ad|o
+Penzion Gloria|mh|||Želivského|46605||13s|177|o
+Penzion Pivovar Volt|mh|||Palackého 2302/28|46601||10m|1b6|o
+Penzion Podlesí|mh||||||145|1b1|o
+Penzion Pokorný|mh|||Máchova 1934/42|46601||zv|1b4|o
+Penzion Půlměsíc|h|||Soukenná 13|46601||y1|1ax|o
+Penzion ReBarbora|mh|||319|46811||1fh|1bh|o
+Penzion Sluníčko|mh|||Jindřichovská 142/2|46602||11h|1fv|o
+Penzion Sport|mh||||||13t|1an|o
+Roubenka Bedřiška|mh||||||13k|1iw|o
+Tyršova chata|h||||||zv|s1|o
+Maison d'hôtes (nom non renseigné)|mh||||||12v|1br|mo
+Penzion Král|ap||||||vk|1ad|mo

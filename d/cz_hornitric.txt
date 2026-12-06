@@ -1,0 +1,5 @@
+@cz_hornitric|50.5|15.3|cz|Horní Tříč
+Krakonošovo zátiší|h||||||175|17i|o
+Penzion Maty|mh|||135|51301||1fk|wl|o
+Penzion Maříkov|mh||||||1cx|16y|o
+Baronka Apartman|ap||||||19h|w9|mo

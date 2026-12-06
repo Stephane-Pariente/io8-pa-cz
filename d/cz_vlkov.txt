@@ -1,0 +1,16 @@
+@cz_vlkov|49.0|14.6|cz|Vlkov
+Hotel Vlkov|h||5|70|39181||159|zr|o
+Penzion U Dančí Obory|mh||5|117|39181||15l|xj|o
+Chalupa Vlkov|mh||||||15i|z5|o
+Chata U Marešů|mh||||||16p|yj|o
+Chata u Lomečku|mh||||||150|yw|o
+Penzion Farma Hamr|mh||||||17o|18u|o
+Penzion Pecák|mh||||||z1|1sc|o
+Penzion U Hájovny|mh||||||17n|z8|o
+U Faflíka|mh||||||16s|z5|o
+U Faflíka|mh||||||169|yw|o
+U Kačerů|mh||||||sy|15f|o
+Ubytováni|mh||||||16v|yc|o
+Ubytování Vlkov|mh||||||174|z2|o
+Ubytování Vlkov|mh||||||15x|yq|o
+Ubytování Vlkov|mh||||||16s|ym|o

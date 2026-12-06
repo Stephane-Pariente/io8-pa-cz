@@ -1,0 +1,9 @@
+@cz_jakartovice|49.7|17.4|cz|Jakartovice
+Hotel Cvilín|h||||||2xh|2gx|o
+Hotel Praha|h||||||305|2ak|o
+Hotel Steiger|h||||||30n|2cz|o
+Hotel dobré místo|h|||Revoluční 955/45|79401||2zw|29h|o
+Penzion U Kišky|mh|||151|74755||1ia|2dk|o
+Penzion nad stájí|h||||||1nl|26a|o
+Cesta nikam|ch||1||||2p2|2qk|mo
+Chalet (nom non renseigné)|ch||||||1sk|119|mo

@@ -1,0 +1,6 @@
+@cz_poustka|50.0|12.1|cz|Poustka
+Hotel Seeberg|h|||Ostroh 59|35002||10o|1ff|o
+Penzion Seeberg|mh|||Ostroh 2|35002||10q|1f8|o
+Restaurace a penzion Na Výhledech|mh||||||1gf|1b2|o
+Zur Goldenen Elsa|mh||||||1d7|1av|o
+Maison d'hôtes (nom non renseigné)|mh||||||190|160|mo

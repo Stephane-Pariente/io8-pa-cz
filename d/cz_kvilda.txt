@@ -1,0 +1,37 @@
+@cz_kvilda|48.8|13.4|cz|Kvilda
+Penzion Kvilda – Luční|mh||4|199|38493||1o0|1ec|o
+Pila na Kvildě|mh||2|Kvilda 31|38493||1nq|1do|o
+Alena Picková|mh||||||1pf|1dz|o
+Alpská vyhlídka|h|4|||||1ai|1hg|o
+Aparthotel Teddy|mh|||73|38493||1oj|1d6|o
+Chalupa Ve Stráni|mh||||||1ni|1ec|o
+Chata Betty|mh|||69|38493||1nw|1eo|o
+Chata Kvilda|mh|||77|38493||1oh|1cx|o
+Kilián|mh|||38|38493||1p2|1de|o
+Kvilda Hotel|mh|||22|38493||1ok|1du|o
+Lesní Chalupy|mh||||||1ls|1f8|o
+Lovecká chata|mh||||||1y1|1b3|o
+Nad Kvildou|mh|||184|38493||1lr|1es|o
+Panský Dům|mh|||Františkov 85|38501||1kl|1ob|o
+Pekárna Kvilda|mh|||75|38493||1pa|1dv|o
+Pension U Šulků|h||||||1mg|1dw|o
+Penzion Ana Matějů|mh||||||1yg|19u|o
+Penzion Františkov|mh||||||1kk|1p7|o
+Rekreační středisko|ah||||||1os|1dr|o
+Ski Penzion|mh|||21|38493||1o4|1dx|o
+U Pily|mh|||45|38493||1no|1e6|o
+U hamru|mh|||145|38493||1nl|1ei|o
+Ubytovna Lovecká chata|ah||||||1p1|1dv|o
+Černý vlk|mh|||122|38493||1nl|1e4|o
+Šumava Inn|h|||26|38493||1ok|1dx|o
+Apartmá Kvilda|ap|||43|38493||1o7|1dx|mo
+Apartmán Šumavakvilda.cz|ap|||2|38493||1oe|1dv|mo
+Apartmány Florian|ap|||20|38493||1ol|1do|mo
+Appartement touristique (nom non renseigné)|ap|||5|38493||1ot|1dn|mo
+Bohemica Rustica|ap|||34|38493||1pb|1e2|mo
+Chata Terezka|ap|||35|38493||1p3|1dm|mo
+Kaštánek|ap|||147|38493||1nn|1ed|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1pg|1e3|mo
+Rosnatka|ap|||148|38493||1nr|1eb|mo
+U hamru|ap|||9|38493||1or|1di|mo
+U Špirků|ap|||11|38493||1o6|1dx|mo

@@ -1,0 +1,7 @@
+@cz_chotebuz|49.6|18.4|cz|Chotěbuz
+Hotel Central|h||||||14b|1q3|o
+Hotel Piast|h||||||13v|1q5|o
+Penzion Pod Zámkem|mh||||||1ar|1bd|o
+Pod Zelenou|h||||||11e|1k9|o
+Rybí dům - Akvárium Chotěbuz|h|||Karvinská 381|73561||1fp|1gw|o
+Sonata Guest house|ah||||||13i|1qc|o

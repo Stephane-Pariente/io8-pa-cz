@@ -1,0 +1,28 @@
+@cz_loucnapodklinovcem|50.2|12.8|cz|Loučná pod Klínovcem
+Apartmány IVA|mh||||||1n9|1ie|o
+Chalupa Fičák|mh||||||1o6|1io|o
+Chalupa Stolzenhain|mh||||||1nc|1ig|o
+Chata Betsy|mh||||||1on|1im|o
+Chata Štěpánka|mh||||||1me|1hk|o
+Hl. Johannes|mh||||||1oq|1ee|o
+Horská Vila Meluzína|mh||||||1ow|1in|o
+Horská bouda Šubišák|mh||||||1pa|1iz|o
+Horská chata Apolena|mh||||||1ol|1il|o
+Horská chata Lada|mh|||98|43191||1li|1f1|o
+Hotel Arnica|h||||||1np|1iq|o
+Háj 155|mh||||||1p4|1is|o
+Keilberg Resort|h||||||1nm|1il|o
+Pension Erika|mh||||||1oz|1f7|o
+Pension Johanka|mh||||||1mb|1h8|o
+Pension Loučná|mh||||||1ov|1es|o
+Pension Slovanka|mh||||||1oy|1f5|o
+Pension St. Johannes|mh|||ev.30|43191||1oy|1f5|o
+Penzion Hraničář|mh||||||1p6|1ix|o
+Penzion Max|h||||||1ki|1ej|o
+Penzion Medvídek|mh||||||1mk|1hr|o
+Penzion Skola|h|||Loučná ev.76|43191||1on|1e9|o
+Sporthotel Rudolf|h||||36262||1ih|1a3|o
+Rezidence Klínovec|ap||23|Háj 104|43191||1kg|1f8|mo
+Appartement touristique (nom non renseigné)|ap||||||1nj|1ig|mo
+Chalet (nom non renseigné)|ch||||||1ki|1g9|mo
+Krušné Apartmany|ap|||Háj 236|43191||1p2|1iq|mo

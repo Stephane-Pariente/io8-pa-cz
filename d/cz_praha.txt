@@ -1,0 +1,638 @@
+@cz_praha|49.8|14.1|cz|Praha
+Hilton Prague Atrium|h|5|791|Pobřežní 311|186 00||29h|2md|o
+Clarion Congress Hotel Prague|h|4|550|Freyova 945/33|19000||2dy|33f|o
+Czech Inn|ah||507|Francouzská 240/76|10100||23i|2o8|o
+NH Prague City|h|4|408|Mozartova 261/1|15000||23c|2ai|o
+A&O Hotel and Hostel Prague Rhea|h||350||||25q|32z|o
+Hilton Prague Old Town|h|5|303|V Celnici 2079/7|110 00||288|2k6|o
+Stages Hotel|h||300|Českomoravská 19a|19000||2ci|31x|o
+Hotel Olšanka|h||252||||26l|2r6|o
+COMFORT HOTEL Prague City East|h|3|243|Bečvářova 2081/14|10000||24r|31e|o
+Grandium Prague|h|4|197|Politických vězňů 913/12|11000||26f|2jn|o
+Lindner Hotel Prague Castle|h|4|138|Strahovská 128|11800||27g|27z|o
+Best Western Hotel Pav|h|3|89||||25i|2g1|o
+Le-Investment, spol s r. o.|h||89|Hybernská 6|11000||27r|2jp|o
+Hotel Pivovar|h|2|88|Freyova 1/12|19000||2dj|33z|o
+Hotel Salvator|h|3|38|Truhlářská 10|11000||28m|2jl|o
+The Mozart Prague|h|5|38|Karoliny Světlé 208/34|11000||272|2f9|o
+Pure White|h|4|37|Koubkova 12|12000||23j|2kf|o
+Attic|h|3|36|Hanusova 496/6|||1x4|2o3|o
+King Charles Boutique Residence|h||33|Neklanova 34|12800||21x|2hb|o
+Hotel Esprit|h|4|31|Rybná 6|110 00||285|2im|o
+Boutique Hotel Klarov|h|4|25|U Železné lávky 12|11800||28v|2ec|o
+Church Pension Husův Dům|mh||22|Jungmannova 22/9|11000||25v|2hg|o
+Hotel Schwaiger|h|4|22|Schwaigerova 59/3|16000||2ca|2dn|o
+1St Prague Capsule Hostel Old Town|ah||20|Samcova 5|110 00||297|2kj|o
+Centrum Mariapoli|h||20|Mladoboleslavská 667|19017||2o1|3pg|o
+Discounts Prague Hotel|mh||20|Cukrovarnická 64|16200||29w|233|o
+Meran|h|3|20|Václavské náměstí 27|11000||26c|2ix|o
+Aladin|h|3|16||||22v|2p4|o
+Penzion u sv. Kryštofa|mh||16|Záběhlická 60/72|10600||1yr|2zi|o
+Villa St.Tropez|h||16||||26s|1ow|o
+Pachtuv Palace Hotel Prague|h|5|13|Karoliny Světlé 208/34|11000||272|2ff|o
+Red Lion|h||8|Nerudova 41|11800||284|2ao|o
+1. Republic Hotel|h|4||V tůních 1625/8|12000||24t|2iw|o
+420welcome.inn|h||||||258|2ka|o
+987 Hotel|h|||Senovážné náměstí 987/15|11000||27f|2ks|o
+A Plus Hostel|ah||||||26s|2is|o
+A Plus Hostel|ah|||Na Florenci 33|11000||28l|2ln|o
+AV Penzion Praha|mh||||||1sq|31p|o
+Abitohotel|h|||Chodovská 1430/3a|14100||1y2|2w0|o
+Adam&Eva|ah|||Zborovská 497/50|15000||25k|2dc|o
+Adria|h|||Václavské náměstí 784/26|11000||26j|2ib|o
+Affinity|h||||||23f|2k8|o
+Agricola|h|3||Rostovská 25|10100||22p|2pp|o
+Ahoy! Hostel|ah|||Na Perštýně 357/10|11000||26p|2gl|o
+Akcent|h|3||Stroupežnického 1/253|150 00||22m|2c4|o
+Alchymist Prague Castle Suites|h|||Sněmovní 8|11800||28n|2ci|o
+Alcron Hotel|h|5||Štěpánská 40|11000||25t|2io|o
+Alea Apartments House|h|||Na Ostrůvku 1|14000||220|2m6|o
+Alexis|mh||||||229|2ls|o
+Alfons Boutique|h|||Legerova 1821/41|||245|2jp|o
+All in one|h||||||24x|2g2|o
+Alqush Downtown Hotel|h|||Legerova 15|12000||23b|2js|o
+Alton|h|||Legerova 62|12000||24f|2jt|o
+Amadeus|h||||||21c|2i5|o
+Amarilis Hotel|h|4|||||259|2id|o
+Ambiente Hotel|h|||Tyršova 8|12000||23s|2jx|o
+Amedia|h||||||1tp|312|o
+Amigo City Centre|h|||Legerova 13|12000||23a|2jt|o
+Andaz Prague, by Hyatt|h|5||Senovážné náměstí 976/31|110 00||27b|2jv|o
+Anděl|h|4|||||227|2bz|o
+Anděl Apartments|h|||Nádražní 114/60|||23a|2cq|o
+Ankora|h|||Kateřinská 42|12000||24g|2j9|o
+Anna|h|3||Budečská 796/17|12000||24b|2my|o
+Antik City|h||||||24t|2hs|o
+Anyday Apartments|mh|||Sokolská 9|12000||23x|2je|o
+Aparthotel Angel|h|||Karla Engliše 2|15000||233|2bx|o
+Aparthotel G.E.O.|h||||||24z|2qb|o
+Aparthotel Lublaňka|h|3||Lublaňská 59|12000||24b|2jy|o
+Aparthotel Susa|h|||Jana Masaryka 219/49|12000||23s|2mq|o
+Apartment|mh||||||2io|2h1|o
+Apartment Charles Bridge - View|h|||U Lužického semináře 26|11800||27z|2e0|o
+Apartment Koubkova 1848|h|||Koubkova 1848/7|12000||23m|2k5|o
+Apartment Lublanska|h|||Lublaňská 6|12000||23b|2kc|o
+Apartment Prague|mh|||Tyršova 9|12000||23v|2jz|o
+Apartment house Anenská|mh|||Anenská 7|11000||27b|2fl|o
+Apartments Eden|h||||||212|2wd|o
+Apartments Jeruzalemská|ah|||Jeruzalémská 10|11000||26x|2kc|o
+Apartments Jizera|mh|||Václavské náměstí 36|11000||269|2ik|o
+Apartments Jizera|h|||Václavské náměstí 48|11000||25z|2j1|o
+Apartments Rokoska|ah||||||2g5|2or|o
+Apartmán Krocínova|mh|||Krocínova 5|11000||26e|2fd|o
+Apartmán Vyšehrad|h|||Vratislavova 38|12800||21s|2gy|o
+Apartmány Karlův Most|h|||Mostecká 6|11800||27u|2d5|o
+Apartmány Karlův most|h|||U Lužického semináře 18|11800||27x|2dw|o
+Apartmány Thunovská 19|h|||Thunovská 19|11800||28a|2bo|o
+Apartmány a ubytování Vila Barbora|h|||Doudova 22|14700||1zb|2iq|o
+Appart Hotel|h|3|||||2c5|2ds|o
+Arcadia Residence|mh||||||27g|2ha|o
+Archibald City|h|4||Žitná 1319/33|110 00||252|2it|o
+Arena|h|3|||||2d6|30j|o
+Areál Na Šancích|h||||||1u1|3gg|o
+Aria|h|5||Tržiště 368/9|11800||27r|2c3|o
+Arkada|h|4||Balbínova 8|12000||24z|2kt|o
+Arlington|h||||||2cz|2zn|o
+Arpacay Backpackers|ah|||Nerudova 223/40|11800||286|2as|o
+Art Nouveau Palace Hotel|h|||Panská 12|110 00||26v|2j1|o
+Artharmony Hostel|ah|||Ječná 12|12000||24f|2ht|o
+Assenzio|h|||Wenzigova 3|12000||239|2jm|o
+Asten Hotels|h|||Pařížská 1|11000||281|2gv|o
+Atlas Hostel|ah|||Ve Smečkách 603/13|11000||25d|2is|o
+Attractive|h|||Smetanovo nábřeží 14|11000||26w|2f5|o
+Augistine Hotel|h||||||288|2d3|o
+Augustine|h|5||Letenská 33/12|11800||28b|2d7|o
+Avion|h||||||29y|1yr|o
+BBC Hotel|h||||||21k|2jt|o
+Balbin|h|||Balbínova 26|||25i|2l8|o
+Barceló Old Town Praha|h|||Celetná 29|11000||27u|2il|o
+Barley|h|||Ječná 243/39a|||24k|2j3|o
+Barta a Tichý|h||||||1v6|28m|o
+Bed Lounge|h|||Dlouhá 2|11000||284|2hd|o
+Bella|h|3|||||2cv|3cu|o
+Best Western Bílá Labuť|h|3||Biskupská 9|11000||28s|2ks|o
+Best Western Hotel Moran|h|||Na Moráni 15|12000||243|2g5|o
+Betlem Club|h|||Betlémské náměstí 9|11000||26w|2g5|o
+Bijou de Prague|h|||Nerudova 43|11800||284|2an|o
+Bily Lev|h||||||27g|2ph|o
+Boho|h|||Senovážná 1254/4|110 00||27h|2jh|o
+Bonaparte|h|3|||||228|2by|o
+Bonsai|mh|||Nesměřická 398|19016||268|46t|o
+Bonvolon|ah||||||25p|2hg|o
+Bookquet|h|||Karoliny Světlé 27|11000||26s|2fb|o
+Botanique|h||||||292|2mb|o
+Botel Marina|h|||U Libeňského mostu 1|18000||2bw|2s1|o
+Botel Matylda|h|||Masarykovo nábřeží|||24s|2f5|o
+Botel Racek|h||||||1xs|2fh|o
+Boudnik Hostel|ah|||Dalimilova 254/4|||27g|2oy|o
+Buddha Bar Hotel Prague|h|5||Jakubská 8|11000||282|2ij|o
+Budget Apartment|h|||Kubelíkova 40|13000||26e|2pp|o
+Capital Apartments|mh|||Václavské náměstí 36|11000||268|2im|o
+Capri House|h||||||2b8|2iy|o
+Capsule Hostel Prague|ah|||Balbínova 21|||25h|2l4|o
+Carlton|h|4||Táboritská 18|130 00||26j|2ql|o
+Carol|h||||||2cu|2zr|o
+Castle Residence|h|4||Květinářská 755|18200||2g7|2of|o
+Central Hotel Praha|h||||||287|2im|o
+Century Old Town Prague|h|4||Na Poříčí 7|11000||28f|2k1|o
+Charles Bridge Apartments|h|||Cihelná 3|11800||286|2e4|o
+Charles Bridge Economic Hostel|ah|||Mostecká 4|11800||27t|2d6|o
+Charles Bridge Luxury Apartments|h|||U Lužického semináře 9|11800||27t|2dk|o
+Charming Flats Hroznová|mh|||Hroznová 4|11800||27h|2dl|o
+Chateau St. Havel|h|4|||||1td|2ol|o
+Chilli|ah||||||25b|2fs|o
+City Bell|h|3|||||23h|2lj|o
+City Centre|h|||Revoluční 1081/4|110 00||28i|2j7|o
+City Club Prague|h|||Sokolská 8|12000||232|2jm|o
+City Crown|h|||Bořivojova 687/90|13000||26l|2om|o
+City Inn|h|3||Hybernská 13|||27u|2kh|o
+CitySpot|h|||Jeruzalémská 956/10|||26x|2kb|o
+Clarion Hotel Prague|h||||||296|2ip|o
+Clarion Hotel Prague City|h|4||Tylovo náměstí 3|12000||24b|2k7|o
+Claris|h||||||24p|2n6|o
+Clementin Old Town|h|||Seminářská 4|11000||27i|2g4|o
+Clown & Bard Hostel|ah||||||26i|2ob|o
+Cosmopolitan Hotel|h|5||Zlatnická 3|11000||28k|2k9|o
+Courtyard Prague Airport|h|||Aviatická 1092/8|16100||2d5|1b4|o
+Courtyard Prague Flora|h||||||25j|2rx|o
+Crystal Palace|h||||||24s|2hu|o
+Dakura|ah|||Národní obrany 544/7|16000||2b5|2bm|o
+Dancing House|h||||||24i|2fa|o
+Davids Apartments|ah||||||28o|2mm|o
+Design Hotel Neruda|h|||Nerudova 44|11800||287|2ao|o
+Design Metropol|h|||Národní 33|11000||26j|2gs|o
+Designhotel Elephant|h|||Na Florenci 29|11000||28h|2lo|o
+Dolce Vita Suites|h||||||271|2gq|o
+Dominican|h|4|||||27c|2gi|o
+Domus Apartments|h|||U Půjčovny 5|11000||26x|2jw|o
+Domus Balthasar|h|||Mostecká 5|11800||27s|2d0|o
+Don Giovanni Hotel Prague|h|4||Vinohradská 2733/157a|130 20||25f|2wb|o
+Downtown|ah|||Národní 19|11000||26d|2g5|o
+Drunken Monkey Hostel|ah|||Pod Výtopnou 2|||287|2n5|o
+EA ApartHotel Melantrich|h|||Václavské náměstí 36|11000||26a|2im|o
+EA Hotel Crystal Palace|h|||Malá Štěpánská 17|110 00||24s|2hw|o
+EA Hotel Embassy Prague|h|||Petrská 1167/31|11000||293|2l8|o
+EA Hotel Rokoko|h|||Václavské náměstí 38|11000||268|2ip|o
+EA hotel New Town|h|||Žitná 525/28|||250|2is|o
+Elysee Hotel|h|||Václavské náměstí 43|11000||266|2j7|o
+Emmy|h||||||1ph|2t0|o
+Eurostars David|h||||||24w|2fm|o
+Eurostars Thalia|h|||Narodní 13|110 00||26b|2fx|o
+Exe City Park|h|||Opletalova 960/33|||26x|2kf|o
+Fairmont Golden Prague|h|||Pařížská 30|11000||293|2gl|o
+Fairy-Tale Prague From Lev i Sova|h||||||299|249|o
+Fleur de Lis Hotel|h|4||Slezská 832/55|13000||24t|2q7|o
+Florenc|h|||Krizikova 275/11|186 00||28o|2mo|o
+Fontána|ah||||||2b7|2bb|o
+Fortuna West|h||||||21t|1ox|o
+Four Seasons Hotel Prague|h|||Veleslavínova 1098/2a|11000||27x|2fd|o
+Friday|h|||Na Příkopě 13|110 00||276|2i4|o
+G'old Art Apartment|h|||U Svatého ducha 9/3|||28n|2gz|o
+Galileo|h|4|||||23o|2kt|o
+Garden Court|h||||||25o|2gr|o
+Garni Hotel Ronni|ah|||Rostovská 10|10100||22k|2pe|o
+Golden City Garni|h|3||Táboritská 3|130 00||26s|2qd|o
+Golden Crown|h||||||268|2h9|o
+Golden Eagle|h|||Karlova 5|11000||27h|2g4|o
+Golden Key|h||||||284|2b1|o
+Gorgeous Prague Rooms|mh||||||28c|2gy|o
+Grand Gru|mh||||||291|2ke|o
+Grand Hotel Bohemia|h|5||Králodvorská 4|11000||27x|2iq|o
+Grand Hotel Prague Towers|h|5||Kongresová 1655/1|14000||210|2k8|o
+Grand Mary|h||||||1sq|332|o
+Grand hotel Praha|h|||Staroměstské náměstí 22|11000||27o|2h8|o
+Grandior Hotel|h|5||Na Poříčí 42|11000||28l|2ld|o
+Green Garden|h|||Fügnerovo náměstí 4|12000||23f|2jq|o
+Green Lobster|h|||Nerudova 42|11800||286|2aq|o
+Gregory house|h||||||27k|2ng|o
+HC Hvězda Praha|mh|||Na Rozdílu 1|16000||2a8|21c|o
+HOLIDAY HOME - hotel, pension|mh|||Americká 425/37|12000||244|2lj|o
+Hasa|h|2||Sámova 1|10100||229|2o8|o
+Hector|h||||||27n|323|o
+Hergetův palác|h|||Cihelná 2|11800||280|2e3|o
+Hermitage Hotel Prague|h|||Svobodova 1|12800||22g|2ge|o
+Historic Center Apartments|h||||||272|2gr|o
+Historic Centre Apartmens III|h|||U Lužického semináře 22|11800||27y|2dy|o
+Hoffmeister|h|5||Pod Bruskou 144/7|11800||29e|2du|o
+Holiday Inn Prague Airport|h||||||2dp|1d6|o
+Holiday Inn Prague Congress Centre|h|4|||||20k|2iw|o
+Hostel Advantage|ah|||Sokolská 11|12000||23z|2je|o
+Hostel Alia|ah||||||20x|2n8|o
+Hostel Bridge|ah|||Karlova 10|11000||27f|2fl|o
+Hostel Centre|ah|||Sokolská 29|12000||24c|2jc|o
+Hostel Daniela|ah|||Jungmannova 5|11000||25q|2hg|o
+Hostel Elf|ah||||||27p|2o1|o
+Hostel Emma|ah|||Na Zderaze 1702/12|12000||250|2fz|o
+Hostel Florenc|ah|||Pod výtopnou 367/2|18600||287|2n6|o
+Hostel Jednota|ah||||||27n|2l5|o
+Hostel Kolbenka|ah||||||2ed|36r|o
+Hostel Milánská|ah||||||1uk|3hi|o
+Hostel Modra|ah|||K Letišti 916/8|16100||2aq|1h7|o
+Hostel Prague Tyn|ah|||Týnská 1053/19|11000||289|2hv|o
+Hostel Santini Prague|ah|||Nerudova 14|11800||287|2bn|o
+Hotel 16 U Svaté Kateřiny|h|4||Kateřinská 16|12800||23w|2hx|o
+Hotel 51|h|||Konzumní 253/14|19800||2cy|3c2|o
+Hotel ASKANIA|h|||Rostislavova 199/19|14000||216|2nw|o
+Hotel AXA|h|3||Na Poříčí 40|11000||28j|2l9|o
+Hotel Abri|h|3||Jana Masaryka 326/36|12000||23j|2mb|o
+Hotel Adler Praha|h|||V jirchářích 13|11000||25v|2gc|o
+Hotel Alpin Avion|h|||Budějovická 635/69|14000||1ul|2rl|o
+Hotel Ambassador - Zlatá Husa|h|5||Václavské náměstí 5|11000||26w|2ic|o
+Hotel Ametyst|h|4||Jana Masaryka 523/11|12000||237|2lf|o
+Hotel Andante|h|||Ve Smečkách 4|||254|2iq|o
+Hotel Arbes|h|3||Viktora Huga 299/3|15000||24i|2c9|o
+Hotel Ariston & Ariston Patio|h|4||Seifertova 65|130 00||274|2or|o
+Hotel Astoria|h||||||28a|2il|o
+Hotel Atlantic|h|3||Na Poříčí 9|11000||28i|2k4|o
+Hotel Atos|h|||Mělnická 13|150 00||25r|2cr|o
+Hotel Aurus|h|||Karlova 3|11000||27h|2g2|o
+Hotel Belvedere|h|||Milady Horákové 479/19|17000||2b4|2jr|o
+Hotel Beránek|h|3||Bělehradská 110|12000||24b|2kg|o
+Hotel Bishop's House|h|||Dražického náměstí 6|11800||27y|2d7|o
+Hotel Bohemians|h|||Modřanská 1107/51|14700||1w2|2er|o
+Hotel Bridge|h|3|||||2ca|3mx|o
+Hotel Brixen|h|||Sokolská 44|12000||245|2ji|o
+Hotel CLEMENT|h||||||294|2jz|o
+Hotel CUBE Prague|h||||||25o|2g0|o
+Hotel Caesar Prague|h|||Myslíkova 15|110 00||256|2g2|o
+Hotel Chodov|h||||||1un|34l|o
+Hotel City Central de Luxe|h|||Sokolská 21|12000||244|2jd|o
+Hotel Cloister Inn|h|||Konviktská 14|11000||26o|2fs|o
+Hotel Coronet|h||||||203|2iw|o
+Hotel Czechia|h|||Myslíkova 26|12000||257|2gg|o
+Hotel DAP|h|3||Vítězné náměstí 4|16000||2b8|29y|o
+Hotel DUM|h|||Kutilova 3061/2|14300||1mz|2h6|o
+Hotel DaVinci Wenceslas Square|h|||Sokolská 25|12000||247|2je|o
+Hotel Dar|h|||Kožná 12|11000||27i|2hb|o
+Hotel Elite Prague|h|||Ostrovní 32|11000||261|2gm|o
+Hotel Essence|h||||||27a|2jh|o
+Hotel Fontána|h|3|||||1uk|3ij|o
+Hotel Globus ***|h|3||Gregorova 2115/10|14800||1t4|2wo|o
+Hotel Golden Star|h|4||Nerudova 171/48|11800||285|2ae|o
+Hotel Harfa|h|||Drahobejlova 1058/17|||2cq|2zk|o
+Hotel Harmony|h|3||Na Poříčí 1064/31|11000||28m|2l4|o
+Hotel Haštal Prague Old Town|h|4||Haštalská 16|11000||28u|2i8|o
+Hotel Hormeda|h||||||280|230|o
+Hotel ILF|h|3||Budějovická 743/15|14000||1vx|2pi|o
+Hotel Ikono|h|||Míšeňská 8|11800||27y|2di|o
+Hotel International|h|4||Koulova 15|16000||2dx|29g|o
+Hotel Jewel|h|||Rytířská 3|11000||26y|2h4|o
+Hotel KLARINN|h|||U Železné lávky 14|11800||28w|2eb|o
+Hotel Karlin|h|||Sokolovská 161/71|18600||29k|2ov|o
+Hotel King David Prague|h|5||Hybernska 42|110 00||27m|2lk|o
+Hotel Kings Court Prague|h|5||U Obecního domu 3|11000||283|2j4|o
+Hotel Klaret Praha|h|||Cukrovarská 144/60|19600||2ph|3bl|o
+Hotel Koruna|h|3||Opatovická|||25n|2gb|o
+Hotel Květnice|h|||Na Květnici 10|14000||20a|2m9|o
+Hotel Libero|h|3|||||23m|2ag|o
+Hotel Liliová|h|||Liliová 18|11000||27d|2fx|o
+Hotel Lippert|h|||Mikulášská 2|11000||27w|2gt|o
+Hotel Luník|h|||Londýnská 609/50|12000||24e|2kr|o
+Hotel Machova|h|3||Máchova 513/11|12000||23f|2mk|o
+Hotel Majestic Plaza Prague|h|4||Štěpánská 33|11000||25e|2ia|o
+Hotel Melantrich|h|||Melantrichova 5|11000||278|2h6|o
+Hotel Merkur|h|||Těšnov 1162/9|110 00||290|2lc|o
+Hotel Monastery|h|||Strahovské nádvoří 13|11800||27r|28f|o
+Hotel Mondeo|h|3||Kutnohorská|||20k|3is|o
+Hotel Moods|h|||Klimentská 2006/28|110 00||294|2jw|o
+Hotel Mucha|h||||||291|2mt|o
+Hotel NOIR|h|||Legerova 35|12000||23x|2jp|o
+Hotel Na Zámečku|h||||||1yc|31k|o
+Hotel Nosal|h|4||U Michelského lesa 1157|||1tm|2un|o
+Hotel Opera|h|4|||||295|2lf|o
+Hotel Orion|h|3||Americká 361/9|12000||23i|2m2|o
+Hotel Otar|h|3||Sevřená 8|14000||1yz|2lh|o
+Hotel Oya|h|3||Na Pankráci 109|14000||1yp|2ln|o
+Hotel Palác U Kočků|h|||Jilská 9|11000||27g|2gk|o
+Hotel Pankrác|h|3||Na Pankráci 76|14000||1yn|2lg|o
+Hotel Paříž|h|5||U Obecního Domu 1080/1|110 00||282|2iz|o
+Hotel Peko|h||||||1zo|2uo|o
+Hotel Perla|h|||Perlová 1|11000||26t|2h7|o
+Hotel Petr|h||||||255|2bv|o
+Hotel Pod Věží|h|||Mostecká 2|11800||27u|2d7|o
+Hotel Populus|h|||U Staré cihelny 11|13000||27q|2yc|o
+Hotel Praga|h|||Plzeňská 560/29|||23m|2a9|o
+Hotel Praga 1|h|||Žitná 5|110 00||254|2hi|o
+Hotel Prague Star|h||||||259|2is|o
+Hotel Questenberk|h|||Úvoz 15|11800||27v|28r|o
+Hotel Raffaello|h|||Legerova 54|12000||249|2ju|o
+Hotel Residence Malá Strana|h||||||25r|2cw|o
+Hotel Residence Select|h|||Sokolská 34|12000||23v|2jj|o
+Hotel Rott|h|||Malé náměstí 4|11000||27o|2go|o
+Hotel S42|h|||Sokolská 42/1797|12000||244|2ji|o
+Hotel SIS|h|||Rostislavova 253/17|14000||215|2nw|o
+Hotel Saint George|h|4||Tyršova 2|12000||23r|2jj|o
+Hotel Sanssouci|h||||||1vy|2fp|o
+Hotel Savoy|h|4||Keplerova 6|11800||282|285|o
+Hotel Slavia|h||||||22k|2wf|o
+Hotel Sunflower|h|||Oldřichova 31|12800||21u|2j8|o
+Hotel Svornost|h|3||Novozámecká 284|||288|3n0|o
+Hotel Tivoli|h|||Sokolská 1794/48|12000||247|2jh|o
+Hotel Tyl|h|4||Tylovo náměstí 5|12000||24e|2k6|o
+Hotel U Prince|h|||Staroměstské náměstí 29|11000||27k|2gy|o
+Hotel U Zlaté studně|h|5||U Zlaté studně 4|11800||28s|2cm|o
+Hotel Union Praha|h|4||Ostrčilovo náměstí 4|12800||21n|2i8|o
+Hotel Waldstein|h|||Valdštejnské náměstí 6|11800||28e|2cx|o
+Hotel Wertheim|h|||Karlovarská 51|16300||24h|1oo|o
+Hotel Zlatá Váha|h|||Senovážné náměstí 21|11000||27c|2kb|o
+Hotel garni WOLF|h|3|||||1ys|3bt|o
+Hotel iNOS|h||||||1zs|2hv|o
+Hotel Čertovka|h|||U Lužického semináře 2/85|118 00||27t|2dn|o
+Ibis Praha Wenceslas Square|h|||Kateřinská 36|12000||24d|2iy|o
+Imperial|h|||Na Poříčí 15|11000||28k|2kg|o
+Iris Hotel Eden|h|4||Vladivostocká 2|10000||22j|2v9|o
+Iron Gate Hotel & Suites|h|5||Michalská 436/19|11000||27d|2gu|o
+Ivka|h||||||2g3|37j|o
+Jalta|h|||Václavské náměstí 45|11000||264|2j9|o
+Jasmín|h|3||Skloněná 515|||2b7|2zb|o
+Jecna Holiday Apartments|mh|||Ječná 32a|12000||24g|2iq|o
+Jelení dvůr|h|3||Jelení 197/7|||29b|293|o
+Jerome House|h|||V Jirchářích 13|11000||25v|2g9|o
+Julián|h|||Elišky Peškové 11|15000||255|2cq|o
+Juliš|h|4||Václavské náměstí 22|11000||26i|2i6|o
+Jump In|ah||||||27g|2p9|o
+Kampa|h|4|||||26k|2d3|o
+Kampa Garden|h|||U Sovových mlýnů 9|11800||27d|2dj|o
+Kanárek|h|||Proti Proudu 1284/6|10200||1xw|3dj|o
+Kačerov|mh||||||1v3|2rw|o
+Kent Ridge Loft 2|h|||Sokolská 22|12000||23e|2jl|o
+King George|h|3||Liliová 10|11000||277|2fy|o
+Kinsky Garden|h||||||25a|2c2|o
+Klinika na Hanspaulce|h||||||2e3|25o|o
+Kolej Arnošta z Pardubic|h|||Voršilská 1|11000||25w|2fz|o
+Kotlářka|mh|3||Viktora Huga 299/3|15000||23a|1zf|o
+Koubkova Apartment|h|||Koubkova 8|12000||23j|2k6|o
+Krystal|h|3||José Martího 2|16200||29p|1v6|o
+La Ballerina|h|||Dittrichova 1942/20|12000||24q|2fo|o
+La Fenice|h||||||250|2o8|o
+LaNoblessa 2|h|||Legerova 45|12000||248|2jo|o
+Le Palais|h|5||U Zvonařky 1|12000||22y|2kx|o
+Le Papillon|ah|||Jungmannova 5|11000||25r|2hg|o
+Legerova 19|h||||||23d|2jt|o
+Legie|h|||Sokolská 33|12000||24g|2jc|o
+Leon D'Oro|h|||Havelská 496/29|11000||27f|2hh|o
+Liberty|h|||28. října 11|11000||26v|2hn|o
+Libuše|mh||||||2dh|23p|o
+Little Quarter|ah|||Nerudova 21|11800||284|2b6|o
+Louis Leger|h|||Legerova 9|12000||234|2jt|o
+Luma Terra|ah|||Legerova 72|120 00||24r|2jt|o
+MH apartments|h|4||Vyšehradská 26|||23h|2gj|o
+Majestic Plaza|h||||||25f|2ib|o
+Mamaison|h|4|||||24s|2it|o
+Mandarin Oriental Prague|h|5||Nebovidská 459/1|11800||273|2cv|o
+Mango|ah|||Míšeňská 68/8|11800||27y|2di|o
+Maria Prag|h|||Opletalova|||26l|2k4|o
+Marianeum|h||||||23d|2mg|o
+Masarykova kolej|h|||Thákurova 1|16000||2bm|27l|o
+Meritum|h|3||Staré náměstí 14/8|16100||261|1mn|o
+Metamorphis|h|||Týn 10|11000||280|2i2|o
+Metropolitan|h|3|||||28w|2ih|o
+Michelangelo Grand Hotel|h|||Vladislavova 1477/20|110 00||262|2h9|o
+Michle|h||||||1yx|2pp|o
+Minihotel Vitex|h|||Pravá 619/6|14700||1yf|2hc|o
+Minimol.cz|mh|||Hradecká 2325/7|13000||255|2sx|o
+Mira|h|3||Vlastislavova 7|14000||21h|2n5|o
+Miss Sophie's Charles Bridge|h|||Malostranské náměstí 28|118 00||27y|2ce|o
+Miss Sophie's Downtown|h|||Opletalova 39|110 00||273|2kk|o
+Miss Sophie's New Town|h|||Melounová 3|12000||24g|2is|o
+Miss Sophie's New Town & Wellness|ah|||Melounová 3|120 00||24g|2is|o
+Modern Cozy Apartment|h|||Wenzigova 15|12000||239|2k4|o
+Mojo Inn Hostel|ah|||Řeznická 662/17|11000||259|2hx|o
+Monastery garden|h||||||290|2i7|o
+Moods Charles Bridge|h|4||Náprstkova 274/6|110 00||26z|2fg|o
+Mosaic House Design Hotel|h|||Odborů 4|12000||252|2gd|o
+Mušketýr|h|||Mezibranská 13|11000||25d|2jg|o
+My Hotel Apollon Prague|h|||Hartigova 1086/158|13000||291|2ws|o
+Myo Hotel Caruso|h||||||291|2h2|o
+Mysterius Hotel Carnival|h|4||Masná 9|11000||28e|2hz|o
+NABO Apartments|mh|||Na Bojišti 22|12000||244|2j9|o
+NH Collection Prague|h|||U Mrázovky 1566|15000||22x|2a6|o
+NH Collection Prague Carlo IV|h|5||Senovážné náměstí 13/991|11000||27j|2kq|o
+Na Kampě|mh|||Na Kampě 12|11800||27j|2du|o
+Na staré poště|mh|||Gotthardská 54/2|16000||2cd|2du|o
+Nabucco|h|4||Ctiradova 575/16|14000||21n|2ng|o
+National Museum Apartments|h||||||251|2kp|o
+Nosticova Apartments|h|||Nosticova 1|11800||26z|2d2|o
+Novotel Praha Wenceslas Square|h|||Kateřinská 38|12000||24e|2j5|o
+Numa Prague Root|h|||Malá Štěpánská 13|||24t|2ht|o
+Nyx|h|||Panská 9|11000||26w|2j4|o
+OREA Hotel Andel's|h|4|||||239|2c2|o
+OREA Place Seno|h|||Senovážná 1394/8|||27l|2jh|o
+Oasis Prague Apartments|h||||||28y|2kj|o
+Occidental Praha Five|h|4|||||223|2bz|o
+Old Prague Hotel|h|||Skořepka 421/5|11000||26u|2gp|o
+Old Prague House|ah|||Náprstkova 214/7|11000||270|2fq|o
+Old Time Hotel|h|||Lublaňská 27|12000||23h|2k8|o
+Old Town Apartments|h|||Národní 24|11000||26d|2gl|o
+Old Town Prague|h|||Václavské náměstí 36|11000||269|2io|o
+Old Town Spirit|h|||Samcova 5|110 00||297|2kk|o
+Old Town Square Hotel|h|||Staroměstské náměstí 20|11000||27q|2hc|o
+Olympik|h|4||Sokolovská 615/138|18600||2aw|2ub|o
+One Room Hotel|h|5||Mahlerovy sady 1|13000||263|2pl|o
+Onefam Home Hostel Prague|ah|||Hybernská 1008/22|11000||27r|2ko|o
+Onefam Míru Hostel Prague|ah|||Slezská 1357/1|12000||24o|2lv|o
+Onefam Old Town Hostel Prague|ah|||Národní 17|11000||26c|2g3|o
+Ostaš|h||||||27i|2o5|o
+Ostrůvek|h|||Na Ostrůvku 2|14000||220|2mb|o
+Otakar|h|3||Otakarova 3|14000||21v|2mg|o
+Paulina|h||||||1vo|2ss|o
+Pension 15|ah||||||26p|2nz|o
+Pension Alabastr|mh|||Školská 20|11000||25h|2i6|o
+Pension Atelier12|mh|||Na Valech 12|16000||2af|2d2|o
+Pension Berta|h||||||1r6|34n|o
+Pension Beta|ah|||Jaromírova 46|12800||21l|2ju|o
+Pension Brezina|h|||Legerova 39|12000||244|2jp|o
+Pension Corto|mh|||Havelská 15|11000||277|2h5|o
+Pension Dientzenhofer|h||||||271|2d7|o
+Pension Easy Journey|h|3|||||23p|2ag|o
+Pension Green Garland|h||||||27a|2g7|o
+Pension Hanspaulka|mh|||Za Hanspaulkou 877/9|||2d6|24r|o
+Pension Karlova|mh|||Karlova 186/8|11000||27f|2fj|o
+Pension Karnet|mh|||Nad Rokoskou 5|||2g9|2or|o
+Pension Luna|ah||||||28j|2x1|o
+Pension Pohádka|mh|||Valdštejnská 4a|11800||28z|2dr|o
+Pension Tara|mh|||Havelská 15|11000||277|2h4|o
+Pension U Akátu|mh||||||1x7|2ou|o
+Pension U Lilie|mh|||Liliová 15|11000||27d|2ft|o
+Pension Větrný mlýn|mh|||Ruzyňská 96/3|16100||26u|1oo|o
+Penzion Chaloupka|mh|||Nad hradním vodojemem 794/83|16200||298|233|o
+Penzion Palouček|mh||||||20c|2la|o
+Penzion Paťanka|mh|3||Paťanka 200/4|16000||2f7|28b|o
+Petrin Tower Residence|h|||Mělnická 8|15000||25u|2cw|o
+Post Hostel|ah||||||24a|2n8|o
+Praga Apartment Tyrsova|mh|||Tyršova 14|12000||23s|2k3|o
+Prague Castle Romantic Apartments|h|||U Lužického semináře 18|11800||27x|2dw|o
+Prague Center Apartments|h|||U Lužického semináře 6|11800||27u|2dp|o
+Prague Central Camp|ah||||||295|2vp|o
+Prague Centre Apartments|ah|||Odborů 3|12000||255|2gh|o
+Prague Centre Plaza|h|||Fügnerovo náměstí 1|12000||23m|2jk|o
+Prague Centre Superior|h|||Legerova 32|12000||23n|2jw|o
+Prague Dream Hostel|ah|||Ve Smečkách 600/23|11000||25m|2iv|o
+Prague Golden Age|h|||Havelská 18|11000||275|2ha|o
+Prague Hostel Cathedral|ah||||||247|2lr|o
+Prague Inn|h|4||28. října 15|11000||26y|2hr|o
+Prague Marriott Hotel|h|5||V Celnici 8|11000||280|2k3|o
+Prague Season|h|4||Legerova 24|12000||23f|2jx|o
+Prague Square Hostel|ah|||Melantrichova 10|11000||27d|2h6|o
+PrahaJoa Guesthouse|ah|||Radlická 648/52|15000||21w|2c5|o
+Prokop|h||||||1vb|2am|o
+Pytloun|h|||Václavské náměstí 16|11000||26n|2i6|o
+Q Aurea|h||||||262|2h6|o
+Quentin Prague Hotel|h||||||285|2fp|o
+Radisson Blu|h|||Žitná 8|12000||251|2hk|o
+Ragtime hostel|ah||||||25v|2gg|o
+Ramada Airport Hotel Praha|h||||||2ba|1fv|o
+Ramada Prague City Centre|h|||Václavské náměstí 41|11000||267|2j6|o
+Red and Blue Design Hotel|h||||||254|2bq|o
+Residence Agnes|h|||Hastalska 19|||28y|2ii|o
+Residence Belgická|h||||||23j|2li|o
+Residence Bologna|h|||Konviktská 263/5|11000||26q|2fq|o
+Residence Jana|mh||||||2af|24h|o
+Residence Ječná 35|h|||Ječná 35|12000||24l|2it|o
+Residence Malostranská|h|||Malostranské náměstí 24|11800||27y|2co|o
+Residence NAVITONI|mh|||Na Výtoni 8|12800||22m|2fz|o
+Residence Pinkas Prague|h|||Křemencova 10|11000||25g|2g9|o
+Residence Praha|h||||||26x|2qa|o
+Residence Tabor|ah||||||26t|2q9|o
+Residence Trafick|h|4||Bohdalecká 1576/23c|10100||208|2um|o
+Restaurace a pension Školička|h|||Klíčovská 11|||2g8|353|o
+Rezidence Dvořák|h|||Na Kampě 3|11800||27g|2dn|o
+Ritchie’s hostel & hotel|h|||Karlova 9|11000||27h|2g5|o
+Riviera|h|||Hroznová 4|11800||27i|2dl|o
+Roma|h|4|||||26d|2cm|o
+Royal Bellezza Apartments|h|||Legerova 48|12000||244|2ju|o
+Royal Court Hotel|h|||Wenzigova 1873/6|12000||236|2jo|o
+Royal Palace Hotel|h||||||28f|2dg|o
+Royal Standard|h|||Rašínovo nábřeží 38|12800||22o|2fi|o
+Royal plaza|h|||Římská 4|12000||259|2k9|o
+Safestay Hostel|ah|||Ostrovní 131/15|11000||260|2gb|o
+Sazava dormitory|ah|||Chemická 952|14800||1p8|31q|o
+Sebastián airbnb|mh|||Na Valech 284/14|||2ae|2d0|o
+Selský dvůr|h|4||K Horkám 47/56|10200||1xk|3aj|o
+Siesta|ah||||||2au|34m|o
+Silenzio|h||||||2bu|265|o
+Sir Toby's|ah|||Dělnická 1155/24|17000||2c7|2op|o
+Sir Toby's Midtown|ah|||Dalimilova 10|130 00||27h|2p4|o
+Sklep|mh|||Seifertova 53|13000||276|2o7|o
+Skyhotel Prague|h||||||267|1m0|o
+Slezská Rybárna|h|||Balbínova 8|12000||250|2ku|o
+Sophie's Hostel|ah||||||24f|2iv|o
+Sovereign|h|4||Politických vězňů 916/16|11000||26c|2jq|o
+Sporthostel Scandinavia|ah|||Ztracená 737|16100||26c|1lt|o
+Start|h|||Branická 146|14700||1tr|2jf|o
+Statek U Škodů|mh||||||1z2|4e0|o
+Step|h||||||2bs|2yt|o
+TOP HOTEL Praha|h||||||1v2|320|o
+Taurus|h|4||Vinohradská 105/137|130 00||253|2q2|o
+The Charles Hotel|h|||Josefská 1|11800||27x|2ct|o
+The Clock Inn|ah||||||25f|2gq|o
+The Cloud One|h|||Hybernská 2140/17|11000||27r|2le|o
+The Gold Bank|h|||Opletalova 40|11000||27p|2l7|o
+The Grand Mark Prague|h|||Hybernská 12|11000||27r|2k1|o
+The ICON Hotel & Lounge|h|||V Jámě 1263/6|110 00||25t|2i7|o
+The Julius|h||||||27g|2js|o
+The Madhouse Hostel|ah|||Spálená 39|11000||262|2gr|o
+The Manes Boutique Hotel|h|4||Myslíkova 20|12000||255|2g7|o
+The President|h|||Náměstí Curieových 1/100|110 00||298|2gt|o
+The RoadHouse Prague|ah|||Náprstkova 275/4|11000||270|2fd|o
+The Viaduct Suites & More|h|||Za Poříčskou bránou 354/19|18600||28v|2mw|o
+Theatrino|h|4||Bořivojova 1216/53|13000||26q|2py|o
+Three Golden Crowns|h|||Malostranské náměstí 11|11800||27w|2c1|o
+Tkalcovský dvůr|h|||U Lužického semináře 28|11800||282|2e1|o
+Travek&Joy|ah||||||25l|2gr|o
+U Bubeníčků|ah|||Myslíkova 8|12000||250|2fq|o
+U Cervene zidle - Red Chair Hotel|h|||Liliová 4|11000||271|2fy|o
+U Hroznu|mh||||||27f|2dl|o
+U Jezulátka|h|||Na Kampě 10|11800||27l|2du|o
+U Krále Karla|h|||Úvoz 4|11800||285|2ab|o
+U Kříže|h|||Újezd 20|11800||26a|2cn|o
+U Medvídků|h|3||Na Perštýně 7|11000||26l|2gk|o
+U Páva|h|4||U Lužického semináře 32|11800||284|2dz|o
+U Schnellů|h|||Tomášská 2|11800||287|2cq|o
+U Staré cesty|mh|||Nad hradním vodojemem 11/29|16200||299|24j|o
+U Staré paní|h||||||275|2gu|o
+U Svaté Ludmily|ah|||Francouzská 585/1|12000||24c|2lv|o
+U Svatého Jana|h|3||Vyšehradská 28|12800||23k|2gh|o
+U Tří pštrosů|h||||||27t|2dc|o
+U Zlaté podkovy|h|||Nerudova 34|11800||286|2aw|o
+U Zlaté růže|ah|||Thunovská 21|11800||28a|2bn|o
+U Zlatého gryfa|h||||||27j|2co|o
+U Zlatého kola|h|||Nerudova 28|11800||286|2b1|o
+U Zlatého stromu|h|||Karlova 6|11000||27e|2fh|o
+U Zlatých nůžek|h|||Na Kampě 6|11800||27k|2do|o
+U dvou zlatých klíčů|h|||Spálená 31|110 00||25y|2gs|o
+U tří čápů|h|||Valdštejnské náměstí 8|11800||28h|2cr|o
+U Černé hvězdy|h|||Seminářská 177/6|11000||27j|2g4|o
+U Černého orla|h|||Mostecká 11|11800||27s|2cx|o
+U Šemíka|h|3||Vratislavova 36|12800||21t|2gw|o
+U Šuterů Boutique Hotel|h|||Palackého 722/4|||262|2hr|o
+Ubytovna Areál Hloubětín|ah||||||2dd|3fk|o
+Ubytovna Třineckých železáren|h||||||20q|2le|o
+Ubytovna U Svobodárny|ah||||||2d0|304|o
+Ubytování Lomnická 545|ah|||Lomnická 545|198 00||27g|3kf|o
+Unitas Residence|h|4||Bartolomějská 308/9|110 00||26k|2g0|o
+Univerzitní hotel Opitzův dům|h||||||27q|2hv|o
+Ventana|h|||Celetna 7|110 00||27v|2ht|o
+Victor|h|||Husitská 72|13000||27o|2p9|o
+Vienna House Diplomat Prague|h|||Evropská 15|16000||2b8|28j|o
+Vila Edita|mh|||Glinkova 6|16000||2b2|276|o
+Vila Lanna|h|||V Sadech 1|16000||2c4|2de|o
+Villa|h|4|||||266|2y6|o
+Villa Assen|h||||||20x|2u1|o
+Villa Voyta|h||||||1qb|2of|o
+Větrník|mh||||||281|1xr|o
+W|h|||Václavské náměstí 25|11000||26d|2iw|o
+Wandering Praha B&B|mh|||Slezská 1357/1|12000||24p|2lv|o
+Wellness Rooms Central|ah|||Ve Smečkách 1593/19|11000||25j|2iu|o
+William|h|||Hellichova 455/5|11800||26y|2cn|o
+Winston Churchill Residence|h||||||27k|2o3|o
+Zámecký hotel|h|3|||||2ow|3kp|o
+cartas|ah||||||292|2mr|o
+hotel Rohožník|h||||||23k|4h6|o
+hotel Vladař|h||||||1ug|2lo|o
+ibis Praha Mala Strana|h|||Plzenska 14|15000||23m|2bi|o
+ibis Praha Old Town|h|||Na Poříčí 5|11000||28e|2jw|o
+Černý slon|h|||Týnská 1|11000||27y|2hh|o
+Český statek|h||||||28d|3oy|o
+Приют моряка|mh||||||24q|2jb|o
+Vinohradský dům|ap||25|Legerova 758/60|120 00||24d|2jt|mo
+Airbnb for Bitcoin|ap||1|Na Maninách 1615/2|17000||2bj|2q0|mo
+A&a|ap|||Blahníkova 637/7|130 00||279|2ok|mo
+Ai Quattro Angeli|ap|||Opatovická 163/11|11000||25o|2g8|mo
+Amadeus|ap|||Uhelný trh 1|11000||26r|2gv|mo
+Apartment Konvikt|ap|||Konviktská 997/13|110 00||26s|2fz|mo
+Apartment Vltava Prague|ap||||||256|2d0|mo
+Appartement touristique (nom non renseigné)|ap||||||225|2hv|mo
+Appartement touristique (nom non renseigné)|ap||||||23s|2lf|mo
+Art House Apartments by Adrez|ap|||Křižovnická 12|11000||282|2fp|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||2cw|3jj|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||28h|2nf|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||24p|2lu|mo
+Bytovka stará Hostivařská přehrada|ap||||||1ty|3el|mo
+Celetná 27 Residence|ap||||||27t|2ih|mo
+City Nest|ap||||||25y|2ha|mo
+Emporio|ap||||||28r|2ja|mo
+Franz By Zeitraum Apartments|ap|||Opletalova 1683/41|||274|2kk|mo
+Gabby's Place Apartment - short term rentals|ap|||Vojtěšská 6|11000||258|2fk|mo
+Germany|ap|||náměstí Bratří Synků 3/7|14000||21b|2mt|mo
+Harry Potter apartments|ap||||||25t|2fk|mo
+Hunger Wall Residence|ap|||Plaská 8|15000||25z|2cx|mo
+Hôtel (nom non renseigné)|h||||||24i|2fh|mo
+Hôtel (nom non renseigné)|h||||||1tx|2y8|mo
+Luxury Apartments Prag|ap|4|||||26n|2u1|mo
+Luxury apartment Spálená|ap||||||25h|2gn|mo
+MOOo Downtown|ap||||||255|2gb|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1h2|2da|mo
+Maison d'hôtes (nom non renseigné)|mh||||||24l|1r2|mo
+NaNa Flat|ap|||Rubešova 72/9|12000||258|2kc|mo
+Nobilis Residence Prague|ap|||náměstí I. P. Pavlova 1787/1|120 00||24m|2jj|mo
+Old Town Jewel Apartments|ap|||Elišky Krásnohorské 10/2|11000||28n|2gw|mo
+Prague apartment|ap|||Na Slupi 141/7|12800||22a|2h8|mo
+Pragueforyou Apartments|ap|||Řehořova 969/21|13000||27k|2n6|mo
+Pragueforyou apartments|ap|||Hybernska 1010/26|110 00||27r|2kt|mo
+Residence 44|ap|||Pobřežní 44|18600||29n|2ot|mo
+Residence V Tůních 14|ap||||||24w|2it|mo
+Roof apartments|ap||||||252|2mj|mo
+Týn Yard Residence|ap|||Týn 637/7|110 00||283|2i1|mo
+Wine Pension Prague|ap|||Hubičkova 1396/27|14300||1k9|2i6|mo
+Žižkov Cosy Studio Apartments|ap|||Víta Nejedlého 18|||26s|2p1|mo

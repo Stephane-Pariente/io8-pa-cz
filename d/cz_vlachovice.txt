@@ -1,0 +1,13 @@
+@cz_vlachovice|49.5|15.9|cz|Vlachovice
+Turistická chata Sklené|ah||10||||un|u3|o
+Chata Duha|mh||||||uz|10n|o
+Horník|h||||||tj|11h|o
+Horácko|mh||||||uz|11f|o
+Hotel Medlov|h||||||w8|16x|o
+Hotel Pavla|h||||||tl|13l|o
+Hotel u Loubů|h|3|||||vl|11k|o
+Penzion Fryšava|mh||||||109|15f|o
+Penzion Fryšavský ledovec|mh||||||105|12l|o
+Penzion Sykovec|h||||||uz|12d|o
+Apartmány Tři studně|ap||5||||v3|110|mo
+Rekreační středisko Na Mýtince|ch||||59231||tt|13g|mo

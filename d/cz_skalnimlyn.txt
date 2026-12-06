@@ -1,0 +1,4 @@
+@cz_skalnimlyn|49.2|16.6|cz|Skalní mlýn
+Penzion U Ježků|mh||||||164|v0|o
+Skalní mlýn|h|3||96|67801||19h|u2|o
+Ubytovani u Macochy|mh||||||1ac|13u|o

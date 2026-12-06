@@ -1,0 +1,8 @@
+@cz_bzenec|48.8|17.1|cz|Bzenec
+Chateau Müller|mh|||Horní náměstí 31/11|69681||1cm|1ag|o
+Fürstova vila|mh|||Horní náměstí 36|69681||1cj|1ao|o
+Hotel Junior|h||||||1bz|1ad|o
+Hotel Lidový dům|h||||||1bt|1as|o
+Penzion Alfa|mh||||||1gv|1sp|o
+Penzion Beta|h||||||1ca|19u|o
+U Zámku|mh||||||1s5|1jv|o

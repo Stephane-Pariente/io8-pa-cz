@@ -1,0 +1,11 @@
+@cz_karlstejn|49.8|14.0|cz|Karlštejn
+Romantický Hotel Mlýn Karlštejn|h||21|329|26718||zd|1fe|o
+Karlštejn|h|4|||||12c|1gd|o
+Koruna|h||||||124|1fq|o
+Penzion Bellevue - Vyhlídka Karlštejn|mh|||Budňanský potok 31|26718||11t|1f6|o
+Penzion Hájovna u Dubu|mh||||||14w|1fa|o
+Penzion Karlštejn|mh|||201|26718||10u|1cs|o
+Penzion Vinice|mh||||||112|1fi|o
+Pod Dračí skálou|mh|||130|26718||13t|1f9|o
+U Janů|mh|||90|26718||128|1ft|o
+U královny Dagmar|mh|||2|26718||12j|1gq|o

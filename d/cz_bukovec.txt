@@ -1,0 +1,4 @@
+@cz_bukovec|49.4|18.6|cz|Bukovec
+Ubytovna Gorol|ah||5||||1af|1bs|o
+Hotel Kempa|h|3||180|73985||17i|1tn|o
+Wellness Hotel Bahenec|h||||||1e7|1qm|o

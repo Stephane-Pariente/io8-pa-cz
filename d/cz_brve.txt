@@ -1,0 +1,8 @@
+@cz_brve|49.9|14.1|cz|Břve
+Domov důchodců|h||||||1e6|186|o
+Pension Drusus|mh||||||141|1ek|o
+Sporthotel Hostivice Břve|h|||Hájecká 1866|25301||1aw|15f|o
+Apartmány Gráf|ap||||||18b|xv|mo
+Appartement touristique (nom non renseigné)|ap|||Ke Stromečkům 1527|25301||1d8|151|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||194|113|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1e1|177|mo

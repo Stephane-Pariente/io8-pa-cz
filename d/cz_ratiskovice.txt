@@ -1,0 +1,5 @@
+@cz_ratiskovice|48.8|17.0|cz|Ratíškovice
+Hotel Vinohrad|h||||||14u|x1|o
+Penzion U Tomáše|mh|||Baťovka 502|69602||zi|165|o
+Penzion U Zámku Milotice|mh||||||17t|12a|o
+vinařství Ehrlich|h||||||14s|x2|o

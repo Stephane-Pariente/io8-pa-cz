@@ -1,0 +1,13 @@
+@cz_havirov|49.6|18.3|cz|Havířov
+U Jelena|h||16||||1mj|wc|o
+Penzion Urban|mh||3||||1fw|177|o
+Boršičanka|mo||||||1fz|y1|o
+Country Motorest|mo||||||1j6|1gy|o
+Hotel Impuls|h|||U Hřiště 1324/13b|73564||1in|173|o
+Restaurace a penzion U Lesa|mh||||||1bt|1a1|o
+U Balona (Slezský pivovar)|mh|||Selská 1329/43|736 01||1bo|11d|o
+Vulture|mh|||U Pošty 371/4|73564||1k9|16a|o
+Zámek Havířov|h||||||1g2|vz|o
+Hôtel (nom non renseigné)|h||||||1jq|1e1|mo
+Motel (nom non renseigné)|mo||||||1g4|vr|mo
+Vila u Urbana|ap||||||1g0|17c|mo

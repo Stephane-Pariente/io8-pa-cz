@@ -1,0 +1,30 @@
+@cz_cheb|49.9|12.2|cz|Cheb
+Modrý Věžák|h|3|36|Dyleňská 1205/24|35002||1at|1co|o
+Barbarossa|h|||Jateční 7|35002||1dk|1b7|o
+Hanibal|mh||||||1cn|1ae|o
+Hotel Hvězda|h|||náměstí Krále Jiřího z Poděbrad 19|35002||1dj|1bo|o
+Hotel Monika|h|||Svobody 533/9|35002||1d5|1bx|o
+Hotel Slávie|h|4||Svobody 75/32|35002||1cp|1c7|o
+Hotel Zlatý Vrch|h||||||1g6|1e7|o
+Papírna|mh|||Svatopluka Čecha 1|35002||1dl|1bz|o
+Pension Eger|mh|||Svobody 18|35002||1cz|1bw|o
+Pension Marika|mh|||Nerudova 14|35002||1d4|19e|o
+Pension Mašek|mh||||||1db|13o|o
+Pension Pergola|h|||114|35002||yt|1h8|o
+Pension U Kata|mh|||Židovská 17|35002||1dp|1an|o
+Pension U stříbrného jelena|h|||151|35002||yg|1hl|o
+Penzion & Café Nasvahu|mh||||||1fj|1al|o
+Penzion Afrika|mh|||Růžová 369|35002||1e3|1an|o
+Penzion Dolíček|mh||||||17x|1bg|o
+Penzion U Vlčků|mh|||Májová 40|35002||1cy|1c5|o
+Resort Stein|h|||10|350 02||1fw|11k|o
+SK Delfín Jesenice - Cheb|h||||||1f4|21f|o
+Appartement touristique (nom non renseigné)|ap|||Boženy Němcové 2112/69|35002||1ft|1do|mo
+Appartement touristique (nom non renseigné)|ap||||||1cc|1a6|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Židovská 7|35002||1dt|1av|mo
+Bydlení Na konci ulice|ap||||||1g9|1ez|mo
+Cazare CHEB|ap||||||19t|1cn|mo
+Komuna|ap||||||1gb|1ef|mo
+Luxury homes|ap||||||1g2|1e2|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1cx|17m|mo
+Maison d'hôtes (nom non renseigné)|mh|||Růžová 369|35002||1e2|1an|mo

@@ -1,0 +1,17 @@
+@cz_karlovpodpradedem|49.8|17.1|cz|Karlov pod Pradědem
+Chata JMP|mh||||||1ot|1ke|o
+Chata Mendelu|mh||||||1qx|19m|o
+Chata Zátiší|mh||||||1r2|1be|o
+Hotel Praděd|h||||||1ow|1gc|o
+Kamzík|h||||||1qa|1js|o
+Penzion Antonie|mh||||||1q4|1e4|o
+Penzion Pod strání|mh||||||1os|1jb|o
+Penzion Roháč|mh||||||1ol|1fx|o
+Penzion u Rotteru|ah||||||1cw|1l0|o
+Pod Kloboukem|mh||||||1o8|1ec|o
+Wellnes Hotel Sauna|h|||24|79336||1ok|1hz|o
+Apartmány Karlov|ap||||||1py|1du|mo
+Chalet (nom non renseigné)|ch||||||1hf|1bv|mo
+Hôtel (nom non renseigné)|h||||||1pw|1k1|mo
+Hôtel (nom non renseigné)|h||||||1p8|1hi|mo
+Hôtel (nom non renseigné)|h||||||1ow|1j0|mo

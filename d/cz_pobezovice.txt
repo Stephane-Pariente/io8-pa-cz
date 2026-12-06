@@ -1,0 +1,4 @@
+@cz_pobezovice|49.4|12.5|cz|Poběžovice
+Ubytování Poběžovice - Tomáš Hrda|mh||2|Žižkova 217|34522||u8|2c6|o
+Hotel Hubertus|h||||||uv|2bf|o
+Rybnik|h||||||vj|1dd|o

@@ -1,0 +1,4 @@
+@cz_prameny|49.9|12.6|cz|Prameny
+Prameny|mh||||35301||157|10j|o
+Appartement touristique (nom non renseigné)|ap||||||15d|10p|mo
+Prameny 15|ap||||||157|105|mo

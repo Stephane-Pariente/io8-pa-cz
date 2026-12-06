@@ -1,0 +1,9 @@
+@cz_osicko|49.2|17.5|cz|Osíčko
+Penzion Osíčko|mh||5|67|76861||1rl|1xh|o
+Chalupa Rajnochovice|mh||||||1kq|2e6|o
+Hotel Říka|h||||||1fn|1nq|o
+Penzion Na Hamrech|mh||||||1nh|2dt|o
+Penzion Škola|mh||||||1cq|2ft|o
+Pod Šaumburkem|h||||||1od|241|o
+Roubenice Rajnochovice|mh||||||1kf|2f2|o
+Wellness Hotel Sola Gratia|h||||||1gl|1fy|o

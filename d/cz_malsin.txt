@@ -1,0 +1,6 @@
+@cz_malsin|48.5|14.1|cz|Malšín
+Chalupa pod farou|mh|||3|38273||1cz|1fm|o
+Chata Thurmberg|mh||||38273||1d5|1fx|o
+U Horáků|mh|||Větrná 1|38273||1cc|1ls|o
+hotel Fara|h|3|||||1qo|1u9|o
+Apartmány Větrná 29|ap|||Větrná 29|38273||1c9|1mv|mo

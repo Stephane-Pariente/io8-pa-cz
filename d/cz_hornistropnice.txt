@@ -1,0 +1,22 @@
+@cz_hornistropnice|48.6|14.5|cz|Horní Stropnice
+Zvonice Hojná Voda|mh||12||||101|1r9|o
+Apartmány Novohradsko|mh|||Horní Stropnice 311|||181|1rz|o
+Apartmány Nové Hrady 111|mh||||||1gl|25e|o
+Hotel Máj|h||||||1gq|26o|o
+Martinský mlýn|mh||||||1rc|1g9|o
+Penzion Bobr|h||||||18o|1t1|o
+Penzion Gomelská|mh||||||18p|1tr|o
+Penzion Hamr|mh||||||1f7|212|o
+Penzion Kousek|mh||||||1gl|24q|o
+Penzion Marie|mh||||||1if|1em|o
+Penzion Na celnici|h||||||1dz|2dt|o
+Penzion Trutmaň|h||||||1mr|14m|o
+Penzion pod Hradem|mh||||||1g6|23q|o
+Penzion Žumberk|mh||||||1ij|1eu|o
+Rezidence|h||||||1gt|25k|o
+U Zemanů|mh|||Hradební 25|||1gg|25f|o
+Ubytování Ve věži a Na hradbách|mh||||||1ie|1eb|o
+Ferenčikova Jirina|ap|||Údolská 49|||1gv|24u|mo
+Pohoda|ch||||||1vq|1zu|mo
+Prvok|ap|4|||||28z|1by|mo
+Statek Happy Home|ap|||12|37401||1ak|1kn|mo

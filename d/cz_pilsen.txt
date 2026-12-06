@@ -1,0 +1,5 @@
+@cz_pilsen|49.6|13.2|cz|Pilsen
+Hotel Astory|h|4|||||148|1fv|o
+Hotel Stella Garni|h|3||Mohylová 871/18|31200||178|1nv|o
+Penzion Úslavská 22|mh||||||13b|1h8|o
+Vienna House Easy by Wyndham Pilsen|h|4||U Prazdroje 6|30100||14i|1fz|o

@@ -1,0 +1,7 @@
+@cz_starydvur|49.7|15.4|cz|Starý Dvůr
+EA Hotel Kraskov|h|4|||||1ax|1m7|o
+Lichnice|h||||||1av|1e3|o
+Penzion Žlebská Lhotka|mh||||||1iu|16e|o
+Rekreační zařízení Kraskov|h|||ev.18|538 43||1ay|1mt|o
+Maison d'hôtes (nom non renseigné)|mh||||||1cc|1e7|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1lw|1de|mo

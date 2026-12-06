@@ -1,0 +1,31 @@
+@cz_jindrichuvhradec|48.9|14.7|cz|Jindřichův Hradec
+Florian palace|h||20||||1wk|2cs|o
+Nežárka 59|mh||3|Nežárecká 59|37701||1vi|2ap|o
+Bílá paní|h||||||1vj|2bs|o
+Concertino|h||||||1vs|2ce|o
+Cyklopenzion Kasper|h||||||1vi|2bx|o
+Dobré Časy|h||||||1rk|2ak|o
+Frankův dvůr|h|||Jemčinská 125|377 01||1w1|21e|o
+Hana|mh||||||1vy|2dc|o
+Hotel Nežárka|h|3|||||1ff|16v|o
+Hrádeček|h||||||1vw|3km|o
+Iga|mh||||||1wb|2cn|o
+Marie|mh||||||1x6|2bd|o
+Mika|mh||||||1w5|2bm|o
+Pension Švejk|mh||||||1w4|2c0|o
+Penzion Galiana|mh||||||1il|16v|o
+Penzion Měšťan|mh||||||1w5|2c6|o
+Penzion Na 15. poledníku|mh||||||1vy|2bw|o
+Penzion Samorost|h|||Jarošov nad Nežárkou 44|||28m|2u0|o
+Penzionek JH|mh|||Claudiusova 413|37701||1x1|2dj|o
+Pod zámkem|mh||||||1vg|2b2|o
+Pohádková usedlost Lovětín|mh||||||2ec|2q6|o
+Stará škola|h||||||1x5|2sg|o
+U Hesů|mh||||||1tw|2ca|o
+U Muzea|mh||||||1vn|2bm|o
+U Papoušků|mh||||||1wi|2bn|o
+U Tkadlen|mh||||||1v0|2b6|o
+hotel Vajgar|h||||||1vo|2cc|o
+Maison d'hôtes (nom non renseigné)|mh||||||1yg|1et|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ux|2cf|mo
+U Kapličky|ch|||Malý Ratmírov 17|377 01||1vt|39r|mo

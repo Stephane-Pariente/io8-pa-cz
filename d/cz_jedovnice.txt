@@ -1,0 +1,7 @@
+@cz_jedovnice|49.2|16.6|cz|Jedovnice
+Jedovnické Náměstíčko|mh|||Havlíčkovo náměstí 128|67906||142|175|o
+Rado|h||||||13h|16d|o
+Sporthotel Vrchovina|h||||||138|1t8|o
+Terasa|h||||||124|19l|o
+Terasa|h||||||148|17i|o
+Ubytování Jedovnice|mh||||||12p|150|o

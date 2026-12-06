@@ -1,0 +1,8 @@
+@cz_kaplice|48.6|14.3|cz|Kaplice
+Hotel Corona|h|||Masná 133|38241||12f|1i1|o
+Hájenka Hradiště|mh||||||11v|1w6|o
+Kap Café|mh|||Masná 200|38241||12f|1hy|o
+Pension Linecká|mh|||Linecká 218|38241||12k|1hd|o
+Statek Děravá Bota|mh||||||14q|24x|o
+Zlatý Kříž|h|||Náměstí 43|38241||12p|1hq|o
+Zámeček|h||||||xo|1j4|o

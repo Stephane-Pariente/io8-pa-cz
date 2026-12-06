@@ -1,0 +1,13 @@
+@cz_ramzova|50.0|16.9|cz|Ramzová
+Chata U lanové dráhy|mh||||||1ha|1b4|o
+Hotel Andromeda|h||||||1hs|19u|o
+Kolbi|mh||||||1j9|1a7|o
+Penzion Haltmar|mh||||||1h6|19s|o
+Penzion Neubauer|mh||||||1hm|1a9|o
+Penzion Pacifik|mh|||ev.321|78825||1in|19s|o
+Penzion restaurace MAX|mh||||||1h6|1b0|o
+Penzion u sv. Rocha|h||||||1ih|19i|o
+U Štefana|mh||||||1i8|19d|o
+Appartement touristique (nom non renseigné)|ap||||||1iz|17w|mo
+U Javoru|ch||||||1j1|1a1|mo
+Zahálka|ch||||||1ib|19i|mo

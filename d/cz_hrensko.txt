@@ -1,0 +1,15 @@
+@cz_hrensko|50.7|14.1|cz|Hřensko
+Pension Jitřenka Hřensko|mh||8|Hřensko 123|40717||1dw|12e|o
+Hawel|h||||||1cb|12e|o
+Hotel Kotva|h|||116|40717||1cb|129|o
+Hotel Labe|h|||13|40717||1cf|120|o
+Hotel U Lípy|h|||Hrensko 68|407 17||1cc|13d|o
+Oaza Pension Restaurace|mh|||Hrensko 107|||1cg|13o|o
+Penzion Přívoz|mh|||147|40717||13u|x6|o
+Penzion Vlasta|mh|||150|40717||1a5|10c|o
+Praha|h|4||37|40717||1cr|14x|o
+Stará Plynárna|mh|||119|40717||1c9|142|o
+U Křiváků|mh|||105|40717||1ca|131|o
+Hrensko31|ap||||||1ck|13w|mo
+Maison d'hôtes (nom non renseigné)|mh||||||13a|vn|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ci|13r|mo

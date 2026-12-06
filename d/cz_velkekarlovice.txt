@@ -1,0 +1,37 @@
+@cz_velkekarlovice|49.2|18.1|cz|Velké Karlovice
+Horský hotel Sůkenická|h||17||||1jm|28y|o
+Areál Za Tratí|h||||||17z|1fn|o
+Domoraj|h|||Leskové 0278|75606||1dr|25h|o
+Galik|h|2||875|75606||1c9|1y2|o
+Gaudeamus|mh||||||16i|1hj|o
+Grandhotel Tatra|h||||||18w|1dm|o
+Horal|h|3|||||1d1|298|o
+Horská chata Soláň|h||||||1gh|174|o
+Hotel Bumbálka|h||||||1jd|2e7|o
+Hotel Potocký|h||||||19h|1l4|o
+Hotel pod Javorem|h|2|||||1d1|27p|o
+Kyčerka|h||||||14x|1j8|o
+Moravia|h||||||1fh|11w|o
+Na Pluskovci|mh||||||16l|1hm|o
+Na lúce|mh|||1088|||1he|1of|o
+Penzion Dvůr u kříža|mh||||||1ak|1n4|o
+Penzion U Bambuchů|mh||||||196|1if|o
+Penzion Zafúkané|mh|||983|75606||15s|1ig|o
+Penzion u Kučerů|h||||||183|1fl|o
+Pod Pralesem|h||||||1ba|1zi|o
+Spa Hotel Lanterna|h||||||1bc|1xy|o
+Třeštík|mh||||||1kh|26s|o
+U Hořeliců|mh|||108|||1am|1nm|o
+Ubytování Pod Kyčerků|mh||||||162|1i4|o
+Apartmány Jezerné|ap||||||1ce|1d2|mo
+Apartmány Velké Karlovice|ap||||||193|1it|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||15h|1j9|mo
+Chalupa Javorník|ch|||571|75606||17v|1fr|mo
+Chalupa Papajka|ch||||||118|220|mo
+Chalupa Vilma|ch|||Tisňavy 718|75606||14y|1qc|mo
+Chalupa Za kostelem|ch|||1015|||188|1fv|mo
+Chalupy u dančí obory|ch||||||1f6|1o0|mo
+Chata|ch||||||167|1xv|mo
+Penzion U Bečvy|ap||||||162|12h|mo
+Polosamota|ch||||||1e4|21k|mo
+Valašská chalupa Bukoriška|ch|||ev.202|75606||17w|1fv|mo

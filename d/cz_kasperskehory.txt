@@ -1,0 +1,34 @@
+@cz_kasperskehory|49.0|13.4|cz|Kašperské Hory
+Hotel Šumava|h|3|46||||10m|14w|o
+Penzion U Muzea|h||4||||13r|17f|o
+Accommodation Kašperky 440|mh|||Josefa Sodomky 440|34192||13b|189|o
+Alena Kocumová|mh||||||141|18z|o
+František Holeček|mh||||||13y|15j|o
+Grantl|mh||||||134|16b|o
+Hotel Kašperk|h||||||143|170|o
+Hájenka Nebe|mh||||||13b|1et|o
+Kašperky apartmány|mh||||||13f|169|o
+Minipenzion Panorama|mh||||||14g|17n|o
+Modrásek|h||||||143|17d|o
+Na výsluní|h||||||13h|16o|o
+Nebespán hotel|h||||||143|17b|o
+Parkhotel Kašperské Hory|h||||||145|16u|o
+Pension Kristýna|mh||||||14e|17h|o
+Penzion - Restaurant Cikánka|mh||||||14l|1bl|o
+Penzion Eger|mh||||||14h|17o|o
+Penzion J.M.S.|mh||||||14e|19q|o
+Penzion Mája|mh|||Dlouhá 44|341 92||13p|17p|o
+Penzion Nad Kašnou|mh||||||143|17f|o
+Penzion Soňa|mh||||||14h|17j|o
+Penzion na Habeši|h||||||1bf|1aw|o
+Penzion na solné stezce|h||||||13m|17e|o
+Penzion Šrámek|mh||||||13q|175|o
+Ranch Vogelsang|mh||||||ut|16c|o
+Rezidence Vogelsang|h||||||vc|16e|o
+Sport Horal|mh||||||13c|169|o
+Turistická ubytovna MěKH|mh||||||13z|17i|o
+U Šnečků|mh|||220|34192||13w|1ip|o
+penzion MARŠTEJN|h||||||13o|16q|o
+Apartmány A.Ša|ap||||||13o|16p|mo
+Apartmány Karolína|ap|||Petra Chelčického 319|341 92||13u|17q|mo
+Hôtel (nom non renseigné)|h||||||14f|15v|mo

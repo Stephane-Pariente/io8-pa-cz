@@ -1,0 +1,4 @@
+@cz_lechovice|48.6|16.1|cz|Lechovice
+Horse Farm|mh|||Lechovice 9|||23n|yp|o
+Penzion U tří lip|mh||||||16a|24v|o
+Hôtel (nom non renseigné)|h||||||24c|11s|mo

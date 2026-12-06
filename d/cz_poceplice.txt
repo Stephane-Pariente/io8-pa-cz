@@ -1,0 +1,3 @@
+@cz_poceplice|50.3|14.2|cz|Počeplice
+Hotel a hostel Labe aréna Račice|h||||||17t|135|o
+Apartmány Míla|ap|||65|41108||10y|1j6|mo

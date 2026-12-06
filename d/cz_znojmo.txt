@@ -1,0 +1,54 @@
+@cz_znojmo|48.6|15.8|cz|Znojmo
+U Císaře Zikmunda|mh||7|Horní náměstí 138/5|66902||1z8|1wr|o
+Almedra|mh||||||1ho|1nt|o
+Austis|mh||||||1z2|1wl|o
+B&B Pension Grant LUX Znojmo|mh||||||1xv|1xl|o
+Dana|mh||||||20c|1y6|o
+Hotel Dukla|h|||Holandská 30|67181||1um|21w|o
+Hotel Happy Star|h||||||1jg|1hh|o
+Hotel LAHOFER|h||||||1zg|1wk|o
+Hotel Residence TGM|h|||Masarykovo náměstí 334/12|669 02||1yk|1xn|o
+Hotel Savannah|h||||||197|1zz|o
+Hotel la Port|h|||Dyjákovičky 198|||1fl|28e|o
+Jukebox Hotel|h||||||19x|20k|o
+Kateřina|h|||Na Valech 1556/7|66902||1zr|1wg|o
+Merlin's Camp|h||||||1a3|202|o
+Motorest E59|mo||||||1rk|23m|o
+Motorest pension u Benziny|mo|||Pražská 94|||22k|1t2|o
+Osada havranů|mh||||||1j8|1er|o
+Pension Blanka|mh||||||1r9|20f|o
+Penzion "U SOUDKU"|mh||||||1iu|1g9|o
+Penzion Havraníky|mh||||||1m7|1m7|o
+Penzion MORAVA|mh||||||1y0|21x|o
+Penzion Podyjí|mh||||||1nd|1kw|o
+Penzion Solnice|mh||||||1zl|1xa|o
+Penzion Tři Koruny|mh||||||1m6|1ml|o
+Penzion U Hrnčíře|mh||||||1jf|1fu|o
+Penzion Vinice Hnanice|mh|||nám. sv. Wolfganga 27|66902||1ix|1fw|o
+Penzion Vřesoviště|mh||||||1nb|1kx|o
+Penzion Znojmo|mh||||||1wl|200|o
+Penzion Černý sklep|mh||||||1xa|286|o
+Penzion Šaldorf|mh||||||1qv|1zx|o
+Penzion Šatovské Lípy|mh||||||1ho|1nz|o
+Premium|h|4||Pražská 2133/100|66902||22q|1tf|o
+Privát Bohemia|mh||||||1hz|1la|o
+Residente Zvon|h||||||1yu|1wc|o
+Restaurace & penzion U Tří jasanů|mh||||||1r2|1yj|o
+Retro penzion Funhouse|h||||||1jf|2bf|o
+Sklep v Šatově|mh||||||1hq|1nj|o
+Thaya|h||||||1m9|1no|o
+U Divadla|h|||náměstí Republiky 878/16|66902||1y8|1yj|o
+U Fandy|mh||||||1gp|1og|o
+U Kaplanka|mh||||||1ym|1wm|o
+U Mikuláše|mh||||||1yn|1wk|o
+Ubytování pro dobrodruhy|ah||||||1jg|1hx|o
+Vinice Hnanice|h||||||1kx|1ed|o
+penzion HARVART|mh||||||1z4|1wh|o
+Čafka|mh||||||1z2|1zy|o
+Apartmán Hradiště|ap|||Za Humny 3145/12|66902||204|1se|mo
+Apartmán Podyjí|ap|||Mašovická 6304|66902||203|1r6|mo
+Apartmán U Bobule|ap||||||1rh|1ym|mo
+Apartmán Znojmo 1+1|ap||||||1zj|22l|mo
+Dům U Lázní|ap||||||1z1|1xd|mo
+Penzion Na Perku|ap|||Za Humny 3149/14|66902||206|1sc|mo
+Penzion Zlatý vůl|ap|||Vlkova 143/3|66902||1zc|1ws|mo

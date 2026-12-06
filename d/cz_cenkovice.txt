@@ -1,0 +1,10 @@
+@cz_cenkovice|49.8|16.5|cz|Čenkovice
+Penzion Srdíčko|mh||8|Náměstí 5. května 87|||1rq|rw|o
+Acrobat Park|mh|||U Parku 349|78991||18w|204|o
+Hotel Filipinum|h|||Aloise Hanuše 141|56164||1r4|su|o
+Penzion Ječmínek|mh||||||1qr|1w1|o
+Penzion U Vorlíčků|mh|||Náměstí 5. května 32|561 64||1rt|ry|o
+Unas Doma|ah||||||1te|1fo|o
+Bovida|ch||||||1nm|1ii|mo
+Chalupa Bukovka|ch|||Čenkovice 93|56164||1mw|1fd|mo
+Chata Vidorka|ch|||ev.184|56164||1mi|1it|mo

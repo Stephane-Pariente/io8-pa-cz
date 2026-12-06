@@ -1,0 +1,4 @@
+@cz_habartov|50.0|12.4|cz|Habartov
+Bukovany u Sokolova|ah|||Bukovany 110|35755||19a|1d4|o
+Penzion u Zámku|h|||1|35709||1al|x5|o
+U čertova mlýna|mh||||||wo|16r|o

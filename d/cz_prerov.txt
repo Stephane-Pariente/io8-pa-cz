@@ -1,0 +1,12 @@
+@cz_prerov|49.3|17.3|cz|Přerov
+Hotel Jana|h|4|93|Koliby 2824/2|75002||17b|1ab|o
+Hotel Na Jižní|h|3|81|Jižní čtvrť III 2657/11|75002||13r|17d|o
+Hotel Fit|h|3|71|Dvořákova 819/21b|75002||170|1ae|o
+U Madony|mh||13|nám. Svobody 1092/16|75002||153|16a|o
+Hotel Zimní stadion|h|2|11|Petřivalského 2885/5|75002||151|19i|o
+Penzion U Slunce|mh||6|Komenského 1035/4|75002||16c|16k|o
+Penzion Labuť|mh|||Za Mlýnem 1016/6|75002||181|15t|o
+Penzion Taverna|mh|||Horní náměstí 30/30|75002||17b|15v|o
+Penzion U Kašny|mh|||Wilsonova 151/2|75002||170|15m|o
+bývalá vojenská ubytovna Strojař|h||||||17m|14f|o
+Sušilova 14|ap|||Sušilova 14|750 02||15g|16s|mo

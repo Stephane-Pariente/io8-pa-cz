@@ -1,0 +1,14 @@
+@cz_konstantinovylazne|49.7|12.8|cz|Konstantinovy Lázně
+Alžbětin dvůr|h||||||1fa|1cf|o
+ByTheLake|mh||||||1c9|1dq|o
+Jirásek|h||||||1f3|1d4|o
+LD Mánes|h|||Lázeňská 4|34952||1ef|1e0|o
+Lázeňský hotel Jirásek|h|||Plzeňská 79|||1f2|1d4|o
+Lázeňský penzion Marie|mh||||||1el|1cj|o
+Lázeňský penzion Mír|mh||||||1f4|1cy|o
+Lázeňský penzion Palacký|mh||||||1f2|1d9|o
+Léčebný Hotel Prusík|h||||34952||1ec|1da|o
+Penzion Dvůr Krasíkov|mh||||||1eb|11f|o
+Penzion Flora|mh||||||1f6|1cn|o
+V Pohodě|mh||||||1eg|1eg|o
+Zámek Nečtiny|ah||||||1zy|2rx|o

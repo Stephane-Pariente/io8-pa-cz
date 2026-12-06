@@ -1,0 +1,8 @@
+@cz_moravskaostrava|49.7|18.1|cz|Moravská Ostrava
+Hotel Imperial|h|4|156|Tyršova 211/4|70200||11a|1gv|o
+Hotel Brioni|h|4|51||||11r|1fe|o
+Hotel Maria|h||||||12v|1ga|o
+Hotel Mercure Ostrava Center|h||||||12p|1g9|o
+Kampus Palace|h||||||10y|1gr|o
+Polský dům|h|||Poděbradova 1152/53|70200||12f|1ei|o
+Post 25|ap|||Poštovní 25|||126|1gl|mo

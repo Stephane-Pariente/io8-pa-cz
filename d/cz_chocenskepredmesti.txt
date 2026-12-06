@@ -1,0 +1,6 @@
+@cz_chocenskepredmesti|49.8|16.0|cz|Choceňské Předměstí
+Hotel Kobylka|h||||||16z|17p|o
+Hotel Slávie|h||||||15t|17c|o
+Pension mlýn Jangelec|mh|||Kpt. Poplera 180|56601||16t|1gp|o
+Pod věží|h||||||16t|181|o
+Via Ironia|h||||||15r|18q|o

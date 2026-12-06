@@ -1,0 +1,6 @@
+@cz_kameniceladvi|49.7|14.4|cz|Kamenice, Ládví
+penzion U Vlkové|mh||4|Benešovská 174|25168||1hw|1nv|o
+Hotel Valnovka|h|||Benešovská 103|25168||1j0|1kj|o
+Hotel Zámek Štiřín|h|4|||||1o6|1je|o
+Mandava|mh||||||1r1|1b7|o
+Štiřínská stodola|h|3|||||1oa|1ic|o

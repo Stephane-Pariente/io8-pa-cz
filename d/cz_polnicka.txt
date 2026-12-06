@@ -1,0 +1,21 @@
+@cz_polnicka|49.4|15.7|cz|Polnička
+Penzion Polnička|mh||7|84|59102||1l6|1p2|o
+Apartmánový domek U Lucie|mh|||Škrdlovice 27|||1t6|1r9|o
+Galerie|mo||||||1wn|1n3|o
+Hotel FIT|h||||||18l|1vd|o
+Hotel Grunt|h||||||1c9|1yf|o
+Hotel Hajčman|h||||||17y|1tc|o
+Hotel U Labutě|h||||||18w|1ut|o
+Leopold|h||||||1oc|1af|o
+Penzion Cikháj|mh||||||1wb|21w|o
+Penzion u Draka|mh||||||18v|1tz|o
+Rekreační domek Pod lípou|mh|||Škrdlovice 267|||1t6|1rb|o
+Resort Erich|h||||||181|1d4|o
+Tálský mlýn|h||||||1g6|1rs|o
+U Hrocha|h||||||1sz|1rx|o
+U Šimáka|h||||||1ys|1cj|o
+penzion Najdek|mh||||||1an|1g8|o
+penzion V kapli|mh|||Santiniho 64/11|||1ew|1th|o
+penzion Velké Dářko|mh||||||1tt|1qq|o
+penzion Vysočina|mh||||||1to|1qm|o
+apartmán Mlýn|ap||||||1em|1to|mo

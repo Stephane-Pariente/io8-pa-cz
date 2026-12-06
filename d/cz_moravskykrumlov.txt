@@ -1,0 +1,5 @@
+@cz_moravskykrumlov|48.9|16.1|cz|Moravský Krumlov
+Hotel Ryšavý|h||||||xl|185|o
+Penzion Pastouška|mh||||||16p|18y|o
+Rokiten|h|3||Znojemská 393|67201||12m|1n0|o
+Penzion u Jandů|ap||||672 12||143|1ol|mo

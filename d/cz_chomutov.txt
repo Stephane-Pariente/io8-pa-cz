@@ -1,0 +1,17 @@
+@cz_chomutov|50.3|13.2|cz|Chomutov
+Beethoven|h|||Beethovenova 1146|43001||17l|1on|o
+Chalupa Domina|mh||||||1ex|15u|o
+Chicago|h||||||1ae|1lv|o
+Clochard|h|||Blatenská 1099/48|43001||19r|1mq|o
+Hotel & Restaurant Mertin|h||||||19j|1p4|o
+Hotel Arena|h||||||1av|1ra|o
+Hotel Kamenný vrch|mh||||||1fv|1r5|o
+Hřebíkárna|h|||Bezručova 5877|430 03||1c2|1gx|o
+Penzion Blatno|ah||||||1mv|18g|o
+Penzion Sport|h||||||1al|1o0|o
+Penzion a restaurant Mezihoří|mh||||||1tj|18o|o
+Royal|h||||||18j|1oy|o
+U Dvou medvídků|h|||Revoluční 32/8|43001||18t|1ou|o
+Český dům|h|||Lipská 2097/44|43003||1a1|1j2|o
+Maison d'hôtes (nom non renseigné)|mh||||||14s|10j|mo
+Motel (nom non renseigné)|mo||||||y9|23k|mo

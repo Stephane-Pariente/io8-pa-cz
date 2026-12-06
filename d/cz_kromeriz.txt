@@ -1,0 +1,13 @@
+@cz_kromeriz|49.1|17.1|cz|Kroměříž
+Excellent - hotel a restaurace|h||||||1ip|2a9|o
+Hotel Hvězda|h|2|||||1eo|27l|o
+Hotel Octárna|h|3|||||1iu|2b4|o
+Hotel Oskol|h||||||1ip|2bl|o
+Na jízdárně|mh||||||1jr|279|o
+Penzion Menšík|mh||||||1j5|29o|o
+Pivovar|h||||||1yk|1kg|o
+Praga|mh||||||1hn|26v|o
+U Zlatého kohouta|h||||||1j1|29a|o
+Ubytovna Leknín|ah|||Bílanská 2461/16|76701||1ko|2co|o
+Motel (nom non renseigné)|mo||||||1vg|u2|mo
+Motel (nom non renseigné)|mo||||||1uq|td|mo

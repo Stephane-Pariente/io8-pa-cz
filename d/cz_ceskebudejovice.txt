@@ -1,0 +1,64 @@
+@cz_ceskebudejovice|48.7|14.3|cz|České Budějovice
+Residence U Černé věže|h||36||||24v|1cs|o
+Penzion Fischer|mh||21||||2fm|2ec|o
+Laguna Hotel & Restaurant|h||9||||1x8|1k6|o
+4dvory|mh||||||26b|177|o
+Alf|h||||||1j7|2mv|o
+BS ubytovna|ah||||||2c5|1dt|o
+Bergamo|mh||||||2bg|14z|o
+Bohemia|h||||||250|1cm|o
+Borovanský mlýn|mh||||||1es|2it|o
+CB Royal|h||||||27v|1bx|o
+Café Hostel|ah|||Panská 177/13|37001||24y|1br|o
+Clarion Congress Hotel|h||||||269|1bz|o
+Dvořák|h|||nám. Přemysla Otakara II. 36|37001||23y|1ca|o
+Fontana|mh|||náměstí Přemysla Otakara II. 12/8|37001||24e|1c5|o
+Grandhotel Zvon|h|||nám. Přemysla Otakara II. 28|37001||246|1cp|o
+Hobit|h||||||24t|1f0|o
+Hostel Cuba|ah|||Nová 2024/18|37001||253|1e0|o
+Hostel Hluboká|ah||||||2n8|13r|o
+Hotel Adler|h||||||281|1ba|o
+Hotel Atlas|h||||||26l|1cb|o
+Hotel Budweis|h|4|||||24v|1bk|o
+Hotel Garni|h||||||23q|1ef|o
+Hotel Klika|h|||Hroznová 25|37001||24r|1bn|o
+Hotel Knížecí Dvůr|h||||||2pd|12b|o
+Hotel Metropol|h|||Senovážné náměsti 2|||23i|1dr|o
+Hotel Milan Vopička|h||||||2os|13j|o
+Hotel Podhrad|h||||||2pj|121|o
+Hotel Záviš z Falkenštejna|h||||||2pf|11z|o
+Hotel v Centru|h||||||240|1c5|o
+Kostelní 22|h|||Kostelní 1221/22|370 01||26j|1cb|o
+L-Club|mh||||||2q9|14m|o
+Na statku|mh||||||2ho|13f|o
+Pension KA.PR|mh||||||2pb|11s|o
+Pension Magdalena|mh||||||23u|1cf|o
+Pension Pánská|h||||||24u|1br|o
+Penzion Begonie|mh|||Jar. Ježka 772/24|37006||232|1lt|o
+Penzion Kněžínek|mh||||||2c7|su|o
+Penzion Lara|mh||||||24d|1fl|o
+Penzion Minor|mh|||Školní 8|||2bj|1cp|o
+Penzion U Štoly|mh|||25|37010||2f4|1lg|o
+Penzion u Zelené ratolesti|h||||||255|1b7|o
+Petra|mh||||||24u|1br|o
+Savoy|h|3|||||25w|1c0|o
+Solnička|mh||||||24t|1lg|o
+Sporthotel Barborka|h||||||2pg|173|o
+U Solné brány|h|||Radniční 138/11|37001||244|1bu|o
+U Tří Hrušek|h||||||24w|1c1|o
+U Výstaviště|mh||||||26r|17g|o
+Ubytovna U Nádraží|h||||||23i|1fs|o
+Valeš|mh||||||1kj|2mc|o
+Vita|h||||||260|1c0|o
+Wellness Hotel DIAMANT|h||||||2p7|120|o
+Zátkův dům|h||||||254|1c9|o
+Štekl|h|4|||||2pp|12l|o
+Apartmány Otakarova|ap||||||256|1e0|mo
+Appartement touristique (nom non renseigné)|ap||||||250|1bp|mo
+Hroznovka|ap||||||24m|1cw|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1sm|2gp|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2pg|11t|mo
+Maison d'hôtes (nom non renseigné)|mh|||Žižkova 1067|||2pq|14t|mo
+Maison d'hôtes (nom non renseigné)|mh||||||23g|1ej|mo
+Marine Závlahy|ap||||||2in|14g|mo
+Residence Hluboká|ap||||||2p6|12l|mo

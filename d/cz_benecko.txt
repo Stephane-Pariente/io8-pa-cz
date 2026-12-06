@@ -1,0 +1,28 @@
+@cz_benecko|50.5|15.4|cz|Benecko
+Hotel Kubát|h||36|37|51237||19x|17g|o
+Hotel Diana|h||30|46|51237||188|18f|o
+Hančova bouda|h||20||||1be|162|o
+Pension Panorama|mh||8|108|51237||1ao|17w|o
+Apartmány Bellevue|h|||Benecko 100|51237||1by|17u|o
+Apartmány tři boudy|h|||Benecko 44|51237||195|190|o
+Chata Karolínka|mh|||41|51237||1aj|18v|o
+Hotel Skalka|h||||||1a8|14z|o
+Hotel Skalka - Apartmán privat|h|||166|51237||1aj|15r|o
+Hotel Sůva|h||||||19y|159|o
+Hotel Zlatá Vyhlídka|h|||45|51237||18s|18f|o
+Hotel Žalý|h|4||160|51237||1ax|18d|o
+Martinova Bouda|mh||||||19w|15u|o
+Pension Holubec|mh|||203|51237||1af|17a|o
+Pension Jesen|mh|||163|51237||1a4|15w|o
+Pension Liduška|mh|||106|51237||1a3|179|o
+Pension Mejsnar|mh|||176|51237||1aa|16v|o
+Pension Na Sychrově|mh|||184|51237||1ad|17l|o
+Penzion Am Berg|mh||||||1a6|156|o
+Penzion Dana|h||||||1c3|164|o
+Penzion Fany|mh||||||1ak|15n|o
+Penzion Maya|mh||||||1a2|15b|o
+Relax Hotel Bára|h|3||Benecko 132|51237||1bv|18v|o
+Bergpoolhaus|ch||||||18x|154|mo
+Chalet (nom non renseigné)|ch|||43|51237||19k|17x|mo
+Hôtel (nom non renseigné)|h||||||197|18y|mo
+Makuka|ch||||||195|17n|mo

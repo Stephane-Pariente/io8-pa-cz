@@ -1,0 +1,7 @@
+@cz_serec|50.2|15.8|cz|Šeřeč
+Grand hotel|h||||||15o|vi|o
+Helena Hanušová|mh|||26|55203||1fc|28i|o
+Hotel 28|h|3|||||174|wt|o
+Jakubův Nový dvůr|mh||||||17l|1pb|o
+Pension Wunsch|mh||||||12o|zv|o
+Penzion Expanze|mh||||||15f|vj|o

@@ -1,0 +1,15 @@
+@cz_melnik|50.1|14.3|cz|Mělník
+Alabama|h||||||1vy|1j4|o
+Apartmány U Zámku|h|||Svatováclavská 6|27601||1xs|1cd|o
+Guest House Eqilon|h||||||1wz|1yk|o
+Hostinec U Tajcu|ah||||||23y|15n|o
+Hotel Jaro|h|3||17. listopadu 174/2|27601||1xc|1cv|o
+Hotel Kraus|h|||Palackého 135/7|27601||1xp|1ct|o
+Hotel Ludmila|h|||Pražská 2639/2|27601||1u1|1i4|o
+Hotel Olympionik|h|3|||||1xo|1fx|o
+Neralakstav|ah|||Mělnická 722|||1b2|1ll|o
+Penzion Hana|mh||||||1z6|1cc|o
+Reks|mh||||||1y9|1h5|o
+Restaurace Beze Jména|h|||Svatováclavská 17|27601||1xo|1cd|o
+U Rytířů|h|||Svatováclavská 17|27601||1xp|1ce|o
+Ubytování u Štěrbů|h||||||1z2|1bt|o

@@ -1,0 +1,5 @@
+@cz_bouzov|49.6|16.7|cz|Bouzov
+Old Mill Glamp|mh||1|Kozov 8|78325||ti|14l|o
+Hotel Bouzov|h||||||ss|1hg|o
+Světnička v podhradí|mh||||||t4|1h2|o
+Valáškův grunt|h||||||t2|18k|o

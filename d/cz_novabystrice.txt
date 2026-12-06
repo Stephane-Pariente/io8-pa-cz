@@ -1,0 +1,13 @@
+@cz_novabystrice|48.9|14.9|cz|Nová Bystřice
+Amenity Česká Kanada|h||||||vn|1i3|o
+Apartmány Sluníčko|mh||||||y4|1kd|o
+Hotel Fogl|h||||||x3|1kb|o
+Mnich|mh||||||x3|1kw|o
+Penzion - hotel Nobys|h||||||xm|1kj|o
+Penzion Alber|h||||||yz|1pq|o
+Penzion Blanko|mh||||||vv|1ao|o
+Penzion Lada|mh|||Blato 31|37833||139|22d|o
+Pohádková usedlost Albeř|mh||||||zq|1td|o
+Ubytování ve Smrčné u Nové Bystřice|mh||||||xo|1cc|o
+chalupakpronajmu.cz|ch|||Klášter 54|37833||t8|1xt|mo
+nádraží Hůrky|ap||||||14e|1zp|mo

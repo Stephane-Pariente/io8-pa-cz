@@ -1,0 +1,15 @@
+@cz_strakonice|49.0|13.7|cz|Strakonice
+Bila Ruze|h||||||204|1kj|o
+Country statek Jedraž|h||||||1k4|1sc|o
+Hotel Bílý Vlk|h|5|||||1zh|1kq|o
+Hotel Garnet|h||||||22m|1iq|o
+Hotel Koflík|h|||Velké náměstí 220|38601||20q|1kb|o
+Hotel Resort Lovecká Bašta|h|||Švandy dudáka 1312|38601||22g|1e8|o
+Na Nové|h||||||1b8|1ha|o
+Pavel Mráz - Pension Hanka|ah||||||1xe|1n6|o
+Penzion Podskalí|h||||||21y|2c2|o
+Penzion U Vondrášků|h||||||244|zy|o
+Penzion V Ráji|mh||||||22j|1iu|o
+Splávek|h||||||21t|1mr|o
+Ubytovna Šumavská|h||||||1x2|1o5|o
+Zámek Štěkeň|h||||||22d|2c8|o

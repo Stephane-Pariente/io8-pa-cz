@@ -1,0 +1,11 @@
+@cz_strazny|48.7|13.6|cz|Strážný
+Apartmán u Lebedů|mh|||Strážný 118|38443||1m8|wi|o
+Bike & Ski Point|mo||||||1f6|sy|o
+Chalupa Šumava|mh|||Hliniště 16|38443||1m8|140|o
+Dvůr Lískový vrch|mh|||Strážný 120|38443||1ma|v8|o
+Hotel ADMIRAL Strážný|h|||Strážný 39|38443||1kd|wp|o
+Obecní pension Strážný|mh|||Strážný 37|384 43||1lk|xd|o
+Pension Pohoda|mh|||Strážný 38|38443||1lx|xn|o
+Penzion Chlustov|mh|||18|38443||1o5|163|o
+UBYTOVNA Rybárna|mh|||Strážný 28|38443||1la|x0|o
+Ubytovna FARA|mh|||22|38443||1lv|xp|o

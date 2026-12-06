@@ -1,0 +1,10 @@
+@cz_staresplavy|50.4|14.5|cz|Staré Splavy
+Hotel Berg|h||21|Lázeňský vrch 82|47163||1g8|11l|o
+Hotel - Na pláži|h||||||1ol|1mn|o
+Novy Mlyn|mh||||||1ic|12e|o
+Starý Mlýn|mh||||||1gt|10w|o
+U Duba|mh||||||1gv|10x|o
+Vila Terezie|mh|||Jarmilina stezka 232|47163||1fg|115|o
+Zuzana|mh||||||1gb|10b|o
+Apartmány v Zátiší|ap|||Zátiší 76|47163||1ft|zq|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1g3|101|mo

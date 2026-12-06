@@ -1,0 +1,14 @@
+@cz_praha2|49.9|14.3|cz|Praha 2
+2night|h||||||1d3|105|o
+Bohemia Plaza|h||||||1d6|102|o
+Deminka Palace|h||||||1d8|10i|o
+EA Hotel Downtown|h|4||Žitná 53|11000||1d9|105|o
+EA Hotel Tosca|h|||Blanická 718/10|120 00||1cl|12o|o
+Life Aparthotel Mikovec|h||||||1d0|10i|o
+Morning in Prague|mh|||Bělehradská 234/120|12000||1cv|10r|o
+Numa Prague Libusa|h|||Ke Karlovu 19|12000||1cm|yv|o
+Residence Vocelova|h|||Vocelova|||1cv|10f|o
+Sonata|h||||||1d6|zy|o
+Maison d'hôtes (nom non renseigné)|mh|||Blanická 5|||1cl|12l|mo
+Valentina Apartments|ap||||||1db|10b|mo
+chill APARTMENTS|ap|||Sokolská 1614/64|120 00||1d3|zy|mo

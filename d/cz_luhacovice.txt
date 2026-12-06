@@ -1,0 +1,102 @@
+@cz_luhacovice|48.9|17.5|cz|Luhačovice
+Hotel Alexandria|h|4|56|Masarykova 567|763 26||1jq|207|o
+Penzion Forst|h||27|Zatloukalova 247|763 26||1jf|1zs|o
+Augustiniánský dům|h|4|25|A. Václavíka 241|76326||1ng|22l|o
+Hotel Litovel|h||21|Dr. Veselého 329|763 26||1k8|203|o
+Vila GRAND|mh||19|Pod Kamennou 410|763 26||1jw|1z2|o
+Penzion Agape|mh||16|Masarykova 115|763 26||1j5|1yt|o
+Boutique hotel Radun|h|4|15|Bílá čtvrť 447|76326||1jz|21e|o
+Hotel Havlíček|h||15|Masarykova 262|763 26||1jd|1zg|o
+Hotel Krystal|h|4|14|Masarykova 152|763 26||1je|1z7|o
+Penzion Pomněnka|mh||11|Příční 292|763 26||1jk|1zd|o
+Penzion Hanačka|mh||10|Solné 487|763 26||1jn|21j|o
+Penzion Ječmínek 2|mh||9|Masarykova 233|763 26||1jb|1zf|o
+Penzion Růža|mh||9|U Šťávnice 256|763 26||1jr|1zn|o
+Penzion Sonáta|mh||9|Solné 589|763 26||1jn|21h|o
+Penzion Ječmínek|mh||7|Masarykova 232|763 26||1jb|1zd|o
+Penzion Sinfonietta|mh||7|Úprkova 403|763 26||1jf|21r|o
+Penzion Monika|mh||6|Masarykova 171|763 26||1jr|209|o
+Vila Slavia|mh||6|Dr. Veselého 139|763 26||1kp|204|o
+Vila Vlastimila|h||5|Betty Smetanové 244|76326||1n4|21i|o
+Penzion Jarča|mh||4|Solné 584|763 26||1jq|21i|o
+Vila Anděla|mh||4|Solné 502|763 26||1jm|21m|o
+Villa Marion|mh||4|Solné 515|763 26||1ji|21w|o
+Harmonie|h|3|||||1o7|23h|o
+Hedvika|mh|||Dr. Veselého 182|763 26||1kk|204|o
+Hotel Lužná|h|||Solné 280|763 26||1js|20s|o
+Hotel Vila Viola|h|||Bílá čtvrť 431|763 26||1jy|21b|o
+Hotel Vltava|h|||Dr. Veselého 169|||1km|204|o
+Hotel zámek Wichterle|h||||||1gn|2wj|o
+Jurkovičův dům|h|4||Lázeňské náměstí 109|763 26||1le|20p|o
+LUHA Restort|h||||||1ns|237|o
+Lázeňský dům Bedřicha Smetany|h|4||Lázeňské náměstí 308|76326||1lz|20y|o
+Lázeňský dům Jestřábí|h|3|||||1mi|21m|o
+Lázeňský hotel Vila Antoaneta|h|4|||||1nb|21q|o
+Lázeňský penzion Myslivna|h|||Dr. Palka Blaho 122|763 26||1l6|20n|o
+Lázeňský penzion Póla|mh|||Pod Kamennou 371|763 26||1k8|1zl|o
+Lázeňský penzion Vepřek|h|||Pod Kamennou 373|763 26||1k6|1zk|o
+Lázně Luhačovice|h||||||1jo|208|o
+Miramare - Helena|h|||Bezručova 471|763 26||1kh|1zf|o
+Miramare I|h|||Pod Kamennou 1009|763 26||1ke|1zk|o
+Miramare II|h|||Bezručova 338|763 26||1ke|1ze|o
+Morava|h|||Zatloukalova 234|763 26||1jo|20l|o
+Nový Světlov|h||||||11c|2bh|o
+Palace|h||||||1k4|20i|o
+Penzion Apart Samont|mh|||Hřivínův Újezd 190|||1pa|1hp|o
+Penzion Avion|h||||||1jy|217|o
+Penzion Beta|mh|||Bezručova 504|763 26||1k0|1z5|o
+Penzion Elektra|h|||Masarykova 254|763 26||1jo|1zs|o
+Penzion Hvězda|h||||||12f|2fe|o
+Penzion Karina|mh|||Masarykova 174|763 26||1je|1zi|o
+Penzion Loreta|h||||||1nh|21v|o
+Penzion Marie Macurová|h||||||1of|22c|o
+Penzion Oáza|mh|||Masarykova 976|763 26||1j6|1yn|o
+Penzion Plzeň|mh|||Školní 281|763 26||1jw|1yx|o
+Penzion ROTOP|h||||||123|2e2|o
+Penzion Riviera|h||||||1kn|1zl|o
+Penzion Rodina|h||||||1nf|21m|o
+Penzion Romana|mh|||Bezručova 414|763 26||1kn|1zh|o
+Penzion Stella|mh|||Solné 1010|763 26||1jj|21t|o
+Penzion Taťána|h||||||1ks|203|o
+Penzion Vila KRAS|mh|||Bílá čtvrť 440|763 26||1jy|210|o
+Rodinný penzion Učitelský dům|mh|||Zatloukalova 682|763 26||1jc|1zo|o
+Růžová vila|h||||||1lg|209|o
+Společenský Dům|h|||Lázeňské náměstí 127|763 26||1ln|20n|o
+Ubytovaní v soukromí|mh||||||1jf|1yp|o
+Ubytovna Alena Kovaříková|h||||||1nx|22i|o
+Vila Aneta|mh|||Školní 674|763 26||1jf|1xt|o
+Vila Bellevue|mh|||U Šťávnice 237|763 26||1jq|1zo|o
+Vila Bystrica|h||||||1kw|1zy|o
+Vila Chaloupka|h||||||1l6|20u|o
+Vila Charleston|mh|||Bílá čtvrť 432|763 26||1jz|20x|o
+Vila Jiřinka|mh|||Zatloukalova 291|763 26||1jk|201|o
+Vila Strahov|h||||||1ng|220|o
+Vila Valaška|h||||||1n8|21m|o
+Vila Vyšehrad|h||||||1nd|21k|o
+Vila Zornička|h||||||1nz|22w|o
+Villa Dagmar|h|||Dr. Veselého|||1kv|202|o
+Vládní vila|h||||||1mw|21r|o
+Wellness hotel Ambra|h|4|||||1iz|22r|o
+vila Lipová|h||||||1ld|204|o
+Apartmány Kolonáda|ap||3|Dr. Veselého 1042|763 26||1kd|204|mo
+Dům Tamara|ap||3|Úprkova 183|763 26||1jf|21w|mo
+Apartmány Gizela|ap||2|Dr. Veselého 177|763 26||1kf|203|mo
+Kapsle Luhačovice|ap||1|Josefa Černíka 453|763 26||1kd|1za|mo
+Apartmán Anežka|ap|||Dr. Veselého 1066|763 26||1kg|1zx|mo
+Apartmán Marica|ap|||Solné 439|763 26||1js|20x|mo
+Apartmán Rudice|ap||||||18j|1uf|mo
+Apartmán Vila Radmila|ap|||Školní 423|763 26||1jt|1yt|mo
+Apartmány Eden|ap|||Masarykova 200|763 26||1jf|1yz|mo
+Apartmány Frýda|ap|||Masarykova 159|763 26||1jn|1zq|mo
+Apartmány Ivana Marhoulová|ap|||Dr. Veselého 1066|763 26||1ki|1zy|mo
+Apartmány Luhačovice|ap|||Dr. Veselého 1066|763 26||1ki|204|mo
+Apartmány Magion|ap|||Antonína Slavíčka 1102|763 26||1jh|21i|mo
+Domek U Matěje|ap|||Solné 179|763 26||1js|20v|mo
+Hôtel (nom non renseigné)|h||||||1o1|22g|mo
+Maison d'hôtes (nom non renseigné)|mh|||Pod Kamennou 657|763 26||1k3|1zc|mo
+Ubytování Solné 660|ap|||Solné 660|763 26||1j6|22d|mo
+Vila EVA|ap|||Solné 585|763 26||1jr|21f|mo
+Vila Evička|ap|||Lužné 597|763 26||1j9|1zw|mo
+Vila Laura|ap|||Lužné 457|763 26||1j5|1zv|mo
+Vila Marica|ap|||Solné 439|763 26||1js|20x|mo
+Vila Šumná|ap|||Školní 459|763 26||1jl|1y7|mo

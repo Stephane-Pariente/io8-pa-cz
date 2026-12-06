@@ -1,0 +1,24 @@
+@cz_rozmberknadvltavou|48.5|14.2|cz|Rožmberk nad Vltavou
+Bolero|mh||||||15w|1se|o
+Chaloupka Rozmberk|mh|||106|38218||16q|1ab|o
+Chaloupka U Brány|mh||||38218||16m|19p|o
+Hotel Růže|h|||78|38218||173|1a9|o
+Hotel Studenec|h|||15|38218||18o|18k|o
+Hotel u Martina - Kocábka|h||||||171|1a6|o
+Mini hotel Sport|h||||38218||16t|1as|o
+Měšťanský Dům|mh||||38218||16z|1ai|o
+Pension Rybářská Bašta|mh|||124|38218||16x|18f|o
+Pension u Haničky|mh||||38218||17e|1ak|o
+Penzion Adler|mh|||97|38218||16o|19z|o
+Penzion U svaté Kateřiny|mh|||6|38218||174|1al|o
+Rožmberk Inn|h|||45|38218||17c|1ag|o
+Rožmberk Royale|mh||||||16o|19l|o
+TJ Start|ah||||||178|1av|o
+Turistická Ubytovna|ah||||38218||177|1av|o
+U Martina|h|3|||||174|1ab|o
+Ubytování Pod jezem|mh|||58|38218||171|19n|o
+Apartmány Rosenberg|ap||||||16e|18s|mo
+Apartmány Rožmberk|ap|||43|38218||17b|1ap|mo
+Holiday House U Kapitána|ap||||38218||16t|19u|mo
+Marie Píglová|ap|||61|38218||17c|1ay|mo
+No 42|ap|||42|38218||16r|19x|mo

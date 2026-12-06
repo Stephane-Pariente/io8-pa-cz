@@ -1,0 +1,8 @@
+@cz_hornimaxov|50.6|15.0|cz|Horní Maxov
+Arnika|mh||11||||1d7|1gi|o
+Na Vyhlídce|mh||8||||1bw|1fx|o
+Chata Barborka|mh||||||19v|1i8|o
+Penzion pod Severákem|mh|||ev.141|46844||1be|1hq|o
+Slovanka|mh||||||1c2|1im|o
+Penzion Karlovka|ch||7||||1ec|1js|mo
+Apartmány Maxov|ap||||||193|1ou|mo

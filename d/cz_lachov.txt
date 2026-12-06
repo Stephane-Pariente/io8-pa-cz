@@ -1,0 +1,9 @@
+@cz_lachov|50.4|16.0|cz|Lachov
+Hotel Koruna penzion|mh||||||1i2|1bc|o
+Nocuj|mh|||33|||1e1|1hb|o
+Penzion Čtyřlístek|mh||||||1hh|17b|o
+Sokol|h||||||1h5|1bh|o
+Ubytovna TJ Slavoj|ah||||||1i1|19q|o
+Apartmány Ve Mlýně|ap||||||1fd|1bt|mo
+Chalet (nom non renseigné)|ch||||||1hc|1ah|mo
+Penzion Kačeří|ch|||14|||1es|1g0|mo

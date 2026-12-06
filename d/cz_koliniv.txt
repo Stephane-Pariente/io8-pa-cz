@@ -1,0 +1,13 @@
+@cz_koliniv|49.8|15.0|cz|Kolín IV
+Falconi|h|3|||||1rt|1iq|o
+Hotel Romantica|h|4||Zborovská 600|280 02||1rt|1ee|o
+Hotel Theresia|h||||||1rz|1gw|o
+Kofi|ah||||||1ql|1j9|o
+Sporthotel Relax|h|3|||||1sq|2cn|o
+Ubytovna Odeta Kolín|ah|||Havlíčkova 260|28002||1o7|1od|o
+VIGVAM penzion s.r.o.|mh||||||26c|2a2|o
+Приют|h||||||21y|z4|o
+Хостил|h||||||21x|z3|o
+Auberge de jeunesse (nom non renseigné)|ah|||Jaselská 722|28002||1pm|1me|mo
+Hôtel (nom non renseigné)|h||||||1da|16w|mo
+Na 15 kopách|ap||||||1op|1ln|mo

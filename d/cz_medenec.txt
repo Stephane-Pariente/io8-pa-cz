@@ -1,0 +1,9 @@
+@cz_medenec|50.3|13.0|cz|Měděnec
+Duha|mh|||Nádražní 175|43184||zl|106|o
+Apartmán Pod Mědníkem|ap||||||xr|vk|mo
+Apartmány Slanda|ap||||||xp|w7|mo
+Chalupa Mědník|ap||||||xs|wd|mo
+Chalupa pod Mědníkem|ap||||||xl|w9|mo
+Lejček|ap||||||xi|wa|mo
+Sport|ap||||||xi|wd|mo
+U medvěda|ap||||||xk|wb|mo

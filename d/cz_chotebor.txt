@@ -1,0 +1,8 @@
+@cz_chotebor|49.5|15.5|cz|Chotěboř
+Gerstein|mh||||||1er|uk|o
+Hotel Fantazie|h|||Riegrova 6|58301||1qp|1bq|o
+Penzion|h||||||1xw|1ok|o
+Penzion Bílek|mh||||||1kk|1rv|o
+Penzion Pilnův statek|h||||||1wb|1lc|o
+Ubytování Zastráň|mh||||||1vw|1c0|o
+Vysočina|h||||||1p5|1b4|o

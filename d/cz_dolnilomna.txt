@@ -1,0 +1,8 @@
+@cz_dolnilomna|49.4|18.5|cz|Dolní Lomná
+Hotel Stará Ameryka|h||||||1as|23e|o
+Hotel pod Akáty|h||||||153|1l8|o
+Nová Polana|mh||||||163|1g0|o
+Pension Lomná|h|||ev.70|73991||14q|1hn|o
+Penzion Beskydka|mh||||||12v|1ls|o
+Penzion Helena|h|||251|73991||13z|1nx|o
+Penzion Rzehaczek|h|||309|73991||14f|1g0|o

@@ -1,0 +1,70 @@
+@cz_harrachov|50.6|15.3|cz|Harrachov
+7|mh||||||1cm|z0|o
+Apartman Puskarcikova|mh||||||1dw|xk|o
+Apartmany Alice|mh||||||1dv|z4|o
+Apartmány 545|mh||||||1e2|zf|o
+Apartmány Harrachov|mh||||||1e7|yo|o
+Apartmány Ivana Habrová|mh||||||1dy|ze|o
+Apartmány Slunce|mh||||||1c5|108|o
+Apartmány U Lanovky|mh||||||1bx|zo|o
+Apartmány Vyhlídka|mh||||||1e7|yi|o
+Diamant|h||||||1e6|wb|o
+Drevenka|mh||||||1dt|vs|o
+Friuli|h||||||1cc|ze|o
+Grand Harrachov|mh||||||1cp|yy|o
+Harrachov 546|mh||||||1dy|zi|o
+Harrachov Inn|h||||||1bn|zx|o
+Hollmann|mh|||659|51246||18z|14f|o
+Hotel Diana|h||||||1dk|u0|o
+Hotel Harrachovka|h||||||1da|yt|o
+Hotel u Supa|h|3|||||1dp|z0|o
+Hotýlek pod smrkem|h|||280|51246||1a8|12l|o
+Hotýlek u hraběte Harracha|mh||||||1dy|z2|o
+Ivana|mh||||||1bv|10b|o
+Lovecká Mumlava|h|3|||||1bc|12n|o
+M+M apartmán|mh|3|||||1dz|yo|o
+Motejlek|mh||||||1ds|v7|o
+Pension Amadeus|mh||||||1dz|z8|o
+Pension Chaloupka|mh||||||1bn|10g|o
+Pension Classic|mh||||||1e1|z8|o
+Pension Daberg|mh||||||1ec|w2|o
+Pension Eva|mh||||||1e6|zc|o
+Pension Harrachovci|mh||||||1be|12a|o
+Pension Klondajk|mh||||||1dx|zc|o
+Pension Lenka|mh||||||1ds|xo|o
+Pension Pavel Ploc|mh||||||1c8|zj|o
+Pension Schäfer|mh||||||1cp|wj|o
+Pension U Bernardýna|mh||||||1du|z1|o
+Pension U Studny|mh||||||1cf|zg|o
+Pension Venus|mh||||||1e8|yx|o
+Pension Vinkl|mh|||583|51246||1cs|11l|o
+Pension u Arnošta skláře|mh||||||1e2|z1|o
+Penzion 254|mh||||||1bb|118|o
+Penzion La Torretta|mh||||||1e8|vq|o
+Penzion Markéta|mh||||||1du|yy|o
+Penzion Petra|mh||||||1cy|vy|o
+Penzion Pohl|mh||||||1e5|z3|o
+Penzion Slunce|mh||||||1cj|z6|o
+Penzion Tesla|mh||||||1bs|z8|o
+Privat 522|mh||||||1e5|z0|o
+Radsport|h||||||1c0|zf|o
+Restaurant - Pension - faema|mh||||||1cj|yy|o
+Rotunda|mh||||||1cr|yq|o
+Roubenka|mh||||||1ba|114|o
+Sklář|h|4||520|51246||1cx|10f|o
+Svornost|h|3||496|51246||1d3|zw|o
+U Hajného Bedřicha|mh||||||1bb|11d|o
+U Krtka|mh||||||1bw|zh|o
+Varšavjanka|mh||||||1bo|109|o
+Verde Rosa|mh||||||1cn|yz|o
+Vila Jensen|mh||||||1dg|uo|o
+Vila Sekvoi|mh||||||1de|um|o
+Villa Golden|h|3||176|51246||1cr|101|o
+Vladimír Bak|mh||||||1e6|z6|o
+chata v zákoutí|ah|||209|||1cd|11n|o
+Šedý vlk|h||||||1d3|yg|o
+Chalupa Harrachov 90|ch||||||1fh|ww|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1dq|xb|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ct|wj|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1br|z8|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ds|v7|mo

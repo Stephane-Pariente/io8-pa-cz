@@ -1,0 +1,17 @@
+@cz_snezne|49.4|15.9|cz|Sněžné
+Agroekofarma Kadeřávek|mh||||||1o4|224|o
+Apartmán Krátká|mh||||||1v7|1ie|o
+Hotel Sněžné|h|||73|59203||1wd|1pf|o
+Lesní zátiší Vojtěchov|mh|||Vojtěchov 11|593 01||1c8|1xw|o
+Líšenský Dvůr|h|4|||||1uo|1u9|o
+Penzion Just|mh||||||1ts|2ie|o
+Penzion Kukla|mh||||||1pd|1ou|o
+Resort Sněžné|h||||||1xt|1pa|o
+Topinka|mh||||||1nr|1tf|o
+Tradiční Hostinec Vříšť|mh||||||1t9|1oj|o
+Wellness penzion Na Kuklíku|mh||||||1ri|1mx|o
+Hôtel (nom non renseigné)|h||||||1yi|1wk|mo
+Rekreační středisko FSi Vříšť|ch||||||1tr|1ta|mo
+Selské stavení|ap||||||1ol|2be|mo
+U Zvonečku|ch|||Kuklík 89|59203||1p8|1qk|mo
+Ubytování Na Mlýně|ap||||||1qd|1oe|mo

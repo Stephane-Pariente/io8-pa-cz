@@ -1,0 +1,6 @@
+@cz_krasnahoranadvltavou|49.4|14.0|cz|Krásná Hora nad Vltavou
+Statek Vletice|mh||12|Vletice 11|26256||1ks|2e6|o
+Hotel U Jezera|h||||||169|1d7|o
+Jakubova tvrz|h||||||19f|2gq|o
+Chalupa - Záluží|ap||||||zh|275|mo
+Motel (nom non renseigné)|mo||||||1j4|2yd|mo

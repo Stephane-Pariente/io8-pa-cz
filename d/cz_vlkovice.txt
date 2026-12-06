@@ -1,0 +1,4 @@
+@cz_vlkovice|49.8|12.6|cz|Vlkovice
+Apartmán Rainmühle|mh|||18|35301||127|195|o
+Penzion Ovesné Kladruby 18|mh||||||16g|1dn|o
+Skautská základna Sruby pístov|ch||||||w7|18s|mo

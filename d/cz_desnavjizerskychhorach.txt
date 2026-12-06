@@ -1,0 +1,6 @@
+@cz_desnavjizerskychhorach|50.6|15.2|cz|Desná v Jizerských horách
+Hotel Amantis|h|3||Na Novině 401|46861||1c2|v1|o
+Montanie Resort|h||||||1h4|y6|o
+Pension u raka|mh||||||1fw|xk|o
+Penzion Beránek|h||||||1er|yq|o
+Sokolská chata|mh||||||19v|u2|o

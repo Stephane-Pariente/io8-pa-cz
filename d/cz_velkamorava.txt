@@ -1,0 +1,19 @@
+@cz_velkamorava|50.0|16.6|cz|Velká Morava
+Chata Marcelka|ah||||||167|1nv|o
+Chata Slaměnka|ah||||||15x|1sm|o
+Chata U Slona|ah||||||13l|1lu|o
+Chata Vilemína|mh||||||16m|1n0|o
+Horal|mh|||39|56169||z2|1jw|o
+Hotel Jiřinka|h||||||16v|1ns|o
+Magvia|mh||||||zm|1k0|o
+Penzion Krčma|mh||||||xv|1je|o
+Penzion Pod Slamníkem|mh||||||16k|1nz|o
+Penzion Terezka|mh||||||13o|1lj|o
+Penzion-camp Heřmanice|mh||||||z6|15j|o
+U dvou smrku|h||||||uz|1ju|o
+Wellness Hotel Prometheus|h|||79|56169||16l|1nq|o
+Wellness Hotel Vista|h|||46|56169||164|1no|o
+Chalet (nom non renseigné)|ch||||||z3|15c|mo
+Chalet (nom non renseigné)|ch||||||10l|1vq|mo
+Roubenka Pod Klepáčem|ch||||||yw|1d5|mo
+Treehouses Sněžník|ap||||||u1|1ix|mo

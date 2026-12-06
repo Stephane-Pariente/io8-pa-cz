@@ -1,0 +1,5 @@
+@cz_kliny|50.5|13.4|cz|Klíny
+Penzion Studánka|mh||6|Klíny 42|43601||116|17h|o
+Hotel Emeran|h|3|||||zr|19t|o
+Penzion Stará škola|mh||||||104|18f|o
+Chata Emeran II|ch||||||zg|19w|mo

@@ -1,0 +1,7 @@
+@cz_cestlice|49.8|14.4|cz|Čestlice
+Aquapalace Hotel Prague|h|||Obchodní 137|25101||1ln|1bb|o
+Hotel U Věže|h||||||1hm|1ie|o
+Misuri|mh||||||1sa|1io|o
+Na Zámečku|h|||Rozdělená 240/8|10400||1s0|1m6|o
+Park Holiday Congress & Wellness Hotel|h||||||1mr|1kh|o
+Tavi Apart-Hotel|h||||||1ie|1k7|o

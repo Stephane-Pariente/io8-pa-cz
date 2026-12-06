@@ -1,0 +1,7 @@
+@cz_holesov|49.2|17.4|cz|Holešov
+Hotel Panský Pivovar|h|4|10|Masarykova 655|76901||10e|1er|o
+Penzion Alen|mh||6|Školní 452/16|76901||107|1b9|o
+EuroPenzion|mh|||Tovární 1670|76901||yd|1eh|o
+Hotel Slavia|h|||nám. Dr. E. Beneše 23/31|76901||10x|1dc|o
+Penzion Hana|mh|||Masarykova 634|76901||10d|1ek|o
+Tacl|h||||||109|1cw|o

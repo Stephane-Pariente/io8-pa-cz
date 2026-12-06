@@ -1,0 +1,9 @@
+@cz_rejviz|50.1|17.1|cz|Rejvíz
+Chata Orlí vrch|mh||||||10u|1ms|o
+Férovka|mh||||||zi|1p1|o
+Hotel Franz|h||||||zz|1n3|o
+Penzion Orlík|mh|||2|793 76||zq|1nf|o
+Penzion Rejvíz|mh||||||zv|1j1|o
+Pod Koberštejnem|mh||||||x4|1pd|o
+Restaurace Penzion "Na Paloučku"|mh|||80|||102|1ma|o
+U Mlýna|mh||||||101|1li|o

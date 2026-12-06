@@ -1,0 +1,9 @@
+@cz_rudanadmoravou|49.9|16.7|cz|Ruda nad Moravou
+Chalupa Štědrákova Lhota|mh||||||y3|1b8|o
+Chata Na Rozcestí|mh||||||yu|1bh|o
+Penzion Horizont|mh||||||uw|13r|o
+Ubytovna Lesanka|h||||||yx|1bg|o
+Chata Oldřiška|ch|||Štedrákova Lhota 13|78963||z7|1bn|mo
+Chata v údolí|ch|||Štedráková Lhota 91|78963||zn|1cc|mo
+Panorama|ch||||||zk|19c|mo
+Roubenka u Macků|ch|||Štedrákova Lhota 17|78963||zv|1bz|mo

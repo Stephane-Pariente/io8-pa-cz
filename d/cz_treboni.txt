@@ -1,0 +1,16 @@
+@cz_treboni|48.8|14.6|cz|Třeboň I
+Apartmány pod Světem|mh||||||1ju|1bx|o
+Bílý jednorožec|h||||||1kb|1bk|o
+Bílý koníček|h||||||1kr|1bo|o
+Galerie|h|4|||||1kg|1bv|o
+Mlýnský dvůr|h||||||1fj|1e9|o
+Myslivna|h||||||1ki|1by|o
+Pelikan|h||||||1kk|1bw|o
+Penzion u Klestilů|mh||||||1hg|1ad|o
+Rožmberská bašta|mh||||||1kf|1bn|o
+Schwarzenberský seník|mh||||||1je|1cx|o
+U Bumanu|mh||||||1kt|1c9|o
+U Františka|mh|||Rožmberská 36|37901||1kf|1bu|o
+Zlatá Hvězda|h|4||Masarykovo náměstí 107|||1kk|1bf|o
+Apartmany 21 Třeboň|ap||6|Masarykovo náměstí 21|37901||1kr|1bt|mo
+Fafliku|ap||||||1ke|1bq|mo

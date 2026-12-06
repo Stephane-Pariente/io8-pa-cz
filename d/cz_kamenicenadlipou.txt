@@ -1,0 +1,6 @@
+@cz_kamenicenadlipou|49.1|14.9|cz|Kamenice nad Lipou
+Perštejnův statek|mh||12||||18p|151|o
+Hotel Berger|h|||Palacheko 73|39470||1k7|1cx|o
+Hotel Jelen|h||||||13d|1bx|o
+Levander|mh||||||182|tf|o
+Na samotě u lesa|mh||||||1hr|17y|o

@@ -1,0 +1,23 @@
+@cz_trebic|49.1|15.6|cz|Třebíč
+Alfa|h||||||tk|27n|o
+Atom Hotel|h||||||x1|28u|o
+Chaloupky|ah||||||1ax|so|o
+Grand hotel|h||||||wd|25e|o
+Hotel Joseph 1699|h|4||Skalní 85|67401||wu|258|o
+Hotel Kocour|ah|||Žerotínovo nám. 19/17|67401||wg|24t|o
+Hotel U černého orla|h|||Karlovo nám. 17/11|67401||wg|25s|o
+Hotel Winkler|h||||||w4|24p|o
+Kratochvílův Mlýn|mh||||||1ce|1ds|o
+Okříšky|h||||||150|1bt|o
+Padrtův mlýn|mh||||||104|1p5|o
+Pension Kopl|mh||||||xe|20x|o
+Penzion Benz|h||||||u4|27b|o
+Penzion Vis á Vis|h||||||vz|273|o
+Penzion Zahrady|mh||||||14m|1be|o
+Penzion u Elišky|h||||||v4|27c|o
+Penzion u synagogy|h||||||wp|25p|o
+Podlipný|h||||||v2|271|o
+Pohoda Nárameč|h||||||1bh|2td|o
+Zlatý kříž|h|||Karlovo nám. 19/13|67401||wb|25x|o
+Maison d'hôtes (nom non renseigné)|mh||||||16t|1kz|mo
+Maison d'hôtes (nom non renseigné)|mh||||||124|1f0|mo

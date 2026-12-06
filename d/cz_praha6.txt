@@ -1,0 +1,15 @@
+@cz_praha6|49.9|14.2|cz|Praha 6
+Adalbert|h|3|||||1f8|17j|o
+Bubenečská kolej|ah||||||1l2|1ix|o
+Dolce Villa Hotel|h||||||1mg|10p|o
+DownTown Suites|h|||Bělohorská 1390/50|16900||1fc|1cy|o
+Hotel Meda of Museum Kampa|h|||Národní obrany 825/33|16000||1jw|1ix|o
+Hotel U Sládků|h||||||1f3|19i|o
+Hotel Valcha|h|||Bělohorská 224/107|16900||1f2|1a0|o
+Pyramida|h|4||Bělohorská 24|16900||1fn|1dz|o
+SK Aritma Praha|ah||||||1j3|135|o
+Spartakiáda|ah|||Nad Lávkou 105/6|16000||1jc|125|o
+Spiritka|h||||||1dn|1ca|o
+Apartments Praha 6|ap||||||1f4|1de|mo
+Chalet (nom non renseigné)|ch||||||1j8|11y|mo
+Hôtel (nom non renseigné)|h||||||1la|15s|mo

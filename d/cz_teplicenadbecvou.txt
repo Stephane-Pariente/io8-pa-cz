@@ -1,0 +1,7 @@
+@cz_teplicenadbecvou|49.4|17.6|cz|Teplice nad Bečvou
+Cementář|h||||||16b|11t|o
+Hotel Centrum|h||||||156|11s|o
+Pension Ostravanka|mh|||56|75301||10h|13a|o
+Penzion Franz Josef|mh||||||13b|11b|o
+Růžek|h|3|||||14p|118|o
+Ubytovna U Hájku|mo||||||15p|1wd|o

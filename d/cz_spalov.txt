@@ -1,0 +1,4 @@
+@cz_spalov|50.5|15.2|cz|Spálov
+Farma Lanska|mh||||||sw|vd|o
+Hotel Spálov|h|||27|51301||117|s3|o
+sruby Podspálov|ch||||||10t|sr|mo

@@ -1,0 +1,17 @@
+@cz_koutynaddesnou|49.9|17.0|cz|Kouty nad Desnou
+Apartmány Kouty|h||||||1jo|wq|o
+Chata Esty|mh||||||1zr|1aa|o
+Chata Na Mlýně|mh||||||1v4|1lt|o
+Chata Červenohorské sedlo|mh||||||1ql|16d|o
+Horská chata U Rychlých|mh||||||1zk|1av|o
+Hotel Dlouhé Stráně|h|3|||||1ji|sn|o
+Hotel Stará Pošta|h||||||1zb|1bq|o
+Pasťák|mh||||||1jm|u1|o
+Penzion Annín|mh||||||1jx|t2|o
+Penzion Kouty|h||||||1jp|wf|o
+Penzion Pepovka|mh||||||1zq|1am|o
+Penzion Sokolka|mh|||54|78811||1ku|114|o
+Apartmány pod Sokolkou|ap|||ev.52|78811||1kq|11a|mo
+Chata Domeček|ch|||58|78811||1kv|10y|mo
+Chata Frantovka|ch||||||1zt|1ae|mo
+Chata Urban|ch||||||1zt|1aj|mo

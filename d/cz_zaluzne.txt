@@ -1,0 +1,10 @@
+@cz_zaluzne|49.5|17.5|cz|Zálužné
+Ubytování Klokočov|mh||16||||1vy|1rs|o
+Chalupa Pod Mateřídouškou|mh||||||1ks|1sb|o
+Hotel Maria Skála|h||||||1os|1t5|o
+Penzion U zvoničky|mh||||||1i5|27z|o
+Rekreační středisko U Brodu|mh|||ev.88|74901||2ip|1mj|o
+Růže|h||||||24v|1ye|o
+U Bernharda|mh||||||2hf|1ng|o
+penzion Švamlův mlýn|mh||||||1od|1xp|o
+Sportovně Turistické Centrum Hadinka|ch||||||1v2|1hd|mo

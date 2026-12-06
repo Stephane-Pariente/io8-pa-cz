@@ -1,0 +1,6 @@
+@cz_tisnov|49.2|16.3|cz|Tišnov
+Hotel Květnice|h||||66601||15e|xy|o
+Loria|h|||Brněnská 6|666 01||14w|yg|o
+Pension Pluto|h||||||156|xh|o
+Penzion Laskala|mh|||Klášterská 357|666 01||15v|w4|o
+Penzion Tišnovská Rychta|h|||Mlýnská 377|66601||152|xh|o

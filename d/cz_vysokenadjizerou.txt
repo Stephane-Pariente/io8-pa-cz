@@ -1,0 +1,4 @@
+@cz_vysokenadjizerou|50.5|15.2|cz|Vysoké nad Jizerou
+Apartmány Fišerovi|mh|||Náměstí Dr. Karla Kramáře 56|51211||1fr|1k2|o
+Hotel Kramářův Zámek|h|||Lyžařská 307|51211||1gb|1jq|o
+penzion Aktiv|h|||160|51211||1gl|1j1|o

@@ -1,0 +1,4 @@
+@cz_hajveslezsku|49.7|17.9|cz|Háj ve Slezsku
+Kamenec|mh||7||||1in|1vm|o
+Hotel Pod Hůrkou|h|||Antonína Vaška 8|74792||1jc|1ht|o
+Čertův Mlýn|mh||||||1em|1g4|o

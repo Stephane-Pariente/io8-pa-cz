@@ -1,0 +1,32 @@
+@cz_rokytnicenadjizerou|50.6|15.3|cz|Rokytnice nad Jizerou
+Chata Votočka|mh||7|Rokytno 54|51245||12w|1gm|o
+Apartmány Ilona|mh||3|Horní Rokytnice 247|512 45||10t|1bk|o
+Chata pod lipami|mh||||||11m|1el|o
+Družba|mh|||400|51245||xu|1gb|o
+Horský hotel Stráž|h|||54|512 43||w9|167|o
+Hotel Helena|h||||||zs|1bw|o
+Hotel Omega|h|3|||||sb|196|o
+Hotel U Nás|h|3|||||sd|18r|o
+Hotel Štumpovka|h||||||14z|1mr|o
+Krakonoš|h||||||zw|15j|o
+Matula|mh|||625|51245||za|1ag|o
+Na kopecku Bed and Breakfast|mh|||Dolní 64|51244||zb|10e|o
+Na Černém potoce|mh|||133|51245||12h|1fc|o
+Olga Sukopova|mh||||||vj|19w|o
+Pension ALF|mh||||||x5|y2|o
+Pension Rokytnice|mh||||||zy|1be|o
+Pension Troll|mh||||||zd|1ao|o
+Penzion Anna|mh|||210|51244||10i|17d|o
+Penzion Lenoch|mh||||||11r|13x|o
+Penzion Studenov|mh||||||10u|13n|o
+Restaurant Rezek-Jerusalem|mh||||||tj|1nl|o
+Ruby|mh||||||zu|13b|o
+Snowhouse Rokytka|h||||||124|1d4|o
+Starý Mlýn|h|||17|51245||zv|1dp|o
+Světlanka|mh|||Horní domky 51|51245||134|1i8|o
+Apartmány Nedrik|ap||6|506|51244||xh|ye|mo
+Chalupa Sport|ch||5||||th|16p|mo
+Apartmán u Nováků|ap||||||zo|11p|mo
+Appartement touristique (nom non renseigné)|ap||||||y8|xx|mo
+Chalet (nom non renseigné)|ch||||||135|1he|mo
+Maison d'hôtes (nom non renseigné)|mh||||||zr|1e0|mo

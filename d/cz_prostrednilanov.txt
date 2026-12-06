@@ -1,0 +1,6 @@
+@cz_prostrednilanov|50.5|15.5|cz|Prostřední Lánov
+Hotel Lánovský Dvůr|h|||290|54341||wv|17p|o
+Pension Neuman|mh|||250|54341||xm|17r|o
+Pension Slunko|mh||||||x2|16p|o
+Privat Kobr|mh|||245|54341||xq|17j|o
+TEDEC a.s.|h|||81|54341||xm|16q|o

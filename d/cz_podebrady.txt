@@ -1,0 +1,26 @@
+@cz_podebrady|50.0|15.0|cz|Poděbrady
+Alfa|mh|||nám. T.G. Masaryka 653/4|290 01||14h|xo|o
+Art hotel|h|||Tyršova 236/16|29001||14m|yl|o
+Comenius|h||||||13l|xt|o
+Dagmar|mh||||||14k|xq|o
+Depandance Felicitas|h||||||14q|xy|o
+Homér|mh||||||14f|xq|o
+Hotel Bellevue Tlapák|h|4||nám. T.G.Masaryka 654/2|29001||14f|xm|o
+Hotel Central Park|h|||nám. T.G. Masaryka 1413|29001||14f|xs|o
+Hotel G-REX|h|3||Divadelní 66|29001||13s|x1|o
+Hotel Golfi|h||||||132|yj|o
+Hotel Libenský|h|4||nám. T.G.Masaryka 437/II|29033||14b|xl|o
+Hotel Libuše|h|3||Na Valech 254/2|29001||13w|xb|o
+Hotel Park|h||||||14x|y0|o
+Hotel Zimní lázně|h|3||Hakenova 464/II|29033||14e|y2|o
+Hotel Zámeček|h|4||Husova 232/II|290 33||14d|v6|o
+Mamma’s Boutique Hotel|h||||||14o|xt|o
+Penzion Sport|mh|||Kolínská 236|29001||101|vb|o
+Rehabilitační centrum Máj|h|||9. května 640|29001||153|vb|o
+Rondel|mh|||Na Dláždění 87|29001||13d|y2|o
+Soudek|h|3||Palackého 174/24|29001||13i|xv|o
+Spa Hotel Felicitas|h|||nám. T.G. Masaryka 1437/3|290 01||14t|y0|o
+Student's Nest|mh||||||139|z3|o
+Twenty|mh|||Jiřího náměstí 34/20|29001||13r|wo|o
+Villa A. Málka|mh||||||14n|ww|o
+Apartmán Karlík|ap||||||167|110|mo

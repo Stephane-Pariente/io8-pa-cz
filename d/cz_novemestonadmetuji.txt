@@ -1,0 +1,8 @@
+@cz_novemestonadmetuji|50.2|16.0|cz|Nové Město nad Metují
+Apartmán Výhled|mh||||||1cl|1b0|o
+Brouček|h||||||13z|15w|o
+Penzion Na Hradčanech|mh||||||14i|16o|o
+Penzion u Pechanzů|mh||||||176|183|o
+Privát Nováč|mh|||Havlíčkova 190|54901||16d|11y|o
+Rajská zahrada|h||||||14r|15v|o
+Chalet (nom non renseigné)|ch||||||154|17l|mo

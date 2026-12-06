@@ -1,0 +1,25 @@
+@cz_horniplana|48.6|13.8|cz|Horní Planá
+Aparthotel Knížecí cesta|h||15|Bližší Lhota 11|38451||17c|1n0|o
+Chalupa U Kačírků|mh||||||15k|1ng|o
+EA Hotelu Lipno u Černé v Pošumaví|h|||Jenišov ev.243|382 26||163|1th|o
+Hotel Jenišov|h||||||160|1sp|o
+Hotel Na pláži|h||||||18o|1px|o
+Modřínový dům|mh||||||1b9|1sz|o
+Na Rozcestí|mh|||47|38451||17p|1nc|o
+Pension Marie|mh|||Zvonková 44|38451||z4|1ed|o
+Penzion DaJa|mh|||Pihlov 99|||1ch|1ni|o
+Penzion Kameňák|mh|||Švermova 180|38226||1bb|1tj|o
+Penzion Oliver|mh||||||19y|1t5|o
+Penzion Sloupa|mh||||||15i|1u9|o
+Penzion U Kukačků|mh||||||1cv|1og|o
+Penzion Šumava|mh|||Jiráskova 217|38226||19d|1ro|o
+U Kohoutů|mh|||Náměstí 16|38226||1a5|1sl|o
+U Přívozu|mh|||46|38451||17o|1ni|o
+Apartments Zvonková|ap||||||yi|1ew|mo
+Apartmá Lipno|ap|||Sídliště Míru 49|||19p|1rp|mo
+Appartement touristique (nom non renseigné)|ap||||||z6|1eb|mo
+Chatrč Strašidýlka Emílka|ap||||||138|1oc|mo
+Habert|ap|||Náměstí 4|||1ak|1sn|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1do|1oc|mo
+Pension Adam|ap|||Náměstí 58|||1ag|1sd|mo
+Pension Na Pastvině|ap||||||10z|1mp|mo

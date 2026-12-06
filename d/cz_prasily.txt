@@ -1,0 +1,9 @@
+@cz_prasily|49.0|13.2|cz|Prášily
+Chata U Jakuba|ah|||112|34201||t7|1e1|o
+Dvorec Nová Hůrka|mh||||||14v|103|o
+Penzion Karolínka|mh|||152|34201||t7|1ed|o
+Penzion Kovárna|mh|||172|34201||sv|1dm|o
+Penzion Pampeliška|mh|||154|34201||tc|1dy|o
+Penzion U Michala|mh|||111|34201||ta|1e4|o
+Pod Hůreckým vrchem|mh||||||14h|10c|o
+Slučí tah|mh||||||15u|12f|o

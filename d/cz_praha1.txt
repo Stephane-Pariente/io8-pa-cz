@@ -1,0 +1,42 @@
+@cz_praha1|49.9|14.2|cz|Praha 1
+Hotel Grand Majestic Plaza|h|4|196|Truhlářská 16|11000||1gx|1s0|o
+K+K Hotel Fenix|h|4|128|Ve Smečkách 30|11000||1dw|1r8|o
+PurPur|h||36|Řeznická 1360/15|11000||1dh|1q3|o
+Hotel Jungmann|h||12|Jungmannovo náměstí 2|110 00||1ew|1pt|o
+Alchymist Grand Hotel and Spa|h|||Tržiště 303/19|118 00||1g4|1ju|o
+Antik Hotel|h|||Dlouhá 22|11000||1gq|1q8|o
+Apartments Kaprova|h|||Kaprova 14/13|110 00||1g9|1oq|o
+Archibald at the Charles Bridge|h|||Na Kampě 15|11800||1fn|1lz|o
+Benedikt City Center Hostel|ah|||Benediktská 2|11000||1go|1qv|o
+Boutique hotel Seven Days|h||||||1d6|1rl|o
+Constans|h||||||1g4|1jc|o
+Design Hotel Josef|h|4||Rybná 20|11000||1gt|1qv|o
+Dům U Velké Boty|h||||||1g4|1j1|o
+Esplanade|h|||Washingtonova 19|11000||1ej|1se|o
+Hostel Ananas|ah|||Václavské náměstí 846/1|110 00||1f7|1qd|o
+Hostel Mandarinka|ah|||Opletalova 924/12|110 00||1ea|1s1|o
+Hotel Maximilian|h|4||Haštalská 14|11000||1h2|1qf|o
+Hotel Museum|h|||Mezibranská 15/1523|11000||1dm|1rp|o
+INNSiDE Prague Old Town by Mélia|h|4||Soukenická 25|11000||1h7|1s6|o
+K+K Hotel Central Prague|h|||Hybernská 1001/10|11000||1fw|1s4|o
+Lokál Inn|h|||Míšeňská 12|11800||1g5|1ln|o
+MOOo by the Castle|h|||Jánský vršek 8|110 00||1g8|1j7|o
+Mamaison Hotel|h|||Na Poříčí 26|11000||1gm|1t2|o
+Merchants Crown Hotel|h||||||1f8|1qc|o
+Motel One|h|||Na poříčí 1048/30|11000||1gp|1t5|o
+Muzeum|h||||||1dq|1rs|o
+MyHouse Apartments|h||||||1gr|1om|o
+Occidental Praha Wilson|h||||||1dz|1s0|o
+Prague Siesta|h|||Týnská 626/9;9|11000||1gb|1pz|o
+Residence BENE|h|||Dlouhá 721/48|110 00||1gy|1r1|o
+Salvator Boutique Hotel|h|||Žitná 1656/45|11000||1da|1ri|o
+The Emblem Hotel|h||||||1g4|1op|o
+Traveller's Hostel|ah||||||1h0|1qr|o
+U Tří bubnů|h|||U Radnice 8-10|110 00||1g3|1oy|o
+U Zeleného hroznu|mh||||||1g5|1j7|o
+Vintage design hotel Sax|h||||||1g2|1jb|o
+ubytovací zařízení Akademie můzických umění|ah||||||1g3|1k0|o
+마이레이디프라하|mh|||Havlíčkova 1682/15|110 00||1gl|1si|o
+Hapimag Resort Prag|ap||48|Václavské náměstí 60|110 00||1dw|1ro|mo
+Apartment Aida|ap|||Rybná 24|11000||1gv|1qt|mo
+Apartment Rybná 24|ap|||Rybná 716/24|11000||1gu|1qs|mo

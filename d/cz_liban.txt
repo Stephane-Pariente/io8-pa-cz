@@ -1,0 +1,7 @@
+@cz_liban|50.1|14.9|cz|Libáň
+Středověký hotel Dětenice|h||68||||22t|23p|o
+Farma Košík|h||3||||1r5|1ur|o
+Rustikal|h|3|||||22f|234|o
+Auberge de jeunesse (nom non renseigné)|ah|||Sportovní 98|50723||25i|2h2|mo
+Chalupa Chotěšice|ap||||||1da|2vd|mo
+Hôtel (nom non renseigné)|h||||||1q1|1ib|mo

@@ -1,0 +1,165 @@
+@cz_brno|49.0|16.3|cz|Brno
+Clarion Congress Hotel Brno|h||201|Dornych 552/3|60200||1gy|2fj|o
+Quality Hotel Brno Exhibition Centre|h|4|200|Křížkovského 496/20|60300||1f7|25y|o
+Hotel Voro|h||110|Křížkovského 488/49|60373||1fc|26r|o
+Hotel Lazaretní|h||30|Lazaretní 6|61500||1kc|2kh|o
+Apartmán Brno|mh|3|5||||1mn|27t|o
+Elendris - Ubytování u kostela|h||5|Krejčího 550/2|62700||1dd|30u|o
+Ubytování v Brně - Schodová|mh||5|Schodová 1288/9|60200||1lq|2ev|o
+10-z|ah|||Husova|||1hv|2ck|o
+A - AUSTERLITZ Hotel|h|||Táborského nábřeží 3|63900||1fp|29s|o
+A Sport hotel|h|3|||||1r0|26x|o
+AB-Brněnská Ubytovací|ah|||Borky 14|61400||1ok|2nl|o
+ABC Student & Home|mh|||Tyršova 70|||1pv|273|o
+AMI penzion|mh||||||1iu|22n|o
+ATD invest|h|||Obřanská 47a|61400||1qa|2nq|o
+Albellus|h|||Rokycanova 21|61500||1ji|2n2|o
+Albrecht Tkalcovská|mh|||Tkalcovská 3a|||1jk|2is|o
+Amfora|h|||Dukelská 8|61400||1nc|2l2|o
+Amphone|h|3||třída Kpt. Jaroše 1942/29|60200||1kd|2e8|o
+Antik apartments|ah|||Jana Uhra 12|60200||1k8|2a4|o
+Anybody|h||||||1hd|2dh|o
+Apartmán Jakubské nám.|h|||Jakubské náměstí 7|60200||1ir|2ds|o
+Apartmán Voyages|h|||Jakubské náměstí 6|60200||1iq|2dq|o
+Apartmán na Vodní|h|||Vodní 1a|60200||1gp|2cw|o
+Apartmánový Dům Centrum|h|||Běhounská 4|60200||1if|2dw|o
+Apartmány Kopečná|h|||Kopečná 3|60200||1gs|2cw|o
+Arte|h|4||Drobného 6|60200||1kt|2f4|o
+Atlantis|h|||Brána 177|664 34||1ws|1ol|o
+Avanti|h|4||Střední 61|60200||1n5|2cm|o
+Bed & Breakfast|mh|||Hněvkovského 13|61700||1cb|2ht|o
+Bird's nest|mh||||||1mh|2ii|o
+Botanica|h|||Hlinky 28a|60300||1gw|28l|o
+Building cz s.r.o.|ah|||Ječná 1225/26|62100||1vg|25q|o
+Bílá růže|h|||Svatopetrská 26|61700||1dv|2h6|o
+CITY Hotel Brno|h|||Vídeňská 124|61900||12f|2c2|o
+Chocohotel Fikar|h|4|||||2b4|1s7|o
+City Apart Hotel Brno|h|3||Komárovské nábřeží 2|61700||1dr|2gr|o
+Club 68|mh||||||1gy|2jy|o
+Continental|h|||Kounicova 680/6|60200||1jp|2cm|o
+Cosmopolitan Bobycentrum|h|4||Sportovní 2a|60200||1my|2dk|o
+Cyro|h|3||Anenská 9|60200||1h1|2c6|o
+Dům U pikové desítky|h|||Jakubská 7|60200||1il|2dc|o
+EEL accommodation Brno|h|||Vodní 1|60200||1go|2cy|o
+Efi Spa|h|||náměstí 28. října 23|||1k3|2f8|o
+Europa|h|||třída Kpt. Jaroše 1941/27|60200||1kb|2e8|o
+Fontána|h|3|||||1we|1nf|o
+Franz Kafka Spital|ah|||Koliště 43|||1iw|2ff|o
+Garn hotel Kozí Horka|h|||Rakovecká 15|63500||1so|1ld|o
+Global|h||||||1ip|1yf|o
+Grand Palace Brno|h|5||Šilingrovo náměstí 2|60200||1hd|2cw|o
+Grandezza Hotel|h|||Zelný trh 2|60200||1hi|2e0|o
+Grandhotel Brno|h|4||Benešova 605/18|602 00||1hi|2ey|o
+Guesthouse Nikol|mh|||Pěšina 363/6|61900||1br|2fs|o
+H+M Penzion Beno|mh||||||13z|2hg|o
+Hostel Eleven|ah|||Dominikánská 11|60200||1hn|2d3|o
+Hostel Fléda|ah|||Štefánikova 24|60200||1mb|2cc|o
+Hostel Jacob|ah|||Jakubské náměstí 7|60200||1iq|2ds|o
+Hostel Mitte|ah|||Panská 11|60200||1hp|2dj|o
+Hostel u Minoritů|ah|||Minoritská 10|60200||1hv|2ef|o
+Hotel Avion|h|||Česká 150/20|602 00||1in|2d1|o
+Hotel Belcredi|h||||||1l3|32g|o
+Hotel Brno|h||||||1cr|298|o
+Hotel Courtyard by Marriott Brno|h|||Holandská 12|63900||1em|2cx|o
+Hotel Garni|h||||||1hm|25j|o
+Hotel JeštěBrno|h|||Majdalenky 10|63800||1tb|2i3|o
+Hotel Kozák|h|||Horova 30|61600||1ng|24a|o
+Hotel Noem Arch|h|||Cimburkova 9|62500||1ov|2d2|o
+Hotel Omega ***|h|||Křídlovická 333/19b|60300||1ga|2b2|o
+Hotel Pegas|h|||Jakubská 4|60200||1ih|2dd|o
+Hotel Rakovec|h|||Rakovecká 13|63500||1s8|1m1|o
+Hotel Riverside|h|||Zahradnická 298/19|60300||1fv|2at|o
+Hotel Vaka|h|||Cimburkova 599/4a|61200||1ol|2dw|o
+Integrity|mh|||Hlinky 128|60300||1h5|257|o
+International|h|4||Husova 200/16|60200||1i6|2cw|o
+Internesto Brno Hub|mh||||||1i1|2ga|o
+JK Ubytovna|h||||||1rv|295|o
+John Galt|ah|||Novobranská 4|60200||1i1|2ev|o
+Juventus Club|mh|||Pionýrská 7|60200||1lt|2cs|o
+Kaprálův mlýn|h||||||1vd|3c9|o
+Kaskáda|h||||||25f|1s3|o
+Klafé Bed and Breakfast|mh||||||1js|26m|o
+Královská cesta|mh|||Poděbradova 61|61200||1p2|2b3|o
+Levandule|mh|||Rybnická 29|63400||1ex|219|o
+Lucie|h||||||1io|2ku|o
+Maximus Resort|h|||Hrázní 327/4a|63500||1vm|1nz|o
+Mezi stromy|h||||||1or|3gd|o
+Michal Hack|ah|||Borky 23|61400||1ok|2nw|o
+Morávka|h||||||1cx|2ci|o
+Máma|ah|||Gebauerova 6|61500||1jr|2lu|o
+Neptun|h|2|||||1w4|1nj|o
+OREA Wellness Hotel Santon|h|||Přístavní 1064/38|63500||1s5|1op|o
+Old Town Hotel|h||||||1k8|2hw|o
+Orea Congress Hotel Brno|h|4||Křížkovského 458/47|60300||1fk|278|o
+Palacký|h||||||1sd|230|o
+Parkhotel|h|||Veslařská 347/250|63700||1i2|21h|o
+Passage|h|||Lidická 23|602 00||1k4|2db|o
+Pension Malaník|mh|||Komárovská 11|61700||1eb|2gs|o
+Pension Nicol|mh|||Stránského 14a|61600||1nc|22r|o
+Pension U Libušky|mh|||náměstí Karla IV. 25/29|||1l1|31k|o
+Penzion Colatransport|mh|||Písníky 409|62000||13k|2qz|o
+Penzion Derivia|mh|||Vranovská 68|61400||1m0|2j5|o
+Penzion Edison|h|||Edisonova 1|61200||1rh|24m|o
+Penzion Eliot|mh||||||1mi|1kg|o
+Penzion Královo Pole|mh||||||1pk|26p|o
+Penzion Locanda|mh|||Hlinky 96|60300||1gu|26f|o
+Penzion Luna|mh|||Štefánikova 12|60200||1ly|2cg|o
+Penzion Marie|mh||||||1wl|1kt|o
+Penzion MÁMA|mh||||||1ne|2nv|o
+Penzion Na Dvořákové|mh|||Dvořákova 1|60200||1if|2e2|o
+Penzion Nad Roklí|h||||||1wp|1ek|o
+Penzion Patron|h||||||1v6|2dv|o
+Penzion Placzek|mh|||Minoritská 4|60200||1hw|2eb|o
+Penzion Poděbradova|mh||||||1oa|2bj|o
+Penzion U Doležalů|mh||||||1hd|2ms|o
+Penzion U Leopolda|mh|||Jeneweinova 49|61700||1d1|2gf|o
+Penzion na Starém Brně|mh|||Mendlovo náměstí 1a|60300||1hf|29r|o
+Penzion Černá|mh|||Minská 23|61600||1mi|277|o
+Pohoda|mh||||||26d|230|o
+Point Pension|mh|||Vranovská 58|61400||1lx|2j3|o
+Prometheus|h||||||1sz|26r|o
+Pyramida|h|||Francouzská 70a|60200||1k5|2hr|o
+R.C.P.R. - reality, s. r.o.|ah|||Cejl 469/71|60200||1ja|2hn|o
+Radlas.cz ubytovna|h|||Radlas 84/6|60200||1iy|2i3|o
+Royal Ricc|h|4||Starobrněnská 10|60200||1hi|2dc|o
+Ruta 80|ah|||Jugoslávská 274/6|61300||1kr|2i7|o
+SONO Centrum|h||||||1m6|286|o
+Santander|h|||Pisárecká 269/6|60300||1hi|216|o
+Sharingham|h|3||Vídeňská 1|63900||1fp|2a2|o
+Sluneční dvůr|h|||Přemyslovo náměstí 26|62700||1di|2yq|o
+Starobrněnská ubytovna|ah|||Hybešova 46|60200||1gl|2b4|o
+U Heligonky|mh|||Radlas 5|602 00||1j1|2ic|o
+U Šuláka|h||||||1wh|1l9|o
+Ubytovna|h||||||1pl|2q9|o
+Ubytovna - POHODA, s.r.o.|h|||Cejl 10a|60200||1ig|2g7|o
+Ubytovna Brno|ah||||||1cp|298|o
+Ubytovna Radlas|ah||||||1j2|2i2|o
+Ubytovna Stella|ah||||||1gw|2jw|o
+Ubytovny Brno - TRANSPEX|ah|||Rázusova 14|61400||1ob|2nu|o
+Ubytování Moravan|ah||||||1hw|2i6|o
+Ubytování Šámalka|h|||Šámalova 1130/62|61500||1iv|2kv|o
+Varadero|mh||||||1n8|2zd|o
+Velká Klajdovka|h|||Jedovnická 7|62800||1oa|2xq|o
+Venia|mh|3|||||1qz|28h|o
+Victoria|h||||||1ps|2m4|o
+Vista|h|||Hudcova 72|62100||1tl|26f|o
+Wake Up Wellness Hostel|ah|||Křenová 290/8|60200||1h7|2fo|o
+ZKL, a.s.|ah||||||1jb|2tz|o
+Zahrada|mh||||||1hw|24s|o
+Zannam|h|3||Selská 1057/76|61400||1ov|2nf|o
+eFi Hotel|h|||Bratislavská 52|60200||1jg|2h1|o
+internesto.com|mh|||Veselá 164/14|60200||1ic|2d2|o
+mija|mh||||||1pf|2ay|o
+mija|mh||||||1rj|288|o
+Chata Pohoda|ch||7||||1td|1ib|mo
+U Tomana|ap||5|náměstí Svobody 93/22|60200||1i8|2db|mo
+ADC Apartments|ap||||||1if|2dy|mo
+Apartia|ap|||Cejl 533/79|60200||1ji|2hy|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1eu|2tm|mo
+Chata Prýgl|ch||||||1wr|1ji|mo
+Design apartments Lužánky|ap|||Drobného 5|60200||1kt|2f1|mo
+Euro Apartments|ap|||Křenová 75|60200||1h6|2ih|mo
+Hôtel (nom non renseigné)|h||||||1lr|1g4|mo
+Hôtel (nom non renseigné)|h||||||1hd|26t|mo
+Maison d'hôtes (nom non renseigné)|mh||||||24w|12j|mo
+Urban Apartments|ap|||Lidická 5|||1jq|2de|mo

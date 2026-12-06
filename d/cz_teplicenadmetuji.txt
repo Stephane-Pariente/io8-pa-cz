@@ -1,0 +1,15 @@
+@cz_teplicenadmetuji|50.4|15.9|cz|Teplice nad Metují
+Penzion Tara|mh||11||||1hl|1yl|o
+Paslerův statek|mh||8|Skály 38|54957||1cl|1sg|o
+Chaloupka Dáša|mh|||ev.239|54957||1ko|2ax|o
+Chalupa Relax|mh|||Skály 3|54957||1bx|1tp|o
+Pension Radvanice|mh||||||1ao|177|o
+Pension Skály|mh||||||1hv|1xj|o
+Pension U Tyšerů|mh||||||1fz|1gb|o
+Penzion Pod Ozvěnou|h||||||1i3|1wt|o
+Rekreační chata Jiráskovy Skály|mh|||Skály 32|54957||1cb|1to|o
+U skalniho potoka|mh||||||1i5|1wl|o
+Ubytování na zámku|mh||||||1c0|1u5|o
+hotel Orlík|h||||||1ib|1wx|o
+Lyžařský vlek - ubytování|ch||||||1av|13r|mo
+Turistická ubytovna "Janovice"|ch||||||1fj|1gv|mo

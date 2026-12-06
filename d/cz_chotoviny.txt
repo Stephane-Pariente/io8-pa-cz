@@ -1,0 +1,3 @@
+@cz_chotoviny|49.3|14.5|cz|Chotoviny
+Hotel Chotoviny GOLD|h||25|Táborská 68|39137||1cc|1cj|o
+Farma Hejlov|ap||||||145|11n|mo

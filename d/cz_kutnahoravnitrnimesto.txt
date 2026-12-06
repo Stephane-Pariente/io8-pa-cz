@@ -1,0 +1,16 @@
+@cz_kutnahoravnitrnimesto|49.8|15.1|cz|Kutná Hora-Vnitřní Město
+Elim|mh||||||157|1b8|o
+Hotel Anna|h||||||15w|1ba|o
+Hotel Kréta|h||||||178|1bb|o
+Hotel Mědínek|h||||||15m|1aq|o
+Hotel Opat|h||||||15d|199|o
+Hotel U Kata|h||||||15i|1ce|o
+Hotel U Vlašského Dvora|h||||||15f|1b3|o
+Hotel U Zvonu|h|||Jiřího z Poděbrad 286|||160|1ao|o
+Penzion Dana Karásková|h||||||179|1d5|o
+Penzion Havlíček|mh||||||15c|1au|o
+Penzion Kutna|mh||||||17r|1b1|o
+U Babky Bylinkářky|mh||||||14t|1bm|o
+Zlatá Stoupa|h||||||15c|1bx|o
+Apartmany Za branou|ap|||Hloušecká 5, 284 01|||164|1a4|mo
+Ubytovna Lorecká|ch||||||17q|1c0|mo

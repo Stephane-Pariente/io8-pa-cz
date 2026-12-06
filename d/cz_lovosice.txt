@@ -1,0 +1,10 @@
+@cz_lovosice|50.4|13.8|cz|Lovosice
+Hotel Active Stadium|h|3|37|U Stadionu 1022/2|41002||w6|1zm|o
+Marina Labe|h||||||xo|23v|o
+Penzion Kocourov|mh||||||yr|13v|o
+Penzion ORÁČ|mo||||||12g|1lv|o
+Černodolský mlýn|mh||||||13z|1mv|o
+Appartement touristique (nom non renseigné)|ap||||||vc|1uj|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ax|1sc|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1gq|1ps|mo
+Žernosecké vinařství s.r.o.|ch||||||12h|21o|mo

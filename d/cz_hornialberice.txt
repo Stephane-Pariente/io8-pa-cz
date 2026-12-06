@@ -1,0 +1,16 @@
+@cz_hornialberice|50.5|15.7|cz|Horní Albeřice
+Korálek|mh||||||18x|1m2|o
+Ozon|h||||||186|1ex|o
+Pension Country Hill All Seasons|mh||||||1ky|14j|o
+Pension Stará celnice|h||||||1fx|157|o
+Pension Svatý Hubert|mh||||||1dm|10j|o
+Penzion Karlova chata|mh||||||1df|117|o
+Penzion Krakonoš|mh||||||1f9|113|o
+Penzion Liberta|mh||||||1es|14x|o
+Penzion U Dána|mh||||||1jb|14a|o
+Penzion Zvonička|mh||||||1da|10p|o
+Penzion Čert|mh|3||58|||1gl|157|o
+Stará celnice - sezonní|h||||||1ho|14o|o
+Žacléřský Medvěd|mh||||||19b|1mf|o
+Chata Beata|ch||||||1h0|15c|mo
+Chata Medika|ch||||||1hr|14y|mo

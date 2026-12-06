@@ -1,0 +1,4 @@
+@cz_ostrov|50.2|12.8|cz|Ostrov
+Subterra|h||27|1|36301||10v|14d|o
+Penzion Eric|mh||3|Hroznětínská 1402|36301||un|10c|o
+Chalet (nom non renseigné)|ch||||||15f|1iu|mo

@@ -1,0 +1,11 @@
+@cz_vyssibrod|48.5|14.2|cz|Vyšší Brod
+Farma Křížové pole|mh|||8|38273||11n|ty|o
+Hotel Panský dům|h|3|||||wd|v5|o
+Pension Inge 1|mh|||Míru 379|38273||y1|to|o
+Pension Inge 2|mh|||11|38273||xw|tz|o
+Penzion U Candrů|mh||||||vz|v8|o
+Rekreačka U Nádraží|mh||||||ye|ue|o
+U Candrů|mh||||||vz|vb|o
+Ubytovna Pod Hrází|ah|||Míru 449|38273||yb|to|o
+Šumava|h||||||vg|v4|o
+Maison d'hôtes (nom non renseigné)|mh||||||vm|uw|mo

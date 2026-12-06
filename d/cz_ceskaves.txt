@@ -1,0 +1,12 @@
+@cz_ceskaves|50.1|17.1|cz|Česká Ves
+Chaty pod Sokolím Hřbetem|mh||||||191|wx|o
+Hotel ZLATÝ CHLUM|h||||||17e|z0|o
+Palírna Písečná|mh||||||1aq|145|o
+Penzion Šafrán|mh|||Kpt. Jaroše 474|79081||13j|ui|o
+Pohoda|mh||||||14x|ww|o
+Rezidence U Jezera|mh||||||1e1|17e|o
+Ubytování Na statku|mh||||||1tc|rw|o
+Čertovy kameny|mh||||||148|11y|o
+Chata 1|ch||||||18x|wy|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1sq|rv|mo
+Ranč Orel|ch||||||1cb|zf|mo

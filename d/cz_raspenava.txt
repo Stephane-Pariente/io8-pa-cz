@@ -1,0 +1,7 @@
+@cz_raspenava|50.7|15.0|cz|Raspenava
+Motel|mo||||||1jq|13d|o
+Pension Hubert|mh|||ev.73|46401||1da|18e|o
+Penzion Hubert|mh||||||1da|18e|o
+Penzion Selský Dvůr|mh|||Jabloňová 687|463 61||1hz|13k|o
+Zámeček|h|||Fučíkova 500|46401||1kl|ws|o
+Maison d'hôtes (nom non renseigné)|mh|||ev.72|46401||1d8|18f|mo

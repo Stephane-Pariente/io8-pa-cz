@@ -1,0 +1,5 @@
+@cz_sedlcanky|50.0|14.6|cz|Sedlčánky
+Hotel Bouček|h||||||13n|1hq|o
+Hotel Holiday|h||||||13q|1h2|o
+Na Vošverku|mh|||Na Vošverku 121|25088||19w|1gz|o
+Penzion Lony|mh||||||yw|1dk|o

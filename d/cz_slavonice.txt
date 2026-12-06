@@ -1,0 +1,19 @@
+@cz_slavonice|48.8|15.2|cz|Slavonice
+Oáza Maříž|mh||2||||1fs|wb|o
+Alfa|h||||||1j0|15z|o
+Apartmány Pod Věží|h|||Horní náměstí|||1iu|16c|o
+Arkáda|h|3||náměstí Míru 466|37881||1iu|160|o
+Besídka|h||||||1iv|16i|o
+Dům u Růže|h||||||1j1|15u|o
+Hotel "U Koníčka"|h||||||25e|1u1|o
+Hotel Dyje|h||||||255|1uh|o
+Hotel Hubert|h||||||1j1|178|o
+Motel Dačice|mo||||||24v|1qr|o
+Penzion Bejčkův mlýn|mh|3|||||1lj|104|o
+Rodinny Penzion|mh|||Svatopluka Čecha 84|||1ja|16k|o
+Selský dvůr|mh||||||1s3|1gy|o
+U Kamenného stolu|mh||||||1de|1yz|o
+Ubytování na faře|ap||2|221|||1ja|15s|mo
+Chalupa Modletice|ch||||||1d8|1z3|mo
+Mlýn u splavu|ch||||||1tl|1su|mo
+U kolobezky|ap|||náměstí Míru 458|37881||1j0|15r|mo

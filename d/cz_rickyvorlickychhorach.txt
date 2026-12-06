@@ -1,0 +1,11 @@
+@cz_rickyvorlickychhorach|50.1|16.3|cz|Říčky v Orlických horách
+Resort Říčky|h|4|40|Říčky v Orlických horách 254|51761||tz|16o|o
+Hotel Annenský Dvůr|h||||||sl|1co|o
+Konšel|h|||97|51761||va|19h|o
+Penzion Horský Pes|mh||||||w6|19b|o
+Chalupa u Skibaby|ch||||||tm|14n|mo
+Nová Hájovna|ap||||||wg|16x|mo
+Penzion Pašta|ap||||||wj|199|mo
+Penzion Říčky|ap||||||vs|19t|mo
+Spaní na medu|ap|||Říčky v Orlických horách 118|51761||wc|1az|mo
+U Sněžného lva|ap||||||tu|16s|mo

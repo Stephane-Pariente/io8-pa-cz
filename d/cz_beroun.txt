@@ -1,0 +1,18 @@
+@cz_beroun|49.8|13.9|cz|Beroun
+Best Western Hotel Grand|h|||Nám. M.Poštové 49|26601||18z|1bl|o
+Central Apartments|h|||Husovo nám. 26|26601||19m|1c0|o
+Hotel Beroun Golf Club|h||||||1bx|1fa|o
+Hotel PUK|h|||Kostelní 4/7|26601||19i|1bh|o
+Hotel Parkán|h|||Hornohradební 4|26601||197|1bl|o
+Maxim|h|||Politických vězňů 200|26601||1a4|1c5|o
+Motel Jetel|mo||||||119|xw|o
+Na Ostrově|h|||Na Ostrově 816|26601||19b|1dh|o
+Obecná Škola|h||||||1as|1sk|o
+Pension Nostalgie|mh|||Nerudova 879|26601||1ay|19u|o
+Pension Primus|mh|||Na Cibulce 665|26601||1ay|1fk|o
+Penzion PUK|mh|||Slavašovská 4|26601||1b6|1e1|o
+Penzion Panorama|mh|||Pod Kapličkou 1520|26601||1b7|18d|o
+Penzion Tomáš Potůček|mh|||Pražská 380|26601||1ay|1dv|o
+U Koně|h|||Česká 176/11|26601||19v|1c6|o
+Venedik|h|||Na Příkopě 8|26601||19n|1cs|o
+Český Dvůr|h|||Husovo nám. 86/14|26601||19f|1c3|o

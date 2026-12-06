@@ -1,0 +1,5 @@
+@cz_vseradice|49.6|13.9|cz|Všeradice
+zámek Dobříš|h|4|11||||1ec|25e|o
+Na statku|mh||||||1en|254|o
+Penzion Somnium|mh|||164|26726||220|1l3|o
+Maison d'hôtes (nom non renseigné)|mh||||||1ud|1en|mo

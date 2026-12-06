@@ -1,0 +1,8 @@
+@cz_chodov|50.1|12.5|cz|Chodov
+Hotel Nautilus|h||21|Poděbradova 355|35735||149|1wz|o
+Penzion U Sotonů|mh||8|Stará Chodovská 47|35735||15n|1qe|o
+Penzion U KÁDI|mh||5|Nádražní 202|35735||10o|1yl|o
+Krušnohorka|mh||||||1d6|1j3|o
+U Fouska|mh|||Nádražní 252|35735||10z|1ww|o
+Ubytovna Dana|mh|||U Koupaliště 809|35735||149|1ug|o
+Appartement touristique (nom non renseigné)|ap||||||1c6|285|mo

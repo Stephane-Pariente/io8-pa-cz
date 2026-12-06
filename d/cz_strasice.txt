@@ -1,0 +1,9 @@
+@cz_strasice|49.6|13.6|cz|Strašice
+Hotel Mýto|h||||||1ge|110|o
+Motel Mýto|h|2|||||1hg|xg|o
+Pension Berten|mh|||419|33845||11a|18z|o
+Pribiance|h||||||190|1wu|o
+Restaurace a Penzion Na Poště|mh|||47|33845||101|17m|o
+Restaurace a penzion U Štochlů|h||||||1fp|12r|o
+Turistická ubytovna|ah|||662|33845||112|18o|o
+Bivak|ch||||||su|1wz|mo

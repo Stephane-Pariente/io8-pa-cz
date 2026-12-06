@@ -1,0 +1,18 @@
+@cz_velkaupa|50.5|15.6|cz|Velká Úpa
+Chata Silnička|mh||||||1hy|19h|o
+Hotel Atlas|h|3||129|54221||1gu|1b8|o
+Javoří Mlýn|mh||||||1ge|191|o
+Na Křižovatce|mh|||1|54221||1cy|1ho|o
+Pension Cortina|mh|||133|54221||1go|1ar|o
+Pension Foměnka|mh||||||1hm|19n|o
+Pension Marienka|mh|||205|54221||1gh|18v|o
+Pension Modřín|mh||||||1h4|1ai|o
+Pension Poměnka|mh||||||1he|1ax|o
+Pension Topas|mh||||||1ht|1aa|o
+Pension U lanovky|mh||||||1h4|1aw|o
+Pension u Pece|mh|||131|54221||1gt|1b1|o
+Pension Šimral|mh||||||1hg|1a5|o
+Penzion Domeček|mh|||130|54221||1gt|1b3|o
+Relax|mh||||||1gk|1ae|o
+Slovanka|mh||||||1gb|1af|o
+Chata Tobísek|ch||||||1gk|19u|mo

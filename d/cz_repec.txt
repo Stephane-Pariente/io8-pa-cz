@@ -1,0 +1,4 @@
+@cz_repec|49.2|14.4|cz|Řepeč
+Penzion Karolín|mh||||||1db|1bl|o
+Penzion a restaurace Pionýrák Bartoň|mh||||39161||1g1|183|o
+Příběnice|mh||||||1hm|185|o

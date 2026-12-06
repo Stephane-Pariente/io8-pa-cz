@@ -1,0 +1,5 @@
+@cz_spaleneporici|49.4|13.4|cz|Spálené Poříčí
+Hotel Brdy|h|||Zámecká 141|33561||1nt|1l9|o
+Hotel Pod Kokšínem|h|3||Hořehledy 35|||1mb|1ww|o
+Joachim Lewidt|mh|||Tyršova 161|33561||1nc|1l5|o
+Panský dům|h||||33601||1ed|12z|o

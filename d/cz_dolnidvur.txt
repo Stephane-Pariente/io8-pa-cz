@@ -1,0 +1,25 @@
+@cz_dolnidvur|50.5|15.5|cz|Dolní Dvůr
+Baronova Bouda|mh||||||15d|18i|o
+Chata U Jirky|mh|||22|54342||18p|187|o
+Hotel Morava|h|3|||||17b|17g|o
+Janova bouda|mh||||||166|17g|o
+Lesní zátiší|h||||||183|17y|o
+Pension 96|mh||||||14f|186|o
+Pension Luisa|mh||||||18w|11f|o
+Pension SLUNCE|mh||||||17f|16w|o
+Penzion Dolní Dvůr|mh|||Dolní Dvůr 121|54342||15y|17y|o
+Penzion Duha|mh||||||17t|15x|o
+Penzion Maty|mh||||||17k|14y|o
+Penzion Mlynářka|mh||||||15y|17n|o
+Penzion Rozárka|mh||||||15v|186|o
+U Zvonu|h||||||16j|17c|o
+Wellness hotel LIBERECKÁ BOUDA|h|||Dolní Dvůr 123|54342||191|101|o
+Chalupa U Říhů|ch||||||174|17g|mo
+Chalupa u Medvěda|ch||||||14z|17c|mo
+Chata Baronka|ch||||||14i|188|mo
+Chata FERRA|ch||||||162|107|mo
+Chata Gall|ch||||||18c|182|mo
+Chata Jitka|ch||||||17r|11i|mo
+Chata Kubík|ch||||||17g|114|mo
+Chata Medika|ch|||128|54342||18g|10s|mo
+Horská chata HANAPETR|ch||||||1ca|17q|mo

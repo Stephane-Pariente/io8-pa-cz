@@ -1,0 +1,23 @@
+@cz_jetrichovice|50.7|14.2|cz|Jetřichovice
+Hotel Bellevue|h|||106|407 16||163|1ia|o
+Kortus|h||||||191|16z|o
+Lesní Chata na Tokáni 127|h|||127|40716||1cz|1mx|o
+Lovecká chata na Tokáni|mh||||||1dc|1ng|o
+Natur Resort Jetřichovice s.r.o.|mh|||Jetřichovice 12|407 16||163|1iv|o
+Pension "U Štrejlů"|mh||||||169|1og|o
+Pension Dřevák|mh|||57|40716||16f|1hh|o
+Pension Pod skálou|mh||||||16p|1ja|o
+Penzion Jeloma|mh||||||16l|1i5|o
+Penzion Pohoda|mh|||Všemily 24|405 02||11n|1dc|o
+Starý mlýn|mh||||||16e|1cv|o
+Svobodný pán z Falkenštejnu|mh||||||16k|1g9|o
+U Havrana|mh|3||122|40716||16c|1ih|o
+U Nás|mh|||126|40502||190|177|o
+1|ch||||||168|1iy|mo
+2|ch||||||167|1j0|mo
+3|ch||||||166|1j1|mo
+4|ch||||||165|1j1|mo
+5|ch||||||163|1j2|mo
+6|ch||||||163|1j3|mo
+Chalet (nom non renseigné)|ch||||||162|1iy|mo
+Maison d'hôtes (nom non renseigné)|mh||||||11n|1dd|mo

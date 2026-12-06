@@ -1,0 +1,8 @@
+@cz_vernirovice|49.8|16.9|cz|Vernířovice
+Hotel Reoneo|h|||154|78815||1s6|1s6|o
+Myslivna|h||||||1mk|1w5|o
+Skřítek|mo||||||1j8|1ym|o
+Chata pod hvězdami|ch||4||||1me|1hk|mo
+Chaloupka pod strání|ap||||||1sr|1dr|mo
+Kristian|ap||||||1nx|1e4|mo
+Roubenka Na Vyhlídce|ap||||||1su|1e1|mo

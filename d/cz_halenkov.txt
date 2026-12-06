@@ -1,0 +1,19 @@
+@cz_halenkov|49.1|17.9|cz|Halenkov
+Horský hotel Vsacký Cáb|h||21||||24c|1ih|o
+Horský hotel Kohútka|h||14||||1i8|2jn|o
+Hotel Lidový dům|h||6|Halenkov 385|75603||1o7|1vy|o
+Apartmány Tovomarket|h|||785|||1po|1zi|o
+Family Paradise Huslenky|mh||||||1gw|1g3|o
+Horský resort Jasoň|h||||||1i5|2lf|o
+Hotel Permoník|h||||||1q8|2e7|o
+Koliba "U splavu"|mh||||||1kk|1de|o
+Peciválka|mh|||313|75603||1zk|1vs|o
+Pension a restaurace Fortuna|h||||||1og|1wm|o
+Penzion Na parní pile|h||||||1qm|1z2|o
+Penzion Pulčínské skály|mh||||||y5|1dm|o
+Ubytování U Tydlačků|mh||||||1kv|19r|o
+Antarik|ch||||||129|1tn|mo
+Chalet (nom non renseigné)|ch||||||18v|191|mo
+Chata u Hrbáčků|ch||||||1bm|1l8|mo
+Hôtel (nom non renseigné)|h||||||129|1tp|mo
+Vila Anna|ap|||630|75603||1zo|1wh|mo

@@ -1,0 +1,16 @@
+@cz_prachatice|48.8|13.8|cz|Prachatice
+Apartmán u Brány|mh|||Dolní brána 23|38301||1nd|1ji|o
+Apartmán v Zahradní|mh|||Zahradní 234|38301||1mp|1jp|o
+Bed&Bike Prachatice|h|||Velké náměstí 40|38301||1n3|1j3|o
+Best Bikes|mh||||||1n1|1j7|o
+Hotel Albatros Active|h||||||1mb|1kj|o
+Hotel Koruna|h|3||Velké náměstí 48|38301||1mz|1iq|o
+Hotel Park|h|||U Stadionu 383|38301||1mi|1k8|o
+Hotel Parkán|h|||Věžní 51|38301||1n3|1ji|o
+Penzion Prachatice|mh|||Slámova 268|38301||1mv|1k2|o
+Penzion Tina|mh||||||1lj|1iq|o
+Pod Hradbami|mh|||Zahradní 99|38301||1n1|1jr|o
+Saturn|h||||||19z|14g|o
+U Gajdošů|mh|||Dlouhá 27|38301||1mv|1je|o
+Vila Helena - Penzion|mh|||Lázně 210|38301||1jp|1k9|o
+Maison d'hôtes (nom non renseigné)|mh||||||1lk|1iu|mo

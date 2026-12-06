@@ -1,0 +1,9 @@
+@cz_cimer|48.9|14.8|cz|Číměř
+Apartments Elisabeth|mh||||||yy|1wz|o
+Kovářka|mh|||38|37833||13m|1nv|o
+Lesní hotel Peršlák|h||||||xj|1qp|o
+Medvědí paseka|mh||||||zd|1w2|o
+Penzion Na Hostici|mh||||||18l|23z|o
+Penzion Za Humny|h||||||xp|zs|o
+Wellness Penzion LIFE|mh|4|||||19j|21s|o
+Statek Číměř|ap||||||18v|24q|mo

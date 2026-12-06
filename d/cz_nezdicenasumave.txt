@@ -1,0 +1,11 @@
+@cz_nezdicenasumave|49.0|13.4|cz|Nezdice na Šumavě
+Hotel pod Hořicí|h||||||1la|27t|o
+Lesní Hotel|h||||||1c5|1st|o
+Pension Pod Žďánovem|h||||||1cg|1no|o
+Pension U Potoka|h||||||1cc|1ne|o
+Penzion Nadějov|mh||||||1cm|1av|o
+Penzion Pepino|h||||||1bs|1lb|o
+Penzion Šumavský Mlýn|h|||ev.8|34201||1ca|1nd|o
+Rychta Na Račánku|h||||||19u|1ep|o
+Apartmány Nezdice na Šumavě|ap||||||1c7|1mx|mo
+Hôtel (nom non renseigné)|h||||||1ca|1nd|mo

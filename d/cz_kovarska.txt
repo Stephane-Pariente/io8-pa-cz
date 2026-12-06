@@ -1,0 +1,16 @@
+@cz_kovarska|50.3|12.9|cz|Kovářská
+Vagóny na horách (Zelený)|h||1|Nádražní 307|43186||106|11n|o
+Vagóny na horách (Šedý)|h||1|Nádražní 305|43186||105|11e|o
+Habsburg|h||||||12r|vg|o
+Hotel Central|h||||||12f|16j|o
+Hotel Harlekin|h||||||1et|10h|o
+Pension Hamrák|mh||||||12t|wz|o
+Penzion Avionika|h|||Dukelská 47|43186||11q|163|o
+Penzion Kovářská|mh|||Hamerská 9|43186||11m|13y|o
+Penzion Mazebila|h||||||123|16a|o
+Penzion Pancer|mh|||Maxima Gorkého 839/8|43191||1if|10w|o
+Svaty Pavel|mh|||Nádražní 555|43186||111|14m|o
+Yetti|h||||||1if|10f|o
+Auberge de jeunesse (nom non renseigné)|ah||||||151|18l|mo
+Chata Adélka|ch|||Dlouhá 408|||15c|17h|mo
+Chata Krušnohorka|ap||||||11x|138|mo

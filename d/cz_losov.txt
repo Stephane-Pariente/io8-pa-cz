@@ -1,0 +1,5 @@
+@cz_losov|49.5|17.2|cz|Lošov
+Chata Pod Věží|ah|||Na pevnůstce 184/32|77900||13b|1ay|o
+Hotel Akademie|h||||||1b2|1qr|o
+Hotel Hluboký dvůr|h|3|||||1b2|1ur|o
+Hotel S-PORT Véska|h||||||17m|18b|o

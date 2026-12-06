@@ -1,0 +1,28 @@
+@cz_pavlov|48.7|16.5|cz|Pavlov
+Wellness Hotel IRIS|h|3|25|Lužní 215|69201||1ci|1bu|o
+Hotel Pavlov|h||16|Klentnická 174|69201||1bs|1b6|o
+Penzion Aurelius|mh||13|Družstevní 218|69201||1c9|1co|o
+Na Vyhlídce Pavlov|mh||12||||1c0|1ay|o
+Apartmány Bobule|mh||10|23. dubna 20|69201||1ci|1cb|o
+Penzion Florián|mh||6|Podhradní 195|69201||1cp|1b8|o
+Dům Přátel Pavlova|mh||5|Na Návsi 77|69201||1c8|1b9|o
+Penzion u Floriánka|mh||4|Podhradní 150|69201||1cu|1b4|o
+Ubytování Pod hradem|mh||4|Vinařská 237|69201||1c0|1ae|o
+Chalupa Na Cimbuří|mh||3|Na Cimbuří 65|69201||1cf|1ao|o
+Penzion Alois|mh||3|Podhradní 46|69201||1cn|1be|o
+Penzion Nad starým sklepem|mh||3|Vinařská 168|69201||1bw|1af|o
+Apartmány Sisi|mh|||Přehradní 214|69201||1cn|1cu|o
+Na Fürhaple|ah||||||1hs|1ou|o
+Na Kopečku|ah||||||1ia|1p4|o
+Penzion Adam|mh|||Česká 162|69201||1c4|1am|o
+Penzion Adélka|mh|||Přehradní 103|69201||1cb|1cj|o
+Penzion Nad Jezerem|mh|||23. dubna 165|69201||1d4|1de|o
+Penzion Pavlov 24|mh|||23. dubna 24|69201||1cl|1ca|o
+Penzion U Josífka|mh|||Na Návsi 55|69201||1ca|1b9|o
+Penzion Urban|mh|||Česká 147|69201||1c4|1am|o
+Pod Králičím vrchem|mh|||210|||15x|1hz|o
+Sousedi Pavlov|mh|||23. dubna 30|69201||1d2|1d5|o
+Vila nad Přístavem|mh|||23. dubna 165|69201||1co|1db|o
+Apartmány U Venuše|ap|||Česká 252|69201||1cs|1ax|mo
+Chytrý apartmán U Venuše - Chauve|ap|||Česká 252|69201||1cr|1ax|mo
+Maison d'hôtes (nom non renseigné)|mh||||||163|1jx|mo

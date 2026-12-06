@@ -1,0 +1,12 @@
+@cz_humpolec|49.3|15.1|cz|Humpolec
+Fabrika hotel|h|4|19|Školní 511|39601||1us|1z4|o
+Hotel Kotyza|h|4||Horní náměstí 5|39601||1ux|200|o
+Hotel Na Plovárně|h|||Vilová 1638|39601||1t3|203|o
+Hotel U Jiřího|h|||Jihlavská 493|39601||1ud|20c|o
+Hotel Černý kůň|h|||Dolní náměstí 247|||1vc|1zp|o
+Motel Velký Rybník|mo||||||1ha|1jh|o
+Penzion Fann|mh|||Zahradní 710|39601||1vd|1w2|o
+Penzion Růže|mh|||Masarykova 857|39601||1u4|1yu|o
+Restaurace Jirmásek|h|||Dolní náměstí 31|39601||1v6|1zn|o
+Maison d'hôtes (nom non renseigné)|mh||||||1yg|1o2|mo
+Na větvi|ch||||||213|22x|mo

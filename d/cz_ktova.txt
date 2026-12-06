@@ -1,0 +1,9 @@
+@cz_ktova|50.3|15.0|cz|Ktová
+Chalupa u Jandů|mh||2|38|51263||1p3|1v1|o
+Chata Adélka|mh||||||1jn|1pb|o
+Chata Nebákov|ah||||||1kc|1kb|o
+Hotel Pošta|h||||||1al|1d8|o
+Penzion Amulet|ah||||||1r5|1pc|o
+Penzion Trosky|mh||||||1nt|1r8|o
+Školící a rekreační středisko Trosky|mh||||||1lj|1i1|o
+V Půli kopce|ap||||||1pv|2b6|mo

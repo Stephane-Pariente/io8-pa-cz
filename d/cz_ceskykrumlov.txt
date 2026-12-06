@@ -1,0 +1,278 @@
+@cz_ceskykrumlov|48.6|14.1|cz|Český Krumlov
+Hotel Gold|h||27|Linecká 55|381 01||1m4|1oa|o
+Hotel Grand|h|4|21|náměstí Svornosti 3|381 01||1mj|1nw|o
+Hotel Latrán|h||16|Latrán 75|381 01||1nd|1o9|o
+Pension U Hamru|mh||16|Chvalšinská 210|38101||1o9|1hu|o
+Hotel Krčínův dům|h|4|15||||1mh|1ne|o
+Hotel Vltavská pohádka|h|3|13|Rybářská 23|381 01||1mb|1n1|o
+Leonardo I|h|4|11||||1mh|1ng|o
+Na Louži|h||10||||1me|1nh|o
+Pension Pod Skalkou|h|3|10|Pod Skalkou 536|38101||1nv|1pr|o
+Penzion Globus|mh||10|Za Plevnem 129|38101||1pu|1s3|o
+Leonardo II|h|4|9||||1mo|1ng|o
+Ubytování na hřišti|mo||9|Chvalšinská 227|381 01||1o1|1mf|o
+Hotel Švamberský dům|h||8|Soukenická 35|381 01||1mj|1ni|o
+Pension Tiffany|mh||6|Rooseveltova 31|381 01||1me|1ow|o
+Pension Galko|mh||5|Široká 53|381 01||1mi|1ne|o
+Pension Premium|mh||5|Nové Město|381 01||1mx|1oo|o
+Pension U Zámku|mh||5||||1my|1o5|o
+Penzion Kříž|mh||5|Křížová 71|381 01||1lq|1pm|o
+Penzion Sladová|mh||5||||1mm|1o4|o
+Penzion Sluneční dům|mh||5|Příkrá 175|381 01||1m8|1q3|o
+Villa Gap apartments|mh|3|5|Dobrkovická 247|38101||1p8|1mu|o
+Legit Czech Family Home|mh||4|Konvalinková 452|38101||1k5|1lg|o
+Krumlovská věž|mh||3||||1nb|1p3|o
+Na Jezu|mh||2|Rybářská 12|38101||1mp|1mx|o
+Návrat|mh||2|Vyšný 9|38101||1ri|1jc|o
+Abraka|h||||||1md|1nj|o
+Alt Straninger|mh|||Široká 49|381 01||1mn|1nd|o
+Apartment Soukenicka 44|mh||||||1mr|1ng|o
+Apartments Dlouhá 93|mh|||Dlouhá 93|381 01||1mt|1nj|o
+Apartmá Horní 147|mh|||Horní 147|38101||1mj|1o4|o
+Apartmán U Muzikanta|mh|||Na Stráni 107|381 01||1lm|1ni|o
+Apartmány Havana|mh|||Pod Sv. Duchem 271|381 01||1kt|1nd|o
+Atelier Spojovaci|mh|||Spojovací 189|381 01||1ks|1mg|o
+Babylon|mh|||Rybářská 6|38101||1m4|1nd|o
+Barbakan|mh|||Horní 26|381 01||1mg|1op|o
+Bluegrass club|mh|||Skalní 171|381 01||1l1|1mo|o
+Boutique hotel Romantick|mh|||U Zelené ratolesti 232|381 01||1ks|1mt|o
+Butique hotel Villa Beatika|mh|||Příkrá 285|381 01||1mc|1pr|o
+Bílá paní|h|||Soukenická 42|38101||1mo|1ng|o
+CK Pension|mh|||Pod Skalkou 520|381 01||1nt|1pb|o
+Castle View Apartments|mh||||||1mk|1o0|o
+DELANTA - wellness, rooms, apartments|mh|||Věncova 393|381 01||1km|1mh|o
+Decadent Art Club|mh|||Na Kovárně 126|381 01||1l5|1ng|o
+Delanta Apartment|mh|||Věncova 221|||1kq|1mg|o
+Domek kata Matěje|mh||||||1ns|1o8|o
+Domeček|mh||||||1lh|1n6|o
+Dům u barvíře|mh|||Nové Město 36|381 01||1mx|1oj|o
+Gardena|mh|||Kaplická 21|38101||1mf|1pb|o
+Garnihotel Castle Bridge|h|||Hradební 174|381 01||1mq|1n6|o
+Guest house Old town|mh|||Dlouhá 90|381 01||1ms|1nf|o
+HOTEL zlatý anděl|h||||||1mf|1nj|o
+Hostel 99|ah|||Věžní 99|38101||1no|1oi|o
+Hostel Egon|ah||||||1kt|1nc|o
+Hostel Havana|ah|||Pod Sv. Duchem 135|381 01||1kv|1nb|o
+Hostel Havanna|ah||||||1kv|1nb|o
+Hostel Kominík|ah||||||1jj|1my|o
+Hostel Merlin|mh||||||1m8|1nm|o
+Hostel Postel|ah|||Rybářská 35|38101||1m2|1nd|o
+Hostel Skippy|ah|||Plešivecká 123|381 01||1lg|1n6|o
+Hotel Arcadie|h|3|||||1mi|1o6|o
+Hotel Bellevue|h|4|||||1nb|1of|o
+Hotel CK Park|h|||5. května 499|38101||1ke|1nj|o
+Hotel Dvořák|h|4||Radniční 101|381 01||1mt|1nt|o
+Hotel Ebersbach|h||||||1mp|1na|o
+Hotel Edward Kelly|h|4||Dlouhá 95|381 01||1mt|1nm|o
+Hotel Garni Myší Díra|h|3||Rooseveltova 28|381 01||1me|1or|o
+Hotel Konvice|h|2||Horní 146|381 01||1mi|1o2|o
+Hotel Mini Abraka|h|||Kájovská 64|381 01||1mc|1ni|o
+Hotel Mlýn|h|4|||||1ml|1ol|o
+Hotel Peregrin|h|3|||||1mk|1o1|o
+Hotel Růže|h|5|||||1mg|1of|o
+Hotel Vltava|h|||Kaplická 448|38101||1mc|1qy|o
+Jihočeská pohoda - Bohemian Krumlov|ah|||5. května 233|381 01||1ko|1mw|o
+Kapr|mh|3||Rybářská 28|38101||1m7|1n5|o
+Krumlov House|ah|||Rooseveltova 68|381 01||1lx|1pa|o
+Krumlovská pohádka|h|||Široká 74|381 01||1mm|1n8|o
+Latran House 71|mh|||Latrán 71|381 01||1na|1od|o
+Leonardo Garni|h||||||1mh|1nh|o
+Levandulový Dvůr|mh|||Pod Hájí 60|38101||1ty|1k9|o
+Leylaria|h|||Dlouhá 96|381 01||1mu|1nn|o
+Linden|mh|||Kájovská 62|38101||1mc|1nl|o
+Meandr|mh|||Rybářská 1|381 01||1m2|1nm|o
+Melior Krumlove|mh|||Pod Sv. Duchem 143|381 01||1kj|1nn|o
+Monastery Garden|mh|||Klášterní 49|381 01||1n2|1ol|o
+Old Inn|h|4||náměstí Svornosti 12|381 01||1mi|1nk|o
+Oldinn|h|4|||||1mj|1nl|o
+Orangerie|mh|||Nové Město 26|381 01||1mw|1om|o
+Pension 102|mh|||U Trojice 102|38101||1p8|1r9|o
+Pension Adalbert|mh||||||1mm|1o1|o
+Pension Anna|mh|||Rooseveltova 41|381 01||1m9|1p1|o
+Pension Athanor|mh||||||1lq|1nm|o
+Pension Bella|mh|||U Sáňkařské dráhy 616|381 01||1l6|1qb|o
+Pension DANNY|mh|||Latrán 72|38101||1n9|1o9|o
+Pension FaLKo|mh|||Rooseveltova 152|381 01||1m4|1p6|o
+Pension Faber|mh|||Latrán 38|381 01||1mz|1oc|o
+Pension Ferda|mh|||Slupenecká 441|381 01||1kq|1o5|o
+Pension Fialka|mh||||||1o5|1li|o
+Pension Galant|mh|||Široká 73|381 01||1mm|1na|o
+Pension Hotel Vltavín|mh|||Rooseveltova 46|381 01||1m6|1p4|o
+Pension Ingrid|mh|||Kaplická 194|381 01||1mg|1p6|o
+Pension Jana|mh|||Za Tavírnou 258|381 01||1l1|1oc|o
+Pension Kadlec|mh|||Za Plevnem 86|38101||1pp|1s2|o
+Pension Kavalírka|mh|||Tichá 56|38101||1iw|1n6|o
+Pension Kozák|mh|||Parkán 123|381 01||1ml|1o7|o
+Pension Kristian|mh||||||1mn|1nz|o
+Pension Krumau|mh|||Rooseveltova 36|381 01||1mc|1oy|o
+Pension Krásné Údolí|mh|||Spojovací 187|381 01||1kt|1mn|o
+Pension Labyrint|mh|||Rybářská 13|38101||1mn|1mx|o
+Pension Landauer|mh|||Rooseveltova 32|381 01||1md|1ox|o
+Pension Largo|mh||||||1mo|1na|o
+Pension Lobo|mh|||Latrán 73|381 01||1na|1o7|o
+Pension M|mh|||Přídolská 405|381 01||1l2|1py|o
+Pension Maate|mh|||Kaplická 184|381 01||1me|1q0|o
+Pension Maja|mh|||Pod Vyhlídkou 70|381 01||1le|1pb|o
+Pension Marie|mh|||Kájovská 67|38101||1md|1nf|o
+Pension Marie Helclové|mh|||U Nových domovů 377|381 01||1lw|1pk|o
+Pension Mono|mh|||Latrán 73|38101||1na|1o8|o
+Pension Na Fortně|mh|||Na Fortně 180|381 01||1ms|1oe|o
+Pension Na Kovárně|mh|||Rooseveltova 25|38101||1mf|1ov|o
+Pension Na Ostrově|mh|||Na Ostrově 171|381 01||1mw|1nk|o
+Pension Na Vyhlídce|mh|||Na Vyhlídce 362|38101||1l1|1pr|o
+Pension Nika|mh|||Středová 488|381 01||1lb|1qj|o
+Pension Nostalgie|mh||||||1mm|1o2|o
+Pension Ostruvek|mh|||V Jámě 96|38101||1nq|1og|o
+Pension Oto|mh|||Dělnická 154|381 01||1l2|1mr|o
+Pension Plešivecká 119|mh|||Plešivecká 119|381 01||1li|1n8|o
+Pension Rosa|ah|||Linecká 54|38101||1ly|1o2|o
+Pension Rozmarýna|mh|||Latrán 70|381 01||1n9|1od|o
+Pension Salma|mh|||Pod Skalkou 538|381 01||1nw|1py|o
+Pension Sebastian|mh|||5. května 258|381 01||1k8|1ng|o
+Pension Svatý Duch|mh|||Pod Sv. Duchem 139|381 01||1kn|1ni|o
+Pension Tenis Centrum|mh|3||Chvalšinská 247|381 01||1ns|1li|o
+Pension U Galerie|mh|||Rybářská|381 01||1m1|1nl|o
+Pension U Mrázků|mh|||Kájovská 175|381 01||1m9|1np|o
+Pension U soudu|mh|||Horská|381 01||1lv|1o7|o
+Pension Vodotrysk|mh||||||1nd|1j3|o
+Pension Vyhlidka|mh|||Do Vrchu 370|38101||1l5|1pn|o
+Pension Vyšehrad|mh|||Vyšehradská 243|38101||1oo|1o9|o
+Pension Walter|mh|||Pod Skalkou 523|381 01||1nv|1pj|o
+Pension Wok|mh|||Rybářská 2|381 01||1m3|1ni|o
+Pension Zámecká apartmá|mh|||Latrán 45|381 01||1n0|1oj|o
+Pension Čert a Káča|mh|||Dlouhá 100|381 01||1ms|1nr|o
+Pensiuon Adel|mh|||U Vltavy|38101||1le|1np|o
+Penzion & Apartmány V Suchu|mh|||Pod Sv. Duchem 141|381 01||1km|1nk|o
+Penzion Albatros|mh||||||1jz|1nl|o
+Penzion Amadeus|h||||||1lb|1od|o
+Penzion Balcony|mh|||Na Vyhlídce 361|381 01||1l2|1pu|o
+Penzion Baroko|mh|||Klášterní 48|381 01||1n2|1oj|o
+Penzion Belcanto|mh||||||1mq|1nu|o
+Penzion Bellavita|mh|||U Stromovky 49|38101||1it|1mu|o
+Penzion Bluegrass Club|mh|||Skalní 171|381 01||1l1|1mo|o
+Penzion Cortés|mh|||Masná 135|38101||1mm|1ny|o
+Penzion Do Vrchu|mh|||Do Vrchu 367|381 01||1l1|1ph|o
+Penzion Familia|mh|||Linecká 51|381 01||1ly|1o0|o
+Penzion Feston|mh|||Středová 482|381 01||1lg|1qq|o
+Penzion Gerta|mh|||Středová 487|381 01||1lc|1qk|o
+Penzion Golden Crown|mh|||Plešivecká 146|381 01||1l0|1mv|o
+Penzion Harmonny|mh|||Sídliště Vyšný 259|38101||1pd|1mb|o
+Penzion Hornička|mh|||Stinná 621|381 01||1lc|1qc|o
+Penzion Jan|mh|||Pod Vyhlídkou 232|38101||1le|1pn|o
+Penzion Klima|mh|||Slupenecká 102|381 01||1kq|1oe|o
+Penzion Kristinka|mh|||Dlouhá 94|381 01||1mt|1nl|o
+Penzion Krumlov|mh|||Stinná 620|381 01||1ld|1q8|o
+Penzion Kuku|mh|||Pod Skalkou 534|||1nt|1pl|o
+Penzion Kölbl|mh|||Dělnická 148|381 01||1ky|1mq|o
+Penzion Maštal|mh|||náměstí Svornosti 2|381 01||1mn|1nw|o
+Penzion Merlin|mh|||Horská 71|381 01||1lt|1ny|o
+Penzion Na Špičáku|h|3||Špičák 140|381 01||1no|1n2|o
+Penzion Onyx|mh|||Na Svahu 172|38101||1oy|1ps|o
+Penzion Panorama|mh|||Do Vrchu 365|381 01||1l3|1pl|o
+Penzion Parkán|mh|||Parkán 102|381 01||1mr|1nw|o
+Penzion Po Vodě|mh|||Po Vodě 99|381 01||1ln|1p4|o
+Penzion Pod Hrází|mh|||Pod Hrází 576|381 01||1lq|1qk|o
+Penzion Pod Radnicí|mh|||Radniční 26|381 01||1mo|1ns|o
+Penzion Podhradí|mh|||Parkán 117|381 01||1ml|1of|o
+Penzion Pohoda|mh|||Vyšehradská 253|381 01||1ol|1ob|o
+Penzion Prelát|mh|||Objížďková 128|381 01||1lp|1p8|o
+Penzion Rajský|mh|||Nad Nemocnicí 430|381 01||1mu|1r3|o
+Penzion Richard|mh|||Za Plevnem 65|38101||1pl|1rt|o
+Penzion Skála|mh|||Pod Kamenem 164|381 01||1oi|1pm|o
+Penzion Svatý Hubertus|mh|||Plešivecké náměstí 95|381 01||1lr|1nj|o
+Penzion Svatý Kryštof|mh|||Pod Hrází 575|381 01||1ln|1ql|o
+Penzion Svojše|mh||||||1lt|1ps|o
+Penzion Svět|mh|||Rožmberská 89|381 01||1lg|1p3|o
+Penzion TOP|mh|||Středová 486|381 01||1ld|1ql|o
+Penzion Teddy|mh|||Rooseveltova 38|381 01||1ma|1oy|o
+Penzion Tereza|mh|||Stinná|381 01||1l1|1qk|o
+Penzion Tilia|mh|||Křížová 82|381 01||1lo|1pi|o
+Penzion U Achilla|mh|||U Sáňkařské dráhy 580|381 01||1l3|1qc|o
+Penzion U Hada|mh|||Rybářská 37|381 01||1m2|1ni|o
+Penzion U Médi|mh|||U Vlaštovičníku 93|38101||1j0|1mm|o
+Penzion U Náměstí|mh||||||1mc|1ns|o
+Penzion Ve Dvorku|mh|||Plešivecká 144|381 01||1l3|1mu|o
+Penzion Villa Johanna|mh|||Důlní 83|381 01||1lz|1my|o
+Penzion Weber|mh|||Plešivecká|||1le|1n0|o
+Penzion Závodský|mh|||Českobratrská 57|381 01||1ot|1nd|o
+Penzion u Pavla|mh|||Rybářská 261|381 01||1m1|1ne|o
+Penzion u kapličky|mh|||Linecká 60|381 01||1lv|1od|o
+Penzion v divadle|mh|||Horní|381 01||1mi|1os|o
+Penzion Šejko|mh|||třída Míru 77|381 01||1oy|1nk|o
+Penzionek Olšakovský|mh|||Parkán 114|381 01||1mm|1ob|o
+R - penzion|mh|||Středová 489|381 01||1la|1qi|o
+Rodinné ubytování VeGa|mh|||Spojovací 190|381 01||1kt|1mf|o
+Rodinný pension Antoni|mh|||Plešivecká 100|381 01||1ln|1nk|o
+Statek two brooms|mh|||Chabičovice 1, 382 32 Mirkovice-Velešín,|||1nu|220|o
+Thallerův dům|mh||||||1mp|1nu|o
+Tiffany Vitráže|mh||||||1me|1ow|o
+Travel Hostel|ah||||||1mq|1ng|o
+U Malého Vítka|h||||||1mp|1nr|o
+U Trojice|mh|||U Trojice 12|38101||1p1|1qu|o
+U kominíka|mh|||Klášterní 47|381 01||1n2|1oj|o
+Ubytovna Vyšný|ah|||Sídliště Vyšný 227|38101||1pq|1mr|o
+Ubytovna Český Krumlov|ah|||Tichá 121|38101||1j6|1nc|o
+Ubytování Bezchlebovi|mh|||Ke Školce 141|38101||1ik|1lv|o
+Ubytování Na hrázi|mh||||381 01||1lr|1qq|o
+Ubytování u Dolanských|mh|||Nad Nemocnicí 155|381 01||1mp|1r5|o
+Vila Krumlov|mh||||||1mi|1o8|o
+Vila Vyšehrad|mh|||třída Míru 49|381 01||1os|1nj|o
+Villa Agnese|mh|||Skalka|381 01||1np|1pn|o
+Villa Cihelna|mh|||U Cihelny 270|381 01||1kd|1m4|o
+Villa Conti|h|3||Nové Město 25|381 01||1mw|1ol|o
+Villa Garibaldi|mh|||Křížová 13|381 01||1lt|1q3|o
+Villa Lovců Králových|mh|||Chvalšinská 139|38101||1nr|1mg|o
+Villa Margarita|mh|||Rooseveltova 434|381 01||1m8|1p2|o
+Villa Oliva|mh||||||1me|1qk|o
+Vltavan 2|ah||||||1i8|1k9|o
+Wellness Pension Ametyst|mh|||Latrán 81|381 01||1ng|1oa|o
+pension Franko|mh|||Chvalšinská 252|381 01||1nw|1lj|o
+ubytovna - Nové Spolí 142|ah|||Ke Školce 142|38101||1if|1lk|o
+Apartmány u zámku|ap||6|Špičák 133|38101||1nm|1n1|mo
+Ubytování ABC|ap||4|U Trojice 97|38101||1pa|1rc|mo
+Apartmány|ap||3|Rooseveltova 33|381 01||1mc|1ov|mo
+Apartmány Domestika|ap||3|Soukenická 39|381 01||1mm|1ng|mo
+Apartman Galerie Marie|ap||2|Horní 149|38101||1mi|1o7|mo
+Apartmán La Guccinela|ap||2|U Trojice 29|38101||1p8|1r4|mo
+Downtown Apartment|ap||2|Dlouhá 97|381 01||1mt|1no|mo
+Muzeon c.k.|ap||2||||1mt|1nh|mo
+Rožmberská bašta|ap||2|Rybářská 4|381 01||1m3|1ng|mo
+Apartmán Marie|ap||1|Linecká 50|381 01||1ly|1nz|mo
+Kovarna|ap||1|Horní 149|38101||1mj|1o7|mo
+A - apartmán|ap|||Stinná 574|381 01||1le|1qf|mo
+Apartment Topview|ap|||Na Skalce 415|||1nl|1ps|mo
+Apartments 511|ap|||U Poráků 511|381 01||1o4|1p3|mo
+Apartmá Moon by Jary|ap|||Špičák 126|381 01||1nv|1np|mo
+Apartmán Adam|ap|||U Trojice 36|38101||1p1|1qw|mo
+Apartmán Augsten|ap|||U Trojice 31|38101||1pk|1re|mo
+Apartmán Bára|ap|||Domoradická 44|38101||1py|1ty|mo
+Apartmán Krumlov|ap|||T. G. Masaryka 116|||1nx|1ni|mo
+Apartmán Masaryk|ap|||T. G. Masaryka 197|38101||1o6|1nx|mo
+Apartmán PodHájí|ap|||Pod Hájí 57|38101||1u4|1ks|mo
+Apartmán Romantika|ap||||||1ob|1om|mo
+Apartmán Spirit by Jary|ap|||Pod Sv. Duchem 622|381 01||1kk|1nl|mo
+Apartmán Vyšný|ap|||U Kasáren 117|38101||1t5|1lz|mo
+Apartmán Zahradní|ap|||Zahradní 60|381 01||1ow|1nw|mo
+Apartmány Pod Kamenem|ap|||Pod Kamenem 170|38101||1os|1q4|mo
+Apartmány Středová|ap|||Středová 486|381 01||1lf|1qn|mo
+Apartmány U Zvonu|ap|||Po Vodě 98|381 01||1lo|1p5|mo
+Casarosa|ap|||Plešivecká 98|38101||1lp|1nk|mo
+Exclusive castle view apartment|ap|||Špičák 121|381 01||1nn|1n8|mo
+Hôtel (nom non renseigné)|h||||||1mm|1nn|mo
+Krumlovský dům v zahradě|ap|||Na Svahu 173|38101||1p2|1pw|mo
+Krumlovský mlýn Apartments|ap||||||1mv|1nb|mo
+Latron 98|ap|||Latrán 98|38101||1nn|1od|mo
+Maison d'hôtes (nom non renseigné)|mh|||Šumavská 506|381 01||1lf|1qx|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1mi|1o4|mo
+Masná 130 House|ap||||||1mp|1nw|mo
+Prvorepubliková vila|ap|||Kaplická 222|381 01||1mi|1ph|mo
+U Kalíšku|ap|||Rybářská 3|381 01||1m2|1nh|mo
+U Svaté Trojice|ap|||U Trojice 15|38101||1p1|1qr|mo
+U Tří havranů|ap||||||1n1|1of|mo
+Ubytování Element|ap|||Pod Hrází 472|381 01||1lr|1qe|mo
+Ubytování Jungwirth|ap|||Pod Skalkou|381 01||1nr|1ph|mo
+Ubytování Okýnka|ap|||V Jámě 93|381 01||1nm|1om|mo
+Ubytování U Rytířů|ap|||Latrán 3|381 01||1mx|1o1|mo
+Ubytování Věra Bártová|ap|||Po Vodě 95|381 01||1lr|1p7|mo
+Za skalami|ap|||U Trojice 25|38101||1p2|1r0|mo
+apartmány IDEA a RIXY|ap|||T. G. Masaryka 192|381 01||1nv|1nb|mo

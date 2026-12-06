@@ -1,0 +1,43 @@
+@cz_olomouc|49.4|17.0|cz|Olomouc
+City Inn Hotel Olomouc|h||64||||1bw|1sq|o
+ABA Apartments|h||59||||1gx|283|o
+Smarthotel Nezvalova Archa|h|3|38|Nezvalova 982/3|77900||1ha|23k|o
+4 Smart Hotel|h|3|21|Lipenská 11|77900||1gz|27r|o
+Pension a restaurace Caruso|mh||14|Střední novosadská 200/30|779 00||1ch|1zp|o
+Arigone|h||||||1i4|1yo|o
+Bellis|mh||||||1h3|1y1|o
+Clarion Congress Hotel ****|h|4|||||1hh|24n|o
+Comfort Hotel Olomouc Centre|h|||Wolkerova 29|77900||1fw|1vm|o
+Flora|h||||||1h3|1vn|o
+Gol|h||||||1ji|1x4|o
+Herbarium Boutique Hotel|h||||||1jb|1zu|o
+Hotel U Dómu|h||||||1it|20k|o
+Hotel senimo|h|3|||||1jg|243|o
+Lafayette|h|4|||||1f8|1yv|o
+Long Story Short Hostel and Cafe|ah|||Koželužská 945|779 00||1iz|1zu|o
+Milotel|h|3|||||1fj|2ds|o
+Minipenzion "Na Vyhlídce"|mh||||||1cs|1ju|o
+Miss Sophie's Olomouc|h|||Denisova 33|779 00||1ie|1yx|o
+Moravský Grunt|mh|||Nedbalova 38|77900||1f0|1d5|o
+NH Olomouc Congress|h|4|||||1jx|1we|o
+Palác|h||||||1ip|211|o
+Pension Moravia|mh|||Dvořákova 331/37|77900||1h0|1u6|o
+Pension Royal|mh|||Wurmova 614/1|77900||1io|20j|o
+Penzion Garnet|mh|||Lazecká 17/88|||1mb|1y2|o
+Penzion Holický Dvůr|mh||||||1be|29u|o
+Penzion Janza|ah||||||1bd|29i|o
+Penzion Jilan|mh||||||1bv|2ac|o
+Penzion v Jízdárně|mh||||||1ls|1xz|o
+Resort Hodolany - Casino Go4games, Restaurant Entrée, Scene Wellness, Hotel Theatre|h|||Ostravská 975/1|77900||1go|27p|o
+Theresian Hotel|h||||||1h2|1xc|o
+Trinity|h||||||1hf|1xf|o
+Tõde|mh||||||1he|1yv|o
+Ubytovna Marie|mh||||||1gz|1y1|o
+Ubytovna Stavařov|mo||||||1g9|1vd|o
+Ubytovna U cukrovaru 825/3c|ah||||||1bd|29m|o
+Vojenská ubytovna|ah||||||1f9|1rb|o
+Apartmán s terasou|ap|||Zamykalova 259/7|77900||1ke|1ys|mo
+Apartmán Šantovka|ap|||17. listopadu 1215/2b|77900||1gh|1zz|mo
+Apartmány Polská 12|ap|||Polská 595/12|||1fj|1y1|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1eu|1z7|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1jd|1z8|mo

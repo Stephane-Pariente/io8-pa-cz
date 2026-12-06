@@ -1,0 +1,4 @@
+@cz_revnice|49.8|14.1|cz|Řevnice
+Hotel Grand|h|||Pod Lipami 265|25230||w6|129|o
+Lidový dům|h|||Mníšecká 500|25230||va|11c|o
+Hôtel (nom non renseigné)|h||||||10a|1cm|mo

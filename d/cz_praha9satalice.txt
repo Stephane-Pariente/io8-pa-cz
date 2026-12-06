@@ -1,0 +1,8 @@
+@cz_praha9satalice|50.0|14.4|cz|Praha 9 - Satalice
+Pension Celestýna|mh||9|Trabantská 239/6|19015||z2|1ay|o
+Hotel Čertousy|h|3|||||x2|1t0|o
+Penzion Rodos|mh||||||vp|1le|o
+Prazska|mo||||||x4|1or|o
+Sportareál Praha - Satalice|h||||||y3|1al|o
+Auberge de jeunesse (nom non renseigné)|ah||||||vp|1p2|mo
+Motel (nom non renseigné)|mo||||||u3|1un|mo

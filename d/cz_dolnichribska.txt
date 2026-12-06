@@ -1,0 +1,6 @@
+@cz_dolnichribska|50.7|14.3|cz|Dolní Chřibská
+Hotel Bajtlich|h||||||15y|1d4|o
+Penzion Mezy Buky|mh|||198|407 44||15z|1d4|o
+Penzion Na Stodolci|mh|||40|407 44||19d|17y|o
+Penzion U Vyhlídky|mh||||||19m|16h|o
+Maison d'hôtes (nom non renseigné)|mh||||||19n|16g|mo

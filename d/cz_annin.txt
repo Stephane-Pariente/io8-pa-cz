@@ -1,0 +1,7 @@
+@cz_annin|49.0|13.4|cz|Annín
+Hotel Annín|h||||||1c2|w9|o
+Penzion Jana|h||||||1c9|vf|o
+Penzion Pod Lesem|mh|||45|34201||1ca|uu|o
+Penzion v Lukách|h||||||1ir|sv|o
+Usedlost v Humpolci u Sušice|h||||||1ed|16u|o
+Eden|ap||||||1dz|sn|mo

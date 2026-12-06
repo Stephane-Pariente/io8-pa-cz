@@ -1,0 +1,7 @@
+@cz_ponedrazka|48.9|14.6|cz|Ponědrážka
+Chalupa na Měruši|mh|||30|37901||1wd|vy|o
+Mobilní dům - Vlkovské pískovny|mh|||30|37901||1wc|w2|o
+Rodinný hotel Bohemia|h||||||1e9|wo|o
+U Radnice|h||||||1en|wz|o
+Ubytování Naděje|mh||||||1oi|zz|o
+Maison d'hôtes (nom non renseigné)|mh||||||1oa|10d|mo

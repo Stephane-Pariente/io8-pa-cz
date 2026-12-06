@@ -1,0 +1,4 @@
+@cz_luby|50.1|12.2|cz|Luby
+Kozabar|mh|||Masarykova 27|35134||1ak|1i2|o
+Penzion Golf Areálu Luby|mh|||Horní Luby 25|35134||19d|1ga|o
+Penzion Monika|mo||||||1nk|1qc|o

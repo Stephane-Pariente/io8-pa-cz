@@ -1,0 +1,18 @@
+@cz_malaupa|50.6|15.7|cz|Malá Úpa
+Chata Hradečanka|h||10|Horní Malá Úpa 41|54227||14g|xq|o
+Chata Jeřabinka|mh||9|Horní Malá Úpa 124|54227||14i|xr|o
+Apartmány Klárka|mh||||||13s|xa|o
+Bouda Malá Úpa|mh||||||146|xi|o
+Bukovka|mh||||||wi|ws|o
+Dětský a rodinný penzion Permoník|mh|||115|54227||v5|uw|o
+Lysečinská bouda|mh||||||vb|11b|o
+Pension Hořec|mh||||||14a|xp|o
+Penzion Barborka|mh||||||13h|xh|o
+Penzion Blesk|h|||17|||12u|wv|o
+Penzion Lesní zátiší|mh||||||13z|x2|o
+Pomezní bouda|h||||||14l|xx|o
+SKiMU Sport Centrum Apartmány|mh||||||14k|y8|o
+Staré polesí (KRNAP)|mh||||||138|xe|o
+Vila Alena|h||||||13m|xa|o
+pivovar Trautenberg|h||||||14f|xw|o
+Horská chata Poutník|ch||||||vm|11g|mo

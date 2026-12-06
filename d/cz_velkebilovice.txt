@@ -1,0 +1,15 @@
+@cz_velkebilovice|48.7|16.7|cz|Velké Bílovice
+Penzion U Hroznu|mh||13|nám. Osvoboditelů 1488|69102||15n|1h5|o
+Hotel Akademie|h|||Zahradní 1295|||14x|1is|o
+Hotel Arcade|h||||||yz|14v|o
+Hotel Mádl|h|||Sadová 656|69102||17c|1lp|o
+Pension Mlýn|mh|||Podivínská 655|69102||14x|1fc|o
+Penzion Maděřič|mh||||||119|1sh|o
+Penzion Miromar|h||||||z3|154|o
+Penzion U Školy|mh|||Záhumní 1279|||16r|1gq|o
+Turistická ubytovna Podivín|ah||||||10t|17e|o
+Vila Jarmila|h|||Ve Dvoře 111|||153|1in|o
+Vinařství s ubytováním U Osičků|mh|||Sadová 605|69102||17a|1lw|o
+Vinný sklípek "Na Vyhlídce"|mh|||Široká 1220|69102||160|1fl|o
+Apartmán U Šilhanů|ap||||||10d|168|mo
+Maison d'hôtes (nom non renseigné)|mh||||||178|1m4|mo

@@ -1,0 +1,8 @@
+@cz_vetrni|48.6|14.1|cz|Větřní
+Hotel Golf|h|||Školní 111|38211||1db|1it|o
+Hotel Racek|h|||Zahradní 291|38211||1cp|1hq|o
+Pension Regina|mh||||38211||1bs|1fu|o
+Sporthotel und Restaurant Zátoň|h||||||zg|1sy|o
+Apartment Alžběta|ap||||38211||1d0|1gf|mo
+Apartmán U Krumlova|ap|||Kájovská 75|38211||1eq|1fz|mo
+Chalet (nom non renseigné)|ch||||||158|1qk|mo

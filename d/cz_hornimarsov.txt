@@ -1,0 +1,19 @@
+@cz_hornimarsov|50.5|15.7|cz|Horní Maršov
+Chata Varta|mh||||||16i|wu|o
+Matysek|mh|||Třída Josefa II. 93|54226||18b|x5|o
+Pension u Zámku|mh|||Bertholdovo náměstí 84|54226||18v|xi|o
+Penzion Adam|mh||||||18g|y6|o
+Penzion Habr|mh||||||17w|xm|o
+Penzion Herta I|mh|3|||||1cq|103|o
+Penzion Herta II|mh|3|||||1cm|zv|o
+Penzion Iris|mh||||||1cq|zu|o
+Penzion Kneifel|mh||||||18l|x9|o
+Penzion Sedmikráska|mh||||||1cy|10d|o
+Penzion U Hlaváčů|mh||||||18r|x9|o
+Penzion U Čerta|mh|||Třída Josefa II. 100|54226||17z|x6|o
+Penzion Yellow|mh||||||15h|wb|o
+Pod Třešňovkou|mh||||||193|xh|o
+Slovan|h|||Bertholdovo náměstí 64|54226||18t|xe|o
+Apartmán U potoka|ch|||Lysečinská 10|54226||199|xj|mo
+Chalupa Maršovka|ch|||Lysečinská 9|54226||195|xj|mo
+Chata Kovárna|ch||||||191|xr|mo

@@ -1,0 +1,5 @@
+@cz_kacov|49.6|14.9|cz|Kácov
+Hotel Hubertus|h|||V Podskalí 6|28509||1d3|zy|o
+Hotel Kácov|h|||Kácov 24|28509||1dh|zw|o
+Petrovický mlýn|mh||||||1m0|1al|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1fq|xw|mo

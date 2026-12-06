@@ -1,0 +1,5 @@
+@cz_kubovahut|48.8|13.6|cz|Kubova Huť
+Pension U Zdichynců|mh||2|36|||1ep|1ce|o
+Apartmány Kopaničáková|mh|||10|38501||1f4|1bo|o
+Chata Boubín|mh|||20|38501||1dy|1ar|o
+Hotel Kristian|h||||||1ev|1bq|o

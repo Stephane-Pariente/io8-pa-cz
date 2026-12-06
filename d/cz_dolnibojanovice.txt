@@ -1,0 +1,15 @@
+@cz_dolnibojanovice|48.7|16.8|cz|Dolní Bojanovice
+Klidné spaní U tety|mh||3|Cacardov 157|69617||18b|1qp|o
+Penzion Čaganov|mh||2|Pod Čaganovem 974|69617||18d|1ok|o
+Beatrice|h||||||13v|1fk|o
+Orlovna|mh||||||17n|1pk|o
+Penzion Prygl|mh||||||1do|1ep|o
+Penzion Starý dvůr|mh||||||11p|1ek|o
+Penzion Václav|mh||||||17l|1s3|o
+Penzion pod Čaganovem|mh||||||18l|1o9|o
+Ramram|mh||||||1br|1ar|o
+Sklep u Matoušků|ah||||||13f|1fo|o
+Sklep u Osičků|ah||||||13o|1ga|o
+U Stařenky|mh|||Prostřední 132|69617||17h|1rl|o
+Ubytování Kosík|mh|||Vinařská 17|69617||197|1pg|o
+Vinný sklep U starého presu|mh||||||194|1pi|o

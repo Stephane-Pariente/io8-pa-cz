@@ -1,0 +1,5 @@
+@cz_vresina|49.7|17.9|cz|Vřesina
+Hotelík|mh||||||15g|15e|o
+Penzion Muraty|mh|||U kaple 25|74285||yb|1qv|o
+V Hájku|mh|||Klimkovická 184|74285||vf|1pw|o
+U Šípků|ap|||Ve Dvoře 226|74285||yj|1q8|mo

@@ -1,0 +1,7 @@
+@cz_brada|50.3|15.1|cz|Brada
+penzion Brada|mh||15|7|50601||1al|1s0|o
+Chata Svinčice|mh||||||18n|1g2|o
+Hotel Pod Šikmou věží|h|||Horní Lochov 32|50601||19a|1hs|o
+Penzion Libuň|mh||||||1iw|1jh|o
+Penzion Tábor|mh||||||1m3|22l|o
+Hôtel (nom non renseigné)|h||||||17i|1vm|mo

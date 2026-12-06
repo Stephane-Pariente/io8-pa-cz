@@ -1,0 +1,35 @@
+@cz_liberec|50.6|14.8|cz|Liberec
+Clarion Grandhotel Zlatý Lev|h|4|117|Gutenbergova 126/3|46005||1aw|20m|o
+Hotel Ještěd|h||13|153|46008||10v|1fa|o
+Penzion Studánecký Medvěd|mh||7|Hejnická 77|460 01||1ma|1ti|o
+Hotel Aréna|h||||||16r|1x1|o
+Hotel Liberec|h|||nám. Šaldovo 1345/6|46001||1b5|20i|o
+Hotel Orion|h|||Jizerská 250|46015||1ep|2eq|o
+Hotel Petra|h|||Ještědská 680/121|||13n|1pv|o
+Hotel Praha|h|||Železná 2|460 01||1b5|1zi|o
+Hotel Radnice|h|4||Moskevská 11/7|46001||1av|1zs|o
+Hotel Valdštejn|h||||||1cy|1u3|o
+Hotel u Potůčku|h||||||1az|2by|o
+Impuls|h||||||12v|1z8|o
+Inter Hostel Liberec|ah||||||1ay|274|o
+Penzion Jasmin|mh||||||194|1yk|o
+Penzion Pod Ještědem|mh||||||xs|1ae|o
+Penzion Rudolf|mh||||||1h4|2f4|o
+Penzion U muzea|mh||||||1cs|227|o
+Pleštil|ah||||||198|1tx|o
+Pytloun City Boutique Self Check-in Hotel|h|||Rumunská 655/9|46001||1a8|1zv|o
+Pytloun Design|h||||||11o|1y4|o
+Pytloun Grand Hotel Imperial|h||||||19k|1xj|o
+Pytloun Wellness Travel Hotel|h|3||Volgogradská 70|46007||173|1s6|o
+Pytloun Self Check-in Hotel Liberec|h|3|||||13r|20d|o
+U Jezirka|h||||||1cu|248|o
+U Nádraží|ah|||Na Františku 345/2|46007||18g|1wc|o
+U Prasete|mh||||||12n|291|o
+Wellness Hotel Babylon|h|||Nitranská 1|46012||183|1xr|o
+Česká chalupa|h||||||1fp|2ej|o
+Apartmány Friday|ap|||Ruprechtická 306/4a|46001||1c2|1z2|mo
+Apartmány Terasy Café|ap||||||1c7|1yw|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||18o|1yh|mo
+Hôtel (nom non renseigné)|h|||Svatoplukova 343/20|46001||190|20w|mo
+Maison d'hôtes (nom non renseigné)|mh||||||110|183|mo
+Motel (nom non renseigné)|mo||||||18v|1ws|mo

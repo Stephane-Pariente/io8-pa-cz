@@ -1,0 +1,11 @@
+@cz_mladebuky|50.4|15.7|cz|Mladé Buky
+Apartment Potoci|mh||||||1ip|w2|o
+Grund Resort|h|||445|54223||1jo|11e|o
+Hotel pod Pralesem|h|||Antonínovo údolí 141|54223||1s0|10o|o
+Pension Pod Hrádečkem|mh||||||1f1|15v|o
+Pod liscimi kameny|h||||||1vr|1qw|o
+Vila Křenov|mh||||||1vz|1rj|o
+Zelený mlýn|h|2|||||1x5|1jo|o
+penzion U golfu|mh||||||1jc|10j|o
+Chalupa Baba Jaga|ap||||||1x7|1jc|mo
+Hôtel (nom non renseigné)|h|||141|54223||1s0|10n|mo

@@ -1,0 +1,79 @@
+@cz_marianskelazne|49.8|12.5|cz|Mariánské Lázně
+Park Penzion|mh||4||||18w|1jz|o
+ML Suites|mh||2|Mladějovského 378/1|35301||1cu|1jr|o
+Akropolis|mh|3||Goethovo náměstí 385/19|35301||1d0|1me|o
+Anglický dvůr|h|4||Hlavní třída 52/38|35301||1ci|1ke|o
+Bavaria|mh||||||16f|1nc|o
+Centrální lázně|h|4||Goethovo náměstí 1|35343||1cj|1m1|o
+Continental|h|||Hlavní třída|35301||1ah|1jy|o
+Cristal|h||||||1bd|1ka|o
+Daniela|mh||||||16g|1ni|o
+Děvín|h||||||1aq|1jm|o
+Edinburgh|mh||||||1am|1jr|o
+Elektra|mh||||||19c|1jx|o
+Excelsior|h||||||1c6|1ke|o
+Falkensteiner|h||||||1bj|1k1|o
+Flora|h|||Purkyňova 128/1|35301||1dj|1l0|o
+Fontána|h||||||1cl|1jv|o
+George pension|mh||||||19e|1m6|o
+Gold Residence|h||||||1do|1l1|o
+Golf Hotel Morris|h||||||1d0|1ub|o
+Gourmet Hotel & Restaurant VILLA PATRIOT|h|||Dusíkova 62/4|35301||1c7|1l3|o
+Guest House Razka 1|mh||||||15t|1jx|o
+Haná|h|||Hlavní třída 260/114|35301||19i|1jt|o
+Harmony|mh||||||162|1f0|o
+Holiday|mh|||Plzeňská 98/4|35301||17m|1jw|o
+Hostel Milano|ah||||||1an|1js|o
+Hotel & Lázeňské sanatorium ROYAL|h||||||1db|1md|o
+Hotel Agricola|h|4||Tyršova 31|35301||1a9|1ib|o
+Hotel Esplanade Spa & Golf Resort|h||||||1d4|1n3|o
+Hotel Goethe|h||||||1d6|1x7|o
+Hotel Residence la Passionaria|h||||||1a9|1li|o
+Hotel San Remo|h||||||1ae|1lg|o
+Hotel SwissHouse|h||||||19s|1ly|o
+Hotel Zlatý zámek, Domov mládeže a školní jídelna|h|||Klíčová 167/4|35301||1c2|1kp|o
+Hvězda|h|4||Goethovo náměstí 7|35352||1cx|1mc|o
+Hvězda Imperial|h|4|||||1cu|1m8|o
+Koliba|h||||||1ce|1nb|o
+Krakonoš|h||||||1bo|1pl|o
+La Provence|h||||||1cj|1k6|o
+Marguerite|h||||||1ds|1kp|o
+Maria Spa|h|4||Goethovo náměstí 1|35343||1co|1mb|o
+Marion|mh|||Palackého 360/39|353 01||17k|1lx|o
+Maxim|h|4||Nehrova 141/1|35301||1dj|1kw|o
+Monty|h||||||1ar|1jd|o
+Na Vodách|h||||||17r|1kw|o
+Neapol|h|4|||||1cp|1mf|o
+Nové lázně|h|5||Reitenbergerova 53|35301||1cg|1l5|o
+Orea Spa Hotel Bohemia|h||||||1ce|1kc|o
+Pacifik|h|||Mírové náměstí 83/3|35301||1di|1kl|o
+Palace Zvon|h|||Hlavní třída 68/6|35301||1de|1kf|o
+Palladio|h||||||1dq|1ku|o
+Parkhotel Golf Mariánské Lázně|h||||||1cr|1tl|o
+Pelikán|h||||||15i|1f0|o
+Pension Kamenný Dvůr|h|||Hlavní třída 267|35301||19k|1k6|o
+Penzion Krásný domov|mh|||Anglická 71/1|35301||1c4|1l1|o
+Penzion U Pramene|mh|||Třebízského 693|35301||1e5|1jv|o
+Penzion Ulrika|mh||||||1e7|1ju|o
+Polonia|h|||Hlavní třída 50/34|35301||1ck|1ke|o
+Pramen|h||||||1cj|1jv|o
+Reitenberger|h|4||Ibsenova 92/2|35301||1dn|1l8|o
+Richard|h||||||1bv|1jv|o
+Romantic Suites|h||||||1d7|1ke|o
+Romanza|h||||||1cy|1jp|o
+Rübezahl|h|4||591|35301||1bw|1p8|o
+SPA hotel Silva|h|||Chopinova 498/8|35301||1e1|1ke|o
+Schlosshotel Marienbad|h||||||19p|1bn|o
+Spa & Wellness Hotel OLYMPIA|h|4||Ruská 88/8|35301||1cx|1ju|o
+Spa Hotel Harmonie|h||||||1gr|1j1|o
+St. Moritz|h||||||1g4|1j5|o
+Sun|h||||||1de|1l4|o
+Svoboda|h|||Chopinova 393/6|35301||1dv|1kl|o
+Swissôtel|h|5||Fibichova 112|35301||1dm|1ka|o
+TJ Lokomotiva Ubytování|mh||||||16w|1kj|o
+Villa Berolina|h||||||1av|1p4|o
+Villa Butterfly|h||||||1ay|1k3|o
+Villa Hany|mh|3|||||167|1et|o
+Villa Meteor|h||||||1b6|1p1|o
+Český Dvůr|mh|||Hlavní třída 706/36c|35301||1cj|1ka|o
+Marienbad Apartment|ap||2|Hlavní třída 161/42|35301||1cc|1kd|mo

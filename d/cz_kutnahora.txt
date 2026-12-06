@@ -1,0 +1,15 @@
+@cz_kutnahora|49.8|15.1|cz|Kutná Hora
+Muzeum Lega|h||13|Zámecká 52|28403||18s|1ge|o
+Elvíra|mh|||Kremnická 91/15|28401||142|190|o
+Havířská bouda|h|||35|28403||1bh|1fg|o
+Motorest Železné hory|mo||||||1vm|25h|o
+Pension Bed & Breakfast|mh||||||15b|18k|o
+Penzion Sedlec|mh||||||18r|1jr|o
+Racek|h||||||1vb|1zh|o
+Restaurace Velas|mh||||||yq|123|o
+Restaurant a Penzion Barbora|mh||||||14h|195|o
+U Varhanáře|h||||||14u|19s|o
+Ubytování u Fraňků|mh||||||uy|xu|o
+Vista Apartments|mh|||Kremnická 43/13|28401||144|191|o
+Apartmány Ve starém pivovaru|ap||||||ux|y0|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1bh|1q8|mo

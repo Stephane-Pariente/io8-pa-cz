@@ -1,0 +1,9 @@
+@cz_domazlice|49.3|12.8|cz|Domažlice
+Cafe Pension Tiffany|h|||náměstí Míru 131|344 01||133|zz|o
+Hotel Zlatá včela|h|||náměstí Míru 131|344 01||131|zy|o
+Konšelský Šenk Pension|mh||||||12p|106|o
+Pension u Martina|mh||||||12u|10f|o
+Penzion Viola|mh||||||13k|ys|o
+Podveský mlýn|h||||||tm|144|o
+Sokolský dům|h||||||12z|zk|o
+U Chodského Hradu|mh|4|||||12u|zn|o

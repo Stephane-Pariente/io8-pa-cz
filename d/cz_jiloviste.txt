@@ -1,0 +1,6 @@
+@cz_jiloviste|49.8|14.2|cz|Jíloviště
+Palace Inn Hotel|h|4|24|Všenorská 45|25202||ym|11l|o
+Pension Perseus|mh||||||w4|184|o
+Penzion Kaskáda|h||||||10k|1c0|o
+Hôtel (nom non renseigné)|h||||||10d|15i|mo
+Hôtel (nom non renseigné)|h||||||yo|11l|mo

@@ -1,0 +1,11 @@
+@cz_litovany|48.8|15.7|cz|Litovany
+Kašparův mlýn|mh||5|Litovany 39|67557||1uw|2of|o
+Boříkovský dvůr|mh||||||22o|2u1|o
+Cyklopenzion Višňové|mh||||||1eb|3gc|o
+Grand Hotel Opera|h||||||29y|1gs|o
+Penzion Lihovar|mh||||||22q|33h|o
+Penzion Šalamoun|h||||||1fb|27z|o
+Přehrada|mh||||||18p|3cn|o
+Sport-V-Hotel|h||||||2dm|2re|o
+Ubytovací areál Rouchovany 119|mo||||||244|368|o
+U lesního muže|ap||||||1i1|266|mo

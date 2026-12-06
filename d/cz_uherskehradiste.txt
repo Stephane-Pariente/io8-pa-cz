@@ -1,0 +1,42 @@
+@cz_uherskehradiste|48.9|17.3|cz|Uherské Hradiště
+Hotel Mlýnská|h||24||||1b6|18k|o
+Penzion Bílý dům|mh||8||||1bk|17z|o
+PENZION - Ubytování pod kopcem|h||6||||1b2|1ct|o
+AGROpenzion Sádky|mh||||||15k|10z|o
+Apartmán Dobrá naděje|mh||||||19c|19u|o
+Azylové bydlení Casanus|ah||||||17x|17t|o
+Eduar Manna|h||||||1e1|15c|o
+Fabrika|h||||||174|1al|o
+Himarex spol.s R.o.|ah||||||13n|1ac|o
+Hotel Grand|h|3||Palackého náměstí 349|68601||1al|19g|o
+Hotel Malina|h||||||21f|1og|o
+Hotel Maxi|h|3||Otakarova 81|68601||1bg|185|o
+Hotel Morava|h||||||193|19m|o
+Hotel U hejtmana Šarovce|h|||Dvořákova 595|68601||1ak|1a5|o
+Koníček|h||||||1ad|1dz|o
+Na Slunečné - ubytováni v soukromí|mh||||||11y|1ag|o
+Penzion Adamčík|mh||||||1lz|1a0|o
+Penzion Manett|h||||||1aj|19z|o
+Penzion Modrá růže|mh||||||1bm|17l|o
+Penzion Na Stavidle|h||||||1al|17l|o
+Penzion Na Záhonech|mh||||||13m|18e|o
+Penzion Na mlýně|mh||||||uw|134|o
+Penzion Slovácký dvůr|mh||||||v1|12y|o
+Penzion U pivovaru Rotor|mh||||||14f|19b|o
+Penzion na Pekárně|mh||||||13d|1al|o
+Penzion s wellness Uherské Hradiště|mh||||||1ar|1c7|o
+Penzion v Rybárnách|ah||||||1co|18c|o
+Quadro Club Hotel|h|3|||||19s|1a5|o
+Rekreační středisko Skleníky|ah||||||1t4|1l1|o
+Sirnaté lázně Ostrožská Nová Ves|h||||||wp|147|o
+Slunce|h|4|||||1ax|18t|o
+Topolský pivovar|mh||||||1py|1um|o
+Ubytovací resort Ostrožská|h||||||v3|11d|o
+Ubytovna Fialka|ah||||||13f|19v|o
+Ubytovna Orlovna|ah||||||1be|183|o
+Ubytovna Solná cesta|h||||||164|1e7|o
+Ubytovna Uherské Hradiště|mh||||||19x|1ab|o
+Ubytování v soukromí Kunovice|mh||||||11h|191|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1su|1ld|mo
+Chalet (nom non renseigné)|ch||||||v9|135|mo
+Hôtel (nom non renseigné)|h||||||wq|14u|mo

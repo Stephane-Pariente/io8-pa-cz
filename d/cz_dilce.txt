@@ -1,0 +1,4 @@
+@cz_dilce|50.3|15.2|cz|Dílce
+Hotel Prostřední mlýn|h|3|||||18n|19w|o
+Pension u Jindra|mh||||||1bk|1fd|o
+Penzion Bradlecký Mlýn|mh||||||1gf|1ik|o

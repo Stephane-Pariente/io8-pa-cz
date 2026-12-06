@@ -1,0 +1,4 @@
+@cz_doubravice|50.4|15.1|cz|Doubravice
+Pension Harmonie|mh||||||14d|s1|o
+Penzion Olda|mh|||55|51101||148|t4|o
+Penzion U Marušky|ah||||||15n|w3|o

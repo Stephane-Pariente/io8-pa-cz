@@ -1,0 +1,12 @@
+@cz_frenstatpodradhostem|49.4|18.0|cz|Frenštát pod Radhoštěm
+Edvard|h|||Horečky 613|74401||144|1hr|o
+Hotel Bartoš|h|||Školská čtvrť 1393|74401||147|1k2|o
+Hotel U Jakuba|h|||nám. Míru 17|74401||154|1mq|o
+Liščí mlýn|mh|||Bystré 664|74401||11y|1tl|o
+Penzion Planiska|mh|||Planiska 1318|74401||11r|1vh|o
+Penzion Zdenko|mh|||Horní 201|74401||14e|1oc|o
+Radhošť|h|||nám. Míru 21|74401||151|1mx|o
+U Dobrého lva|h|||Břet. Bartoše 1139|74401||14a|1nr|o
+U Hrocha|mh||||||13k|1nk|o
+U Veterána|mh|||Markova 651|74401||142|1ok|o
+Valašská Koliba|ch||||||134|1h6|mo

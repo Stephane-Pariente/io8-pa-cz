@@ -1,0 +1,9 @@
+@cz_horejsivrchlabi|50.5|15.4|cz|Hořejší Vrchlabí
+Eden|h||||||18f|1iy|o
+Hotel Pivovarská Bašta|h|||249|54302||15n|1j7|o
+Möhwaldova bouda|h||||||16e|1ej|o
+Pension Věra|mh|||361|54302||18m|1ia|o
+Penzion Lyžec|mh||||||18j|1i2|o
+Penzion Malina|mh|3|||||17h|1fg|o
+Penzion Nový Kozel|mh||||||16y|1mh|o
+Pivovar Hendrych|h|||Horská 192|54302||171|1kh|o

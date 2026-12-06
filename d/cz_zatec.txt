@@ -1,0 +1,15 @@
+@cz_zatec|50.2|13.3|cz|Žatec
+Hotel U Hada|h||||||zy|1w3|o
+Hotel Zlatý Lev|h||||||zi|1w6|o
+Hotel Černý Orel Žatec|h||||||zg|1wg|o
+U Zajíců ve dvoře|h||||||15e|sl|o
+U svatého Václava|h||||||1h1|1r7|o
+Apartmán Penelope|ap|||Nerudovo náměstí 377|43801||z3|1vd|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||100|1vm|mo
+Chalet (nom non renseigné)|ch||||||15y|s9|mo
+Chalet (nom non renseigné)|ch||||||15e|t3|mo
+Chalet (nom non renseigné)|ch||||||155|u7|mo
+Chalet (nom non renseigné)|ch||||||150|va|mo
+Hôtel (nom non renseigné)|h||||||15d|t1|mo
+Hôtel (nom non renseigné)|h||||||166|s7|mo
+Maison d'hôtes (nom non renseigné)|mh|||nám. Prokopa Malého 883|43801||yn|1wi|mo

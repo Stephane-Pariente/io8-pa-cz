@@ -1,0 +1,14 @@
+@cz_vrbnopodpradedem|49.9|17.2|cz|Vrbno pod Pradědem
+Hermes|h|4|18||||1hy|3gk|o
+Anděl|h||||||18d|1gw|o
+Centrum Stone|h||||||1of|1e2|o
+Eso|mo||||||1ha|3rm|o
+Hotel Peras|h||||||1kg|12l|o
+Hotel Singer|h||||||1m6|13q|o
+Pension u Jiřího|mo||||||1k7|12u|o
+Penzion Ludvíkov|mh||||||1l1|13g|o
+Penzion Marie|mh|||Dělnická 1|||20t|2zj|o
+Penzion Zámeček Grohmann|mh|||Husova 154|79326||1n3|1hl|o
+U Tondy|mh||||||18n|1gi|o
+Villa Cafe|h||||||1g6|3rz|o
+Maison d'hôtes (nom non renseigné)|mh||||||1p4|1bl|mo

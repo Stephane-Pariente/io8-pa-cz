@@ -1,0 +1,18 @@
+@cz_lednice|48.6|16.6|cz|Lednice
+Astoria|mh||||||1je|1hy|o
+Hotel Galant|h|4|||||1kf|1jz|o
+Koleje Zámeček|ah||||||1ip|1jx|o
+Ledňáček|mh||||||1ji|1if|o
+Lázeňský dům Perla|h|3|||||1ig|1me|o
+Pension Jordán|mh||||||1jv|1k2|o
+Penzion Farma|mh||||||1jf|1hg|o
+Penzion Myslivna|mh||||||1i1|1jw|o
+Penzion Obce Lednice|mo||||||1jk|1j8|o
+Penzion Pohádka|mh||||||1iw|1mx|o
+Penzion Včelařský dvůr|h||||||1jm|1hl|o
+Relax Hotel Štork|h||||||1j5|1k2|o
+Spa Resort Lednice|h|4|||||1id|1ms|o
+Zámecký hotel Lednice|h|4||Zámecké náměstí 66|69144||1js|1ko|o
+Zámecký mlýn|mh|||Nejdek 17|69144||1nh|1d3|o
+Apartmány na kolonádě|ap||||||1iy|1mi|mo
+Vila Veronika|ap||||||1j0|1m6|mo

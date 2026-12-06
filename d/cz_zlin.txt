@@ -1,0 +1,34 @@
+@cz_zlin|49.0|17.4|cz|Zlín
+Residence Park-In Zlin|h||100|nám. T. G. Masaryka 1280|||1pe|21v|o
+AfricaHouse|mh||5||||1zg|2id|o
+Apartmán Úlehla|mh||1|Úlehla 684|76001||1t4|1w1|o
+Apartmán Ella|h||||||1o5|1ue|o
+Baltaci|h||||||1rj|25f|o
+Baltaci Atrium|h|5|||||1re|241|o
+Duo|ah||||||1p1|22s|o
+Er´1|mh||||||1ws|28g|o
+Gama|ah||||||1ox|1wm|o
+Hotel Atrium|h||||||1lh|11j|o
+Hotel Chmelnice|h||||||1d6|wi|o
+Hotel Garni|h|3||nám. T. G. Masaryka 1335|76001||1ph|211|o
+Hotel Tomášov|h|||U Lomu 638|||1o8|21a|o
+Hotel sport|h||||||1za|1am|o
+Interhotel Zlín|h|3|||||1pf|20k|o
+Lesní hotel|h||||||1k0|21a|o
+Lešná|mh||||||238|2fq|o
+Lázně Zlín-Kostelec|h|3|||||1yg|2ba|o
+Ondráš|h||||||1r2|23b|o
+ParkHotel|h|3|||||1oz|22t|o
+Penzion 66|mh||||||24e|243|o
+Penzion Chmelnice|mh||||||1d9|wy|o
+Penzion Era|mh||||||1l3|26i|o
+Penzion Luna|mh||||||1lq|1g9|o
+Penzion Lípa|h||||||1j6|134|o
+Penzion Černý kocour|mh||||||15w|1lx|o
+Pozimos|ah||||||1p4|22p|o
+Rottal|h||||||1j8|137|o
+Saloon|h|3|||||1s7|23b|o
+Sole|h||||||1qu|27f|o
+Sportovní hala Zelené|mh||||||1qs|2ah|o
+penzion Silvie|mh||||||212|2fs|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1jy|10y|mo

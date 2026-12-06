@@ -1,0 +1,13 @@
+@cz_novehute|48.9|13.5|cz|Nové Hutě
+Chata U krtka|ah||13|25|38501||129|127|o
+Chata Kaltenbach|mh||4|Nové Hutě 113|38501||11k|14w|o
+Bokova chata|mh||||||13l|171|o
+Jiskra|mh|||83|38501||13x|13n|o
+Klostermann|mh||||||12l|14h|o
+Kodrea|h||||||12j|144|o
+Pension Babůrek|mh||||||15e|19f|o
+U Studeného potoka|mh||||||z8|16a|o
+U Zpěváků|mh||||||12k|14u|o
+U modřínu|mh||||||116|153|o
+Vozzýk|mh||||||11d|14x|o
+penzion Pláně|mh||||||16m|119|o

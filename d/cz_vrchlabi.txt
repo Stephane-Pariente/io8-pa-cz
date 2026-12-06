@@ -1,0 +1,12 @@
+@cz_vrchlabi|50.5|15.5|cz|Vrchlabí
+Holiday Park Vrchlabí - Liščí farma|h|||Dolní Branná 350|543 62||ue|s1|o
+Hotel Gendorf|h||||||z0|v9|o
+Hotel Labuť|h|||Krkonošská 188|54301||zk|uq|o
+Hotel TTC|h|||Tkalcovská 357|54301||10p|tt|o
+Pension Dita|mh||||||11a|ug|o
+Pension Eva|mh||||||10x|ut|o
+Pension Marathon|mh|||Pražská 56|54301||xw|ut|o
+Pension Neuman|mh||||||xj|xp|o
+Privat Kobr|mh|||Rolnická 245|54301||10i|ta|o
+Privat Kobr|mh|||Pod parkem 1245|54301||zc|w4|o
+Ubytovani Rico|ah||||||x1|xj|o

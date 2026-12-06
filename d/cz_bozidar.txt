@@ -1,0 +1,56 @@
+@cz_bozidar|50.3|12.8|cz|Boží Dar
+Excalibur|h|3|17|ev.38|36262||v1|xv|o
+St. Anna|h|3|17|44|36262||ua|ys|o
+Schneeberg|mh||12|205|36262||ue|y5|o
+Svatý Hubert|h|3|11|22|36262||ub|yf|o
+Arnika|mh||||||v6|x6|o
+Bernard|mh|3||ev.14|36262||ul|ye|o
+Boží chalupa|mh|||ev.26|36262||ur|yo|o
+Daniela|mh||||||v7|xd|o
+Daro|mh|||101|36262||uu|y4|o
+Edita|mh|3||206|36262||ug|y0|o
+Erika|mh||||||ui|y9|o
+Günther Schänke|mh|||147|36262||uw|y2|o
+Happy Holiday|mh|3|||||v3|xp|o
+Hotel Zelený Dům|h|||46|36262||ud|yv|o
+Houda Bouda|mh|||53|36262||um|yv|o
+Iva|mh||||||v4|xu|o
+Konzum Čáda|mh|||189|36262||up|y5|o
+Korunka|mh||||362 62||uh|yf|o
+Medard|mh|||ev.49|36262||v0|xp|o
+Na hranici|mh|||190|36262||uo|11i|o
+Pension Barborka|mh||||||ur|xr|o
+Pinokio|mh|||ev.34|36262||us|y8|o
+Praha|h|3||45|36262||u9|yy|o
+Sabina|mh|||ev.21|36262||um|yo|o
+Slunečná - Günther Hof|h||||||ul|ya|o
+Svatý Petr|mh||||362 62||uf|yf|o
+U Sněhuláka|mh|3|||||ui|ys|o
+Zita|mh||||||uq|x7|o
+Čáda|mh||||||uq|y6|o
+Apartmány Engadin|ch||15|207|36262||ug|xw|mo
+Apartmány Cestář|ch||4|159|36262||ub|z9|mo
+Štěpánka|ch||4||||v4|xv|mo
+apartman Boží Dar 211|ap||1|211|36262||vi|x9|mo
+Alpina|ch||||||um|yn|mo
+Anton Gunther|ch|||31|||uu|yj|mo
+Apartman 211|ap|||211|36262||vi|x9|mo
+Apartmán Novako|ch|||196|36262||uz|yi|mo
+Apartmány 126|ap||||||uz|xc|mo
+Apartmány 47|ch|||47|36262||uh|yt|mo
+Apartmány Chajdovka|ap||||||uw|x3|mo
+Apartmány Jurica|ch|||84|36262||uu|yc|mo
+Apartmány U tří smrků|ap||||||v9|xy|mo
+Apartmány Zlatý Anděl|ch|||214|36262||ve|xm|mo
+Boží Dar|ch||||||us|yg|mo
+Chata Adélka|ch|||104|36262||ux|xy|mo
+Chata Chevak|ch|||ev.36|36262||ux|y0|mo
+Chata Korba|ch|||ev.72|36262||ul|xw|mo
+Chata Libela|ch||||||v6|xy|mo
+Chata Zelinka|ch||||362 62||uz|y9|mo
+Chata u Židle|ch|||27|||uh|yf|mo
+Fox|ch|||215|36262||vg|xo|mo
+Jitka Peřina|ch||||||v3|x7|mo
+Roubenka Boží Dar|ch||||||v6|xl|mo
+Slovanka|ch||||||ul|y4|mo
+Stein|ch||||||ut|xm|mo

@@ -1,0 +1,20 @@
+@cz_dolniadrspach|50.5|13.9|cz|Dolní Adršpach
+Hotel Javor Adršpach|h|||10|54957||wh|h6k|o
+Hotel Skalní Mlýn Adršpach|h|||Dolní Adršpach 1|549 57||ua|hcj|o
+Pension Adršpach|h|||24|54957||w8|h6j|o
+Pension St. Florian|mh||||||12s|hba|o
+Penzion Adršpach|mh||||||x1|h3s|o
+Penzion Pod Lesem|mh||||||tr|grc|o
+Penzion Pod kaštanem|mh||||||te|gry|o
+Penzion Podskalí|mh||||||tk|hcs|o
+Penzion U Karabiny|mh|||110|54957||wx|h1k|o
+Penzion Zámecká|mh||||||x3|h2j|o
+Pod Křížovým vrchem|mh||||||wq|h4n|o
+U Bicanů|mh||||||yj|gur|o
+U Peňáka|mh||||||x4|h33|o
+Zátiší|mh||||||10b|g7p|o
+penzion No. 9|mh||||||wl|h6u|o
+Chalet Zdoňov by Interhome|ap||||549 57||14h|hbs|mo
+Chalupy Adršpach|ch||||||yd|gvv|mo
+Fox House|ap|||Rájec 325|||2cx|vt|mo
+Lesní Zátiší|ch|||121|549 51||2cj|ws|mo

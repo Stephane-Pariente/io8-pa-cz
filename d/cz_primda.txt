@@ -1,0 +1,7 @@
+@cz_primda|49.5|12.5|cz|Přimda
+Horský hotel|h||||||1d8|1bk|o
+Hotel Přimda|h||||||1cf|1de|o
+Hotel Starý Mlýn|h|||9|34806||1jl|1k6|o
+Na Pastvinách|h||||||zk|14y|o
+RS Přimda|h|||Severní 284|34806||1db|1c8|o
+Maison d'hôtes (nom non renseigné)|mh||||||11g|1z5|mo

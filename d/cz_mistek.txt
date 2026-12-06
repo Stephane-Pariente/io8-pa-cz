@@ -1,0 +1,25 @@
+@cz_mistek|49.5|18.1|cz|Místek
+Hotel Afrika|h|4|28||||1fq|1y1|o
+Hotel Plzeňský Dvůr|h||19||||1dv|1xc|o
+Glogar|mh||11||||18f|1z4|o
+Penzion Pod Kašnou|mh||10||||1fo|1wu|o
+Veranda|mh||5||||1dw|1t6|o
+Family Park Olešná|mh||||||15y|1pa|o
+Hotel Terasa|h||||||19w|1nh|o
+Koloredo|h||||||1dy|1vg|o
+La Rosa|mh||||||1d7|1us|o
+Penzion Hrad|mh||||||1ix|1xh|o
+Permon|h||||||1eb|1up|o
+Prestige Tennis Park|mh||||||1c6|1xf|o
+Rezidence Sviadnov|mh||||||1g5|1r2|o
+Silesia|h||||||1fg|1wp|o
+Stará pošta|mh||||||1d3|1ux|o
+U Mámy|mh||||||1h4|24j|o
+U křivého psa|mh||||||1dj|1zp|o
+Ubytovna Pracák|ah||||||1du|1ya|o
+Wellness hotel Richtr|h||||||1ds|1yi|o
+Appartement touristique (nom non renseigné)|ap||||||1gu|1p5|mo
+Chalet (nom non renseigné)|ch|||Nad Přehradou 2514|73801||199|1l0|mo
+Hôtel (nom non renseigné)|h||||||1ee|1vg|mo
+Palkovické Hůrky|ch||||||120|1c3|mo
+Pokoje 1-5|ap||||||19p|1u0|mo

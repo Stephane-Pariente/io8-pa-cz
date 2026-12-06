@@ -1,0 +1,16 @@
+@cz_volary|48.7|13.7|cz|Volary
+Hostel Na Pile|ah|||Budějovická 634|38451||1js|1g4|o
+Hotel Schreiner|h|||Náměstí 325|384 51||1mp|1hb|o
+Penzion Sněžná|mh|||Budějovická 41|38451||1m2|1gl|o
+Penzion U Heřmánků|mh|||Budějovická 455|38451||1ku|1fr|o
+Penzion u Mirky|mh||||||1nd|1h7|o
+Ubytování na Starém městě|mh|||K. V. Raise 166|38451||1nf|1h5|o
+Volarská roubenka|mh|||K. V. Raise 159|38451||1ny|1h1|o
+Zájezdní hostinec|mh||||||1i1|29g|o
+Apartmán Liduška|ap|||Mlynařovická 489|||1oq|1hn|mo
+Apartmán Srub|ap|||Česká 81|384 51||1n8|1gu|mo
+Appartement touristique (nom non renseigné)|ap|||Prachatická 155|38451||1n5|1hz|mo
+Chata svatá Magdalena|ch|||Mlynařovická 493|38451||1ou|1hn|mo
+Pension U Kuboňů|ap||||||1mh|1f1|mo
+Ubytování v soukromí Volary|ap|||Mlynařovická 157|38451||1oo|1hp|mo
+apartmany Kadleců|ap|||Mlýnská 490|38451||1lh|1kj|mo

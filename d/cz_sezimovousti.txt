@@ -1,0 +1,6 @@
+@cz_sezimovousti|49.2|14.5|cz|Sezimovo Ústí
+Hubert|mh|||Šafaříkova 1073|39101||1f0|1fc|o
+Mas|h||||||1de|1je|o
+Na Mýtě|mh||||||1ee|1hh|o
+Penzion Bartoň|mh|||Husovo náměstí 70|39101||1fm|1f8|o
+U Růže|mh|||Prokopa Holého 59/11|39101||1fi|1ek|o

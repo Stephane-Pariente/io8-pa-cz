@@ -1,0 +1,7 @@
+@cz_holesovice|50.0|14.3|cz|Holešovice
+Colorfactory Hotel|h||||||sw|14y|o
+Hostel Seven|ah||||||v0|15z|o
+Leon Hotel & Hostel|h|||Ortenovo náměstí 1026/26|17000||tv|15c|o
+Plaza Prague Hotel|h||||||ty|15r|o
+Plus Prague|ah||||||ue|161|o
+Spoas|ah||||||uo|153|o

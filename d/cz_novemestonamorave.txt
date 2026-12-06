@@ -1,0 +1,9 @@
+@cz_novemestonamorave|49.4|15.9|cz|Nové Město na Moravě
+Hotel Horní Dvůr|h||||||17e|1eb|o
+Hotel Panský dům|h|||Vratislavovo náměstí 7|59231||18q|1cj|o
+Hotel SKI|h|3||Vlachovická 100|59231||1dp|161|o
+Maršovská rychta|h||||||1ds|1dj|o
+Musil|h||||||1a0|1dx|o
+Penzion U Pasáčka|mh||||||18g|1c7|o
+Chata NMNM|ap|||78|||1eo|189|mo
+Jasenka|ch||||||1dr|1qh|mo

@@ -1,0 +1,11 @@
+@cz_frantiskovaves|49.1|13.3|cz|Františkova Ves
+Hotel Gabreta|h|3|||||108|1oq|o
+Hotel Pod Svatoborem|h|||11|34201||xq|1br|o
+Lázně Wodolenka|mh||||||12u|1fo|o
+Pension Milli|h||||||102|1p1|o
+Svatobor chata|mh||||||11n|1g3|o
+U Luhanů|h||||||wu|136|o
+Vítovec|mh||||||108|1oa|o
+Baron Apartment Sušice|ap|||118|||10l|1ou|mo
+Bašta|ap||||||100|1ol|mo
+Penzion U Fanouše|ap||||||xl|1dq|mo

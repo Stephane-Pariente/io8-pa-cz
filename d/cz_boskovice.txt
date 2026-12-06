@@ -1,0 +1,9 @@
+@cz_boskovice|49.3|16.4|cz|Boskovice
+Za humny|mh||5||||1fr|204|o
+Hotel Koupaliště|h||||||1yk|1ep|o
+Hotel Moravia - Lasákův mlýn|h|||Dukelská 788/77|68001||1es|26r|o
+Hotel Slavia|h|||Komenského 307/55|68001||1gw|1xp|o
+Sudický dvůr|h||||||1os|21i|o
+Westernové městečko Boskovice|h||||||1i9|274|o
+Chalet (nom non renseigné)|ch||||||1ed|2bi|mo
+Tinyhouse u Boskovic|ch||||||1a9|2eb|mo

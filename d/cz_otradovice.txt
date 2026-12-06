@@ -1,0 +1,3 @@
+@cz_otradovice|49.5|14.5|cz|Otradovice
+Statek Otradovice|h|||3|25901||11x|1dy|o
+Čapí hnízdo|h||||||1fd|16e|o

@@ -1,0 +1,12 @@
+@cz_jicin|50.3|15.2|cz|Jičín
+Hotel reSTART**** Superior|h||45|Revoluční 1267|50601||133|197|o
+Grand Hotel Praha|h||||||11p|181|o
+Hotel Bohemia|h||||||13q|14l|o
+Hotel Paříž|h||||||11w|16z|o
+Hotel TAMMEL ****|h||||||11k|15o|o
+Hotel U Krále ***|h|||Nerudova 45|50601||126|15r|o
+Hotel U Valdické Brány|h||||||128|174|o
+Penzion Lucie|mh||||||11h|17x|o
+Penzion u České Koruny|h||||||126|16e|o
+Ubytovna SPORT|ah||||||13f|19s|o
+Věž Jičín - Romantika pro 2|mh||||||12r|15m|o

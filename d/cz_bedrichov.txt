@@ -1,0 +1,42 @@
+@cz_bedrichov|50.6|15.0|cz|Bedřichov
+Hotel Ludmila|h||16|ev.1703|46812||1g8|153|o
+Alba|mh|||126|54351||zg|4ld|o
+Andante|mh|||127|54351||zg|4lg|o
+Astra|h|3||10|54351||zb|4lt|o
+Balcar|mh||||||yy|4m7|o
+Bedřiška|h|3||50|54351||zo|4lm|o
+Bismark|mh||||||1io|135|o
+Harmony Club Hotel|h|4||106|54351||106|4n5|o
+Horský dvůr Bedřichov|mh||||||1ir|12u|o
+Hotel Královka|h||||||1hc|17u|o
+Hotel Start|h|3||17|54351||z3|4nm|o
+Hübner|mh|||38|54351||yo|4mn|o
+Interhotel Montana|h|||70|54351||zm|4nv|o
+Jelínek|h|||43|54351||yy|4o6|o
+Jelínek|h|||1695|46812||1h7|13h|o
+Kraus|mh|||108|54351||yy|4m1|o
+Lesana|h|3||93;148|54351||z4|4jr|o
+Luky|mh|||131|54351||zj|4ld|o
+Monika|mh|||130|54351||zj|4lb|o
+Nabucco|mh||||54351||yp|4o5|o
+Pension Hela|mh|||ev.1731|46812||1gb|15a|o
+Pension Pod hrází|mh||||||1ia|13f|o
+Pension Styl|mh||||||1hm|13a|o
+Penzion 110|mh||||54351||yz|4ma|o
+Penzion u Standy Řezáče|mh|||339|46812||1hv|14i|o
+Prezidentská chata|mh||||||1i4|19f|o
+Slunce|h||||||yt|4o4|o
+Soyka|h|3||52|54351||zd|4o9|o
+U Císařů|mh|||128|54351||zk|4l3|o
+U Tří růží|h|||18|54351||yp|4nu|o
+Villa Hubertus|h|||20|||yv|4o8|o
+Villa Stella|mh|||125|54351||zg|4la|o
+Weberova chata|h||||||1gb|10y|o
+apartmany294|mh||||||1gd|15x|o
+Čertova huť|mh||||||1gf|12z|o
+Apartmány Kunc|ap|||364|468 12||1gr|14c|mo
+Apartmány U Dostálů|ap|||ev.1741|46812||1gl|147|mo
+Chalupa Barbara|ch||||||1gg|14q|mo
+PRIM Apartmány|ap|||323|46812||1gl|14r|mo
+Pension Rafael|ap|||ev.1744|46812||1gn|14t|mo
+Penzion Pod Kostelem|ap|||155|46812||1gq|14o|mo

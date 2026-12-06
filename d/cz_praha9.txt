@@ -1,0 +1,14 @@
+@cz_praha9|50.0|14.3|cz|Praha 9
+Hotel Duo|h|4|649|Teplická 492/19|19000||z6|1fq|o
+Astra|h||||||161|1ki|o
+Blue Orange|h||||||140|1li|o
+Garni - Mazanka|h||||||ye|1c8|o
+Hostel Praha Ládví|ah||||||z6|1c4|o
+Hotel IMOS|h||||||167|1n4|o
+Moveinn|mh||||||15j|1fn|o
+Nová doba|mh||||||13j|1eu|o
+Střížkov|h||||||zk|1g8|o
+Tm|h||||||za|1d6|o
+WE hotel|h||||||zw|1mx|o
+habitat16|h|||Habartická 183/16|19000||xi|1e5|o
+Maison d'hôtes (nom non renseigné)|mh||||||13c|1lv|mo

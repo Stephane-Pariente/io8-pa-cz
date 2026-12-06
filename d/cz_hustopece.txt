@@ -1,0 +1,7 @@
+@cz_hustopece|48.8|16.6|cz|Hustopeče
+Hotel Formanka|h||26|Šafaříkova 448/21|69301||14t|112|o
+Apartmány Na Vinařské|h||||||11k|12a|o
+Hotel Růženy|h||||||105|18o|o
+Penzion Hustopeče|mh|||Školní 861/18|69301||12h|10a|o
+Rustikal|h||||||13d|129|o
+Wine Wellness Hotel Amande|h|3|||||13b|11t|o

@@ -1,0 +1,13 @@
+@cz_splzov|50.5|15.0|cz|Splzov
+Hostinec u Rudy|ah||4||||118|1rr|o
+Hotel Skala|h||||||11s|1hc|o
+Hotel Sport|h||||||16a|181|o
+Penzion Formanka|mh|||15|46822||16k|1p4|o
+Penzion Hamštejn|mh||||||xw|1tf|o
+Penzion NECO|ah||||||121|1hh|o
+Penzion a hospůdka Křížky|mh||||||z9|1ec|o
+Rekreační dům U Peštů|mh||||||11j|17a|o
+Starý mlýn|h||||||14n|1z3|o
+Ubytovaní Apartmání|mh||||||11v|1h9|o
+Veselý|h||||||14c|1yo|o
+Hôtel (nom non renseigné)|h||||||11s|1g0|mo

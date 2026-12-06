@@ -1,0 +1,14 @@
+@cz_krasnalipa|50.8|14.3|cz|Krásná Lípa
+Vlčárna|h||8||||10u|1dh|o
+Aparthotel Lípa|h||||||vd|1lm|o
+Faraon|h||||||14g|1x1|o
+Hotel Luzan|h||||||15z|1zt|o
+Králův mlýn|mh||||||14e|wu|o
+Kyjovská terasa|mh|||39|40747||w7|19p|o
+Penzion Vlčárna|mh|||4|||10u|1dh|o
+Ubytování U lamy, B&B|mh|||Pletařská 660/9|407 46||vu|1mj|o
+Zámeček|h||||||1aw|216|o
+restaurace Dymník|h||||||13n|1qd|o
+Chalupa Médium|ch||8|51|40747||116|198|mo
+Hôtel (nom non renseigné)|h||||||178|27l|mo
+Venkovský domek|ap||||||t4|1hy|mo

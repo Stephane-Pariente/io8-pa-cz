@@ -1,0 +1,9 @@
+@cz_nymburk|50.0|14.8|cz|Nymburk
+Penzion Na Staré poště|mh||3|Tyršova 226/23|28802||1f4|1tu|o
+Grand hotel Postřižiny|h|3|||||1ft|1vi|o
+Hotel Bene|h||||||1cr|1ui|o
+Hotel Modrá hvězda Sadská|h||||||14d|1eb|o
+Hotel NED HOCKEY|ah||||||1es|1te|o
+Hotel Ostrov Garni|h||||||11v|1f2|o
+Penzion U Vinotéky|mh||||||1fu|1v9|o
+U mašinky|mh||||||1g9|216|o

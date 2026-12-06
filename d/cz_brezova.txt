@@ -1,0 +1,9 @@
+@cz_brezova|50.0|12.5|cz|Březová
+Hotel Slunce|h||||||1is|2uz|o
+Penzion U Kaktusu|mh|||Hamerská 79/14|36001||1jn|2uu|o
+Penzion Vlasta Peterková|mh|||Bezejmenná 8|35601||14h|14o|o
+Penzion na statku|mh||||35601||143|13o|o
+Retro Riverside Wellness Resort|h|||Březová 157|36001||1j6|2qk|o
+Tilia apartments Březová|mh|||Lesní 326|35601||13z|13d|o
+Chalet (nom non renseigné)|ch|||ev.8|35601||11f|1iu|mo
+Hôtel (nom non renseigné)|h||||||15q|1i8|mo

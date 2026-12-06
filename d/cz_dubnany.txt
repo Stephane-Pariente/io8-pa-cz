@@ -1,0 +1,18 @@
+@cz_dubnany|48.8|16.9|cz|Dubňany
+Zahrada|mh||5||||t4|11o|o
+Búda u Kramářů, Penzión Leona|mh||||||vk|z1|o
+Ludmila|mo|||Nádražní 1217|69603||wx|1en|o
+Penzion Nádraží Dubňany|h|||Jarohněvice 476|69603||yc|1ch|o
+Penzion Oříšek|mh||||||19v|1e9|o
+Penzion San Marco|mh||||||tj|yg|o
+Penzion San Marco|mh||||||ux|zx|o
+Penzion U Buštíků|mh||||||18b|110|o
+Penzion U Svatoša|mh||||||v4|zo|o
+Penzion U Urbana|mh||||||tp|11i|o
+Penzion Šardice|mh||||||1ca|zb|o
+Rodinné vinařství Machalínek|mh||||||167|t7|o
+U Šťastných|mh||||||1bh|1fa|o
+Ubytovna Pod Vinohradama|ah||||||uq|za|o
+Vinařský Dům|mh|||Hodonínská 306|69603||wq|1jh|o
+Výzkumná stanice vinohradnická, s.r.o.|mh||||||uv|10j|o
+Sklípek pod Dubňanskou horou|ap||||||yd|109|mo

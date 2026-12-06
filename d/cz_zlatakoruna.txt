@@ -1,0 +1,11 @@
+@cz_zlatakoruna|48.7|14.2|cz|Zlatá Koruna
+Hotel u kláštera|h|||31|38202||173|1b2|o
+Pension Chlumec|h||||||1bv|1in|o
+Penzion Na Podlesí|mh||||38202||16s|172|o
+Penzion U Klášterní sýpky|mh||||38202||173|1as|o
+Penzion a kemp Koruna|ah|||Zlatá Koruna 26|38101||171|1b7|o
+U Kučerů|mh||||||16h|1bm|o
+Zahrady nad řekou|mh||||||16k|1al|o
+Maison d'hôtes (nom non renseigné)|mh||||||1fb|1kt|mo
+Maison d'hôtes (nom non renseigné)|mh||||||12k|1e6|mo
+Motel (nom non renseigné)|mo||||||16i|1bw|mo

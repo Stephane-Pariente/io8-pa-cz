@@ -1,0 +1,21 @@
+@cz_srni|48.9|13.3|cz|Srní
+Hotel Srní|h|4|91||||1fm|1eq|o
+Hotel Srní Depandance|h|4|46||||1g4|1ek|o
+Penzion Staré Srní|h||12||||1e1|1d8|o
+Avama - apartmány|mh|||24|34192||1g3|1e5|o
+Chata Povydří|h||||||1ib|1fw|o
+Hotel Vydra|h|||44|34192||1ib|1d3|o
+Pension Liška|mh||||||1dp|1fj|o
+Pension Panenka|mh|||4|34192||1ft|1e3|o
+Penzion Chata Florian|mh||||||198|1ka|o
+Penzion Efekt|mh||||||1fy|1dw|o
+Penzion Forward|mh||||||1d5|1bi|o
+Penzion Panenka|h||||||1fv|1e0|o
+Penzion U Zlatého srnce|mh||||34192||1f9|19r|o
+U Jiříků|h||||||1g7|1e9|o
+U Raků|mh||||||1da|1c7|o
+Ubytování "U Hynků"|mh||||||1fo|1ea|o
+Apartmány Vydrýsek|ap||||||1ir|1ep|mo
+Chalet (nom non renseigné)|ch||||||1d8|1hw|mo
+Hôtel (nom non renseigné)|h||||||1go|1dt|mo
+Turnerova chata|ch||||||1el|1nu|mo

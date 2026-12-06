@@ -1,0 +1,10 @@
+@cz_petrikov|50.0|16.8|cz|Petříkov
+Apartmány Havlíčkovi Petříkov|mh|||66|78825||1ko|1ux|o
+Eliška|mh||||||1kh|1vo|o
+Horský hotel Paprsek|h||||||1mc|1gw|o
+Penzion H&P, Petrikov|mh||||||1kl|1vo|o
+Penzion Svatý Martin|mh||||||1ju|1wz|o
+Ski penzion Petříkov|mh||||||1kh|1vv|o
+Tarabar|mh||||||1l9|1vf|o
+U Orla|mh||||||1ke|1vt|o
+Sport-Grill|ch||||||1je|1xg|mo

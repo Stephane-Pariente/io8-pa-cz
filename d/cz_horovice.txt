@@ -1,0 +1,6 @@
+@cz_horovice|49.7|13.7|cz|Hořovice
+Hotel U Parku|h||||||13d|1j0|o
+Pension Villa|mh||||||136|1iy|o
+Penzion Ranch|mh||||||10z|1pi|o
+Penzion Valdek|mh|||Fügnerova 374/1|268 01||129|1iu|o
+Maison d'hôtes (nom non renseigné)|mh||||||1kn|1os|mo

@@ -1,0 +1,9 @@
+@cz_panenskarozsicka|49.1|15.3|cz|Panenská Rozsíčka
+Apartmány David|mh||||||1hn|1eq|o
+Harmony|h|4|||||1hl|1f4|o
+Hotel Bílý Beránek|h||||||v5|2ep|o
+Penzion Dyje|mh|||41|58901||16g|1na|o
+Penzion Třeštický Mlýn|mh||||||13t|175|o
+Restaurace penzion Rafael|mh||||||120|2cs|o
+Zámecký hotel Třešť|h|||Dr. Richtra 234/6|589 01||1i3|1g2|o
+Maison d'hôtes (nom non renseigné)|mh||||||13r|174|mo

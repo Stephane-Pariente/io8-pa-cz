@@ -1,0 +1,4 @@
+@cz_vysokov|50.3|16.0|cz|Vysokov
+Hotel Jindřich|h||||||tp|153|o
+Hynek|h||||||tu|16w|o
+Penzion - Deluxe ****|mh|||66|54701||sw|x0|o

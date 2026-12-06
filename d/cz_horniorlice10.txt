@@ -1,0 +1,4 @@
+@cz_horniorlice10|49.9|16.6|cz|Horní Orlice 10
+Hotel Alfa|h||||56169||17o|1c4|o
+Karlov|mh||||||zf|1ab|o
+Motel (nom non renseigné)|mo||||||100|148|mo

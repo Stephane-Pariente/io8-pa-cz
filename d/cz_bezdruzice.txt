@@ -1,0 +1,5 @@
+@cz_bezdruzice|49.8|12.8|cz|Bezdružice
+Bývalý špitál|mh||||||1au|2s0|o
+Rekreační středisko Bezdružice|h||||||xt|15u|o
+U Derků|mh||||||12q|1l0|o
+U kaprů|mh||||||1c2|2sy|o

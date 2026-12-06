@@ -1,0 +1,26 @@
+@cz_bilatremesna|50.2|15.5|cz|Bílá Třemešná
+Hotel Zámek Bílé Poličany|h|3|18||||1h4|1rm|o
+Penzion 65 - Bílá Třemešná|mh||5|65|54472||1w0|1v6|o
+Art Hostel|ah||||||1sd|2f0|o
+Hotel Central|h||||||1sk|2fe|o
+Hotel Safari Lodge 4*|h||||||1t6|2av|o
+Hotel Za Vodou|h|||Poděbradova 2014|54401||1rl|2d6|o
+Hotel pod Zvičinou|h|2|||||1xg|1mv|o
+Jitka Štádlerová|mh||||||17n|2mz|o
+Leoš Petira|mh||||||17r|2n4|o
+Marie Řeháková|mh||||||16l|2mx|o
+Milan Petira|mh||||||17d|2l7|o
+Miroslav Polák - Ubytování Pod Lipou|mo||||||1zr|1r6|o
+Pension Doctor|mh||||||1qb|2x3|o
+Pension Kohoutov|mh||||||1xe|35s|o
+Pension u Venduly|mh||||||1td|2by|o
+Penzion Na Faře|mh||||||1bq|2e5|o
+Penzion Na náměstí|mh||||||1sa|2f0|o
+Penzion U Milana|mh||||||1q2|2ws|o
+Penzion a restaurace U Námořníka|mh||||||1q7|2ck|o
+Sterbova vila 1877|h|||260|54472||1z7|228|o
+V Kovárně|mh||||||17j|2mu|o
+Zdena Pácaltová|mh||||||17f|2n0|o
+Šporkův mlýn|mh||||||1jx|2v1|o
+Glamping Čihadlo|ch||||||1vr|1i8|mo
+Maison d'hôtes (nom non renseigné)|mh||||||174|2nh|mo

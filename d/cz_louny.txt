@@ -1,0 +1,17 @@
+@cz_louny|50.2|13.6|cz|Louny
+Alena|mh||||||17d|1li|o
+Apartmány Rossa|mh|||Pražská 78|44001||17l|1jq|o
+Barokní Špitál|h||||||180|1ho|o
+Caramell|h||||||17s|1iw|o
+Heller|mh||||||175|1lf|o
+Hotel Černý kůň|h||||||17o|1i1|o
+Hudebka|mh||||||178|1hy|o
+Kasárna|mh||||||16s|1o8|o
+Laura|mh||||||17f|1ot|o
+Merlot|h|3||Žatecká 186|||17n|1hq|o
+Na Hradbách|h|3|||||17r|1j5|o
+Sklenik|mh||||||1lk|1dm|o
+U Daliborky|h|3|||||17s|1j0|o
+U Radnice|h|3|||||17x|1id|o
+Union|h|3|||||17m|1i2|o
+Zlatý Lev|h||||||178|1iy|o

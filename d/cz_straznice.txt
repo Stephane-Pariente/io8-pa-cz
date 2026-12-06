@@ -1,0 +1,10 @@
+@cz_straznice|48.7|17.2|cz|Strážnice
+Hotel Strážnice|h|3|||||1jh|vp|o
+Hotel Veselan|h||||||1xl|1ep|o
+Penzion Amálka|mh||||||1hh|tg|o
+Penzion Jana|mh||||||14m|xl|o
+Penzion U Hroznu|mh||||||208|1fp|o
+Penzion U Veličky|mh||||||1m8|wh|o
+Penzion a restaurace u Kalendů|mh|||Veselská 3|69662||1j3|x0|o
+Radějov|h|||ev.400|69664||19c|1jm|o
+Turistická ubytovna Tasov|ah||||||1lg|1ri|o

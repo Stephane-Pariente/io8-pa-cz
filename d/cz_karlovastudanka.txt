@@ -1,0 +1,12 @@
+@cz_karlovastudanka|49.9|17.1|cz|Karlova Studánka
+Hotel Džbán|h||25|12|793 24||1c1|1li|o
+Hotel Bezruč|h||||||1c2|1lv|o
+Hotel Holzberg|h||||||195|1z7|o
+Hvezda|h||||||1a2|1km|o
+Paramon|h||||||19b|20f|o
+Pension Grizzly|mh||||||1j6|1ty|o
+Penzion Na Hubertově|mh|||80|79324||1cu|1jc|o
+Penzion Stonožka|mh||||||1in|1tq|o
+Slezský dům|h||||||1ce|1ks|o
+Chata Amálka|ch||||||1js|1tq|mo
+Rekreační středisko Jitřenka|ch||||||1iq|1tf|mo

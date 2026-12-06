@@ -1,0 +1,7 @@
+@cz_dubi|50.0|13.6|cz|Dubí
+Dubín|h||||||5ct|1ax|o
+Hoffmann|h||||||159|3wh|o
+Hotel Krušnohorský Dvůr|h|||275|41501||5m9|16m|o
+Hotel Lipa|h|||99|41501||5nt|193|o
+Tereziny lázně|h|||Lázeňská 21/3|41701||5ak|1f4|o
+Maison d'hôtes (nom non renseigné)|mh|||J. V. Sládka 830|27201||172|3zw|mo

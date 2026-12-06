@@ -1,0 +1,6 @@
+@cz_prestice|49.4|13.1|cz|Přeštice
+Hotel Volf|h||||||1bn|1rw|o
+Penzion U Jezu|mh||||||1bu|1sg|o
+Pivovar-Restaurant Hotel Modrá Hvězda|h|3|||||1yw|1gt|o
+U Franty|mh|||Poděbradova 393|33401||1cd|1qv|o
+Václav Král - ARVEX|mh||||||1b7|1r6|o

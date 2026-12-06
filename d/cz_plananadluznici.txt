@@ -1,0 +1,7 @@
+@cz_plananadluznici|49.2|14.6|cz|Planá nad Lužnicí
+Hotel Lužnice|h||27|Čsla 41|39111||16e|sm|o
+Horác|h||||||14w|uz|o
+Penzion U Štěrbů|mh||||||175|1cb|o
+Chalet (nom non renseigné)|ch||3||||14q|t2|mo
+Chata EVA - Svět mezi SVĚTY|ch|||V Zahájí ev.164|39111||14o|t2|mo
+Chata OLIVA - Svět mezi SVĚTY|ch|||V Zahájí ev.213|39111||14q|t2|mo

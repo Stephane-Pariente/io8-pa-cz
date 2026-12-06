@@ -1,0 +1,8 @@
+@cz_slany|50.1|13.8|cz|Slaný
+Atlas|h||||||zm|25b|o
+Hejtmanský dvůr|h||||||10g|27k|o
+Hotel Pod Sluncem|h|||Třebíz 25|||1b3|1hd|o
+Motorest Vítov|mo||||||14p|2ml|o
+U Bartoušků|mh||||||ug|1f1|o
+Ubytovna Slaný Trilorn|ah|||Pražská 804|27401||z9|2b9|o
+Ungelt|h||||||10l|26v|o

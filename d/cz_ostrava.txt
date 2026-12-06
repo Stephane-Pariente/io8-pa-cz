@@ -1,0 +1,18 @@
+@cz_ostrava|49.6|18.0|cz|Ostrava
+Clarion Congress Hotel Ostrava|h|4|169||||1ki|1xs|o
+Best Western Hotel Vista|h|4|83||||1hc|1w8|o
+Hotel Puls|h||71||||1kw|1wj|o
+Hostel u Arény|ah||10||||1ne|1yw|o
+Dům mladých hutníků|h||||||1gc|1qq|o
+Hotel Na Kafkové|h|||Kafkova 1380/15|70200||1ta|257|o
+Hotel Sareza|h|3||Čkalovova 18|70800||1rv|1cv|o
+Levné ubytování Ostrava|ah|||Přemyslovců 285/35a|||1rz|1yo|o
+Třebovický mlýn|h||||||1ts|1j6|o
+Ubytovna Laguna|ah||||||1t6|1xu|o
+Ubytovna Nerudova 23|ah|||Nerudova 499/23|70300||1mk|229|o
+Ubytovna Stars|ah||||||1t3|1xo|o
+Veronika|h||||||1nm|221|o
+Villa u arény|mh||||||1j8|209|o
+Vp1|h||||||1og|24y|o
+Zámek Zábřeh|h||||||1lj|1ur|o
+Domov|ap|||Vršovců 1144/19|70900||1sa|1x9|mo

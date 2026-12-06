@@ -1,0 +1,6 @@
+@cz_hradecnadmoravici|49.7|17.7|cz|Hradec nad Moravicí
+Hotel Belaria Resort|h|3||Žimrovická 663|74741||19i|1a9|o
+Hotel Sonáta|h|||Zámecká 302|74741||1a7|1cl|o
+Lama Apartments|mh||||||1b0|1c5|o
+Penzion Salaš|mh|||Opavská 386|74741||13y|1ez|o
+Údolí černého čápa|mh||||||130|10n|o

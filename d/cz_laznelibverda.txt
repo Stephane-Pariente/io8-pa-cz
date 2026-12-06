@@ -1,0 +1,16 @@
+@cz_laznelibverda|50.7|15.0|cz|Lázně Libverda
+Hotel Nový Dům|h||167|2|46362||1gg|1fk|o
+Hotel Lesní Zátiší|h||15|155|46362||1h4|1fi|o
+Bartlova bouda|mh||||||1c5|1u4|o
+Hotel Central|h||||46362||1gt|1gx|o
+Hotel Panorama|h|||12|46362||1gk|1gy|o
+Montana|mh||||||1gz|1jo|o
+Pension Ivanka|mh||||||1h1|1iz|o
+Penzion Lučina/Lučina|mh|||159|46362||1gq|1hg|o
+Penzion Vodoléčba|mh||||||1gx|1gf|o
+Villa Friedland|h|||87|46362||1g9|1fy|o
+Villa Wildner Výsluní|mh|||180|46362||1h1|1he|o
+Hacienda|ch||3||||1j9|1jh|mo
+Rosvita|ch||2||||1jg|1ja|mo
+Obří sud / Fassbaude|ch||||||1hv|1i5|mo
+Rekreační zařízení Jizerky|ch||||||1da|1qm|mo

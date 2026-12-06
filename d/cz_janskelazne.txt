@@ -1,0 +1,51 @@
+@cz_janskelazne|50.5|15.6|cz|Janské Lázně
+Chata Advokátka|mh|||Luční 188|54225||10c|1ao|o
+Chata Grácie|mh||||||10n|19x|o
+Chata Jestřáb|mh|||Luční 348|54225||10e|1aw|o
+Chata Tereza|mh||||||124|1et|o
+Chata Viktorka|mh||||||10h|1b3|o
+Hoffmannova bouda|mh|||Krkonošská 125|542 25||10v|17f|o
+Horský hotel Desítka|h|2|||||14v|156|o
+Hotel Arnika|h|3||Obchodní 275|57225||10e|1dp|o
+Hotel Astoria|h|2|||||103|1fq|o
+Hotel Kotva|h|3|||||109|1fe|o
+Hotel LUČNÍ DŮM|h|3|||||10l|1ao|o
+Hotel Lesní dům|h|3|||||117|1f7|o
+Hotel Terra|h||||||10c|1dz|o
+Hotel Večernice|h|3|||||12e|1fc|o
+Hotel Vladimír|h|3||Černohorská 305|54225||10i|1aq|o
+Hotel Vyhlídka|h|3||Černohorská 151|542 25||10d|1ce|o
+Hotel Zátiší|h|2|||||10r|1b9|o
+Hotel ČERNÁ BOUDA|h||||||16v|14v|o
+K+K Hotel U Kabinky|h|||Černohorská 323|542 25||10d|1bx|o
+Lázeňský dům|h||||||10e|1ea|o
+Merlin|mh||||||10m|1dt|o
+Omnia Hotel Relax & Wellness|h|4||Luční 327|542 25||107|1bs|o
+Pension Adrie|mh||||||115|1eq|o
+Pension Adélka|mh|||Černohorská 160|54225||109|1cq|o
+Pension Chata Lovrana|mh||||||11l|1e8|o
+Pension FLORA|mh|||Černohorská 17|54225||10c|1cz|o
+Pension Horský Dvůr|mh|2|||||11y|1ei|o
+Pension Janský potok I.|mh|||Černohorská 57|54225||107|1dj|o
+Pension Janský potok II.|mh||||||109|1dv|o
+Pension Mariánská Výšina|mh||||||zw|1ew|o
+Pension Protěž|mh|2|||||111|1e0|o
+Pension U slunce|mh||||||10y|1bf|o
+Pension Valja|mh||||||117|1ep|o
+Penzion Betlém|mh||||||102|1fj|o
+Penzion Kamínek|mh||||||113|1eu|o
+Penzion Marianum|mh||||||zn|1es|o
+Penzion Martin|mh|3|||||11l|1em|o
+Penzion Smrčina|mh|3|||||10w|16u|o
+Penzion Villa|mh||||||10l|1et|o
+Penzion Vladimír|mh||||||10a|1ai|o
+Svatý Jakub|mh|3|||||11p|1el|o
+Villa Central|mh||||||10f|1b0|o
+Apartmány Hladíkova Výšina|ap||||||wq|1ba|mo
+Apartmány u lyžařského vleku|ap||||||11c|1el|mo
+Bouda Jiřinka|ch||||||11x|1e6|mo
+Chata Kábrtova Bouda|ch|||Horská 190|54225||14v|151|mo
+Chata U Kohouta|ch||||||z8|17z|mo
+Horské Apartmány Zlatá Vyhlídka|ap||||||yy|188|mo
+Ludvikova bouda|ch||||||11a|1ac|mo
+Zinneckerovy Boudy|ch||||||142|193|mo

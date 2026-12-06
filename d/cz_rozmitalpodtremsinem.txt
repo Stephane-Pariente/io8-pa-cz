@@ -1,0 +1,5 @@
+@cz_rozmitalpodtremsinem|49.5|13.7|cz|Rožmitál pod Třemšínem
+Panský dům|ah||20|Náměstí 22|||sk|19i|o
+Hotel U bílého lva|h|3||Havlíčkova 178|26242||sk|1a1|o
+Podmlýnská 232|mh|||Podmlýnská 232|||se|1b6|o
+U stadionu|ah||||||sw|1bz|o

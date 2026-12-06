@@ -1,0 +1,5 @@
+@cz_frydlant|50.8|14.9|cz|Frýdlant
+Antonie hotel|h|4|23|Zelená 905|46401||ze|1cg|o
+Na Rozcestí|mh||5|Lužická 789|46401||yu|1gh|o
+Na Bidýlku|mh|||Poustka 1|||181|12y|o
+Penzion Ema|mh||||||ys|1ev|o

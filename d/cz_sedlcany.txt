@@ -1,0 +1,9 @@
+@cz_sedlcany|49.5|14.2|cz|Sedlčany
+Florián|h||11|náměstí T. G. Masaryka 167|26401||184|1qk|o
+Penzion BOWLING Sedlcany|mh||||||18s|1q7|o
+Penzion Cholín|mh||||||1os|zy|o
+Penzion Jana|mh||||||18h|1qc|o
+Penzion Pavel Vystyd|mh||||||191|1qx|o
+Turistická ubytovna|ah||||||183|1rm|o
+Turistická ubytovna|ah||||||16c|1s2|o
+Židovna|mh||||||wm|1gk|o

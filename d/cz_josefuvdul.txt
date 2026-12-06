@@ -1,0 +1,10 @@
+@cz_josefuvdul|50.6|15.1|cz|Josefův Důl
+Chata Peklo|mh||||||1i6|ye|o
+Chata Čert|mh||||||1gz|wx|o
+Hostinec a penzion U Elišky|mh||||||1f4|13h|o
+Hotel Peklo|h||||||1h6|wz|o
+Hotel Perla Jizery|h||||||1g6|vr|o
+Hotel v Nebi|h||||||1g6|yd|o
+Pension Ráj|mh||||||1fb|13m|o
+Vila Ašika|mh||||||1co|12u|o
+Horská chata Bludička|ch|||Dolní Maxov 256|46844||1di|11u|mo

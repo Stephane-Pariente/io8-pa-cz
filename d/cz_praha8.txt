@@ -1,0 +1,19 @@
+@cz_praha8|49.9|14.3|cz|Praha 8
+B&B Prague-City Hotel|h|3|160|Prvního pluku 29|18600||1hh|13c|o
+Penzion Koráb|mh||8||||1nc|1ae|o
+A1 Hotel|ah||||||1ki|1dv|o
+Aaron|h|||Křižíkova 173/42|18600||1hj|16f|o
+Fitzgerald|h|||Vítkova 151/26|18600||1hc|14b|o
+Galerie Royale|h|||Křižíkova 331/87|18600||1hn|16j|o
+Hotel Adeba|h|3|||||1gv|15s|o
+Hotel Jerabek|h|||Primátorská 4|180 00||1mj|1br|o
+Hotel Royal Prague|h|||Thámova 688/36|186 00||1i2|165|o
+Hotel Čechie Praha|h|4|||||1ih|1b2|o
+Olympik Artemis|h|||U Sluncové 14|18676||1j3|1be|o
+Olympik Tristar|h|||U Sluncové 71/14|18600||1j8|1be|o
+Pension BERG|mh||||||1ow|1b9|o
+Pension Florenc|mh||||||1hh|13x|o
+Penzion Andre|h||||||1le|1dr|o
+Pulse8|h|||Sokolovská 54/112|18600||1i1|16w|o
+Seven Wishes|h|||Vítkova 265/14|18600||1h1|14h|o
+Zastávka Meteor|ah||||||1m0|1al|o

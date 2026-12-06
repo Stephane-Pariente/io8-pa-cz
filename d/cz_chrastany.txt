@@ -1,0 +1,8 @@
+@cz_chrastany|49.1|17.3|cz|Chrášťany
+Hotel Morava|h||||||vo|1nr|o
+Jezerka|mh||||||yt|1mn|o
+Motel Jerry|mo||||||1lc|1dq|o
+Společenský dům - Baťov|h|3|||||vx|1n0|o
+Ubytovna Hulín|ah||||||1ps|19z|o
+Ubytovna Morava|ah||||||vl|1ns|o
+Apartmán Hulín|ap|||Chrášťany 28|76824||1j7|1hn|mo

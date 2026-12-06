@@ -1,0 +1,4 @@
+@cz_zabori|49.6|15.9|cz|Záboří
+Hotel Hornička|h||||||1kx|1o2|o
+Farma pod kopcem|ch||||||1bw|1cl|mo
+Ubytování|ch|||67|53944||1hf|1kl|mo

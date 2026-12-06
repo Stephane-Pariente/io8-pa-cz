@@ -1,0 +1,18 @@
+@cz_kuncicepodondrejnikem|49.4|18.1|cz|Kunčice pod Ondřejníkem
+Penzion u Tabášků|mh||7|Kunčice pod Ondřejníkem 460 460|739 13||15n|1d5|o
+H-Resort|mh||||||15g|1ey|o
+Hotel Jiskra|h|2|||||xv|1tc|o
+Hotel Čeladenka|h||||||ux|1ut|o
+Karolina|mh||||||115|1jr|o
+Krkoška|mh||||||14t|1f0|o
+Miura|h||||||11k|1r5|o
+Obora|mh||||||10k|1yj|o
+Penzion Jurášek|mh||||||yp|1ky|o
+U Holubů|h||||||uf|1uu|o
+Vlčárna|mh||||||1a0|1tj|o
+Wellness & Restaurace U-Fandy|mh||||||1j5|1j9|o
+YURA Hotel Čeladná|h||||||15a|1tv|o
+Chata na Ploštině|ch||3||||vw|1sg|mo
+Chalupa Maruška|ch||||||wg|1ug|mo
+Chata Dukla|ch||||||w2|1ul|mo
+Hôtel (nom non renseigné)|h||||||15a|1f3|mo

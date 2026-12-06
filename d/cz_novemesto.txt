@@ -1,0 +1,16 @@
+@cz_novemesto|49.7|12.8|cz|Nové Město
+Stará myslivna|mh||5|34|41781||7p8|6w8|o
+Anton|h|||90|36301||56b|sk|o
+Apartmany BB|mh||||||16r|18az|o
+Dakol|h|3|||||1kg|18al|o
+Dvůr Olšiny|h||||||1d4|183z|o
+Farma Wenet|mh||||||6qo|rd3|o
+Hostel Orange|ah|||Václavské náměstí 781/20|11000||2yd|cjd|o
+Hotel Manor House|h|||Vančurova 67|55001||6sy|r95|o
+Hotel Veba|h||||||6te|r8g|o
+Koleje Slezká univerzita|ah|||Na Vyhlídce 1079/1|73506||1aq|186o|o
+Lázně Darkov, a.s.|h|||Čsl. armády 2954/3|73312||1ag|18gl|o
+Penzion|mh||||||6tg|r9s|o
+Sporthotel Můstek|h||||||58d|yk|o
+U Pitašů|mh||||||6rz|rvb|o
+Zámeček Petrovice|h|||Slovenska 2905 49|73301||1k3|18dl|o

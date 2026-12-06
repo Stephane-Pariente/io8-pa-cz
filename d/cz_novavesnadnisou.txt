@@ -1,0 +1,8 @@
+@cz_novavesnadnisou|50.5|15.1|cz|Nová Ves nad Nisou
+Majak|mh|||ev.580|46827||1qt|v0|o
+Penzion Stará Školka|h||||||1r6|v7|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1hv|11v|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1hp|11c|mo
+Chalet (nom non renseigné)|ch|||ev.601|46827||1p6|zm|mo
+Chalet (nom non renseigné)|ch||||||1on|12q|mo
+Penzion Aron|ch|||Jelení kout ev.112|||1oo|140|mo

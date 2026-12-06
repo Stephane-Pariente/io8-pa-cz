@@ -1,0 +1,5 @@
+@cz_lanskroun|49.8|16.5|cz|Lanškroun
+Hotel Forea|h||||||vt|vf|o
+Martina|mh||||||v3|up|o
+Rubyk|h|3||Krátká 193|56301||tk|sv|o
+Maison d'hôtes (nom non renseigné)|mh||||||ve|vq|mo

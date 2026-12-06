@@ -1,0 +1,40 @@
+@cz_pardubice|49.8|15.6|cz|Pardubice
+Arnošt|h||||||1sj|1cz|o
+Birdie|mh|||Hlaváčova 392|53002||1sh|1c8|o
+Hotel 100|h||||||1ui|1dh|o
+Hotel Atrium|mh|||Smilova|||1t5|1c6|o
+Hotel Euro|h|||Jiráskova 2781|53002||1sl|1e9|o
+Hotel Kristl|h|2|||||1tc|1gi|o
+Hotel MRÁZEK|h||||||1up|1e1|o
+Hotel Trim|h|||Semtínská 56|53353||20p|176|o
+Hotel Zámecká 17|h||||||1um|1dp|o
+Hotelový Dům Pardubice|h|||Bělehradská 458|53009||1wq|19h|o
+Kostelní 102|mh||||||1ui|1dj|o
+Na Náměstí|mh||||||21p|1wz|o
+Pension Austria|h|||Smilova 312|530 02||1t9|1cp|o
+Pension Podkova|h|||Smilova 335|53002||1t3|1bn|o
+Penzion 2727|mh||||||1t4|1cf|o
+Penzion Cafe City|h|||Hronovická 708|53002||1su|1c3|o
+Penzion City|mh|||Hronovická 708|53002||1su|1c2|o
+Penzion Fajn|mh|||Žižkova 770|53006||1qv|yd|o
+Penzion Hacienda Ranchero|mh||||||1to|1ci|o
+Penzion Hůrka|mh|||Hůrka 164|53002||1xv|1n0|o
+Penzion Jasopa|mh|||Průmyslová 560|53003||1qj|1j5|o
+Penzion Na Sklepích|mh||||||17i|1fv|o
+Penzion Skylark|mh|||Teplého 1673|53002||1r3|1ak|o
+Penzion a restaurace Šenk|mh||||||1ot|1bq|o
+Penzion ve Staré škole|mh||||||21l|1yl|o
+Pod Vinicí|mh||||||1rn|1ea|o
+U zlatého anděla|h||||||1un|1dq|o
+Ubytovna|ah||||||1r3|188|o
+Ubytování TCV Pardubice s.r.o.|mh|||Brožíkova 550|53009||1ve|14s|o
+Ubytování U Blažků|mh||||||21l|1x9|o
+Ubytování v Pardubicích|ah||||||1sf|1gp|o
+Zlatá štika|h||||||1uj|1f7|o
+Apartmens VÍNO HRUŠKA|ap||||||1uu|1e2|mo
+Chalet (nom non renseigné)|ch||||||1qt|ub|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1rx|2fn|mo
+Maison d'hôtes (nom non renseigné)|mh||||||26p|24v|mo
+Ubytovna U Trojice|ap||||||1sj|14d|mo
+Ubytování Demokratické Mládeže 2704|ap|||Demokratické mládeže 2704|53002||1p6|19x|mo
+Vila Justyna|ap||||||1rj|1lw|mo

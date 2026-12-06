@@ -1,0 +1,6 @@
+@cz_rokycany|49.6|13.4|cz|Rokycany
+Hotel Bílý lev|h|3||Malé náměstí 107|33701||136|1j5|o
+Hotel Corso|mh|3||Palackého 175|33701||13g|1hm|o
+Motel K|h|||Nad Husovými sady 1158|33701||16n|1h9|o
+No. 1|mh|||Jiráskova 1|33701||135|1ja|o
+Penzion Le&my|mh||||||10p|1g3|o

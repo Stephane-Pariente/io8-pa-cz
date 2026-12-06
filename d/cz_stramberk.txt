@@ -1,0 +1,17 @@
+@cz_stramberk|49.4|17.9|cz|Štramberk
+Dolní Dvůr|mh||4||||134|1ie|o
+Chaloupka pod náměstím|mh|||Dolní Bašta 254|74266||1gx|1oe|o
+Gong|h||||||1gc|1pg|o
+Hotel Olympia|h||||||1iz|1vv|o
+Hotel Roubenka|h|||Dolní 327|74266||1gf|1mz|o
+Hotel Stadion|h|2|||||1hq|1w5|o
+Hotel Štramberk|h|||Náměstí 8|74266||1h2|1od|o
+Interhotel Tatra|h||||||1j9|1vs|o
+Josef Petráš|mh|||Zauličí 242|74266||1gz|1on|o
+Penzion pod Bílou horou|h||||||1j7|1v0|o
+Stará škola|mh||||||1ha|1oo|o
+Tatra Hotel|h||||||1j8|1vr|o
+Ubytování U Tížků|mh|||Horní Bašta 309|74266||1h0|1oe|o
+Ubytování V Podhradí|mh|||Dolní Bašta 366|74266||1gy|1nf|o
+ubytovna U Matesa|mh||||||1g6|1uf|o
+Šipka|h||||||1h9|1o9|o

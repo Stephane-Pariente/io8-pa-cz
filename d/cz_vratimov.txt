@@ -1,0 +1,6 @@
+@cz_vratimov|49.6|18.1|cz|Vratimov
+Art Tower|mh||3|Frýdecká 1188|73932||185|1nw|o
+Hotel Vratimov|h||||||19r|1ld|o
+Penzion Anet|mh||||||1cn|1pp|o
+Šindlerův dvůr|mh||||||11f|11v|o
+Maison d'hôtes (nom non renseigné)|mh||||||16k|1ub|mo

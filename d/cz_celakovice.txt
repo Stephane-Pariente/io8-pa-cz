@@ -1,0 +1,11 @@
+@cz_celakovice|50.0|14.5|cz|Čelákovice
+Hotel Sportcentrum|h||40||||1gq|160|o
+Hotel Bohemia|h||||||1in|1dc|o
+Na Zápské|mh||||||1dj|1b8|o
+Paganini|h||||||1fr|18e|o
+Penzion na Americe|mh||||||tv|1ly|o
+Tříška|h||||||1d6|1bv|o
+hotel Garni Jizera|h||||||1le|1we|o
+Auberge de jeunesse (nom non renseigné)|ah||||||181|1ur|mo
+Hôtel (nom non renseigné)|h|||Toušeňská|25088||18r|1t6|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1fw|17x|mo

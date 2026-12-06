@@ -1,0 +1,37 @@
+@cz_malenovice|49.4|18.2|cz|Malenovice
+Hotel Beltine|h|4|36||||zz|1d8|o
+Green Inn|h||30||||15s|194|o
+Hotel Freud|h||20||||12l|1hf|o
+Zlatý orel|h|4|20||||z0|1m8|o
+Penzion PALMA|mh||4||||1gv|173|o
+Babí vrch|mh||||||1g9|18h|o
+Chata Ostrá|mh||||||16k|1h8|o
+Chata P.O.M.A|h||||||19p|1pi|o
+Chata pod Lysou|mh||||||1be|1kx|o
+Horský hotel Liptov|h||||||114|1kd|o
+Hospoda Pod Borovou - ubytování|mh|||333|73911||1e2|1ij|o
+Hotel Beskyd|h||||||1hs|18b|o
+Hotel KAM Malenovice|h||||||1cb|1my|o
+Hotel Ondráš|h||||||15i|1kj|o
+Hotel Petr Bezruč|h|3|||||1a9|1qp|o
+Odra|h||||||11t|1gs|o
+Penzion Florián|mh||||||10p|1h8|o
+Penzion Marta|mh||||||193|1g9|o
+Penzion Mazák|mh||||||yd|1ja|o
+Penzion Sluníčko|mh|3|||||14f|1ku|o
+Penzión Harcovna|mh||||||1eo|1al|o
+Rajská bouda|h|3|||||1cf|1ko|o
+Rekreační centrum Sepetná|h|3|||||15k|1ks|o
+U Pacošů|mh||||||1ey|1no|o
+penzion Merlin|mh||||||1hl|188|o
+Chalupa u Šance|ch||4||||yc|1jk|mo
+Roubenka pod Lysou|ch||3||||1be|1lp|mo
+Chata Měsíček|ch||2||||14i|1kz|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||15d|1fx|mo
+Chalet (nom non renseigné)|ch||||||15l|1k5|mo
+Chalet (nom non renseigné)|ch||||||15g|1fv|mo
+Chalet (nom non renseigné)|ch||||||1bk|1l2|mo
+Chalet (nom non renseigné)|ch||||||104|1dp|mo
+Chata Kaplička|ch||||||175|1f8|mo
+Jízdárna|ap||||||18s|1qz|mo
+Rekreační středisko Skalka|ch||||||yy|1fv|mo

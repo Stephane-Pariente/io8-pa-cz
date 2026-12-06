@@ -1,0 +1,5 @@
+@cz_srbsko|49.8|14.0|cz|Srbsko
+Elma|h|3||V Chaloupkách 179|26718||11u|11l|o
+U Berounky|h|||K Přívozu 32|26718||125|112|o
+U Kapličky|mh|||Svatojanská 209|26718||120|11a|o
+U Lva|mh|||V Chaloupkách 29|26718||11z|11e|o

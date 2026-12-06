@@ -1,0 +1,53 @@
+@cz_mikulov|48.7|13.6|cz|Mikulov
+Hotel Golf Garni|h||13||||s1|nh5|o
+Boutique Hotel Tanzberg|h||||||u2|nfc|o
+Boutique Hotel Templ|h||||||t9|new|o
+Bárta|mh||||||u9|nfo|o
+Gulliver|mh||||||sn|ney|o
+Hostel Králíkarna|ah||||||tp|ng3|o
+Hotel Bonsai|h|||Republikánské obrany 10|69201||s7|ne3|o
+Hotel Cepín|h|||47|41901||fcf|x2|o
+Hotel Eliška|h|||22. dubna 1000/28|69201||t2|ney|o
+Hotel Galant|h||||||tz|ngp|o
+Hotel Marcinčák|h|3||K Vápence 69|69201||tb|nck|o
+Hotel Maroli|h|3||K Vápence 609|69201||tr|nd0|o
+Hotel Ryzlink|h||||||sc|ni1|o
+Hotel Réva|h||||||ty|ng4|o
+Hotel Venuše|h||||||ue|nhd|o
+Hotel Zámeček|h|3||K Vápence 1209/6|69201||ti|nc8|o
+Jako doma|mh||||||to|ngu|o
+Jola|mh||||||u6|nfh|o
+Kiwi|mh||||||rw|ngy|o
+Mikuláška|mh|||118|41901||ffc|x2|o
+Motel Eldorado|mo||||||ul|nda|o
+Pension Baltazar|h|3||Husova 308/44|||tc|ney|o
+Pension Crhan|mh|||Hliniště 1469/25|69201||vl|nhk|o
+Pension Falkom|mh|||Hliniště 1470/27|69201||vm|nhi|o
+Pension Hana Buřitová|mh|||Na Jámě 404/61|69201||uz|ngy|o
+Pension Mikulov|mh|||Na Jámě 116/28|69201||um|ngi|o
+Pension Mikuláš|h|||Růžová 28|41901||fc2|y6|o
+Pension U Sv. Jana|mh|||U Lomu 469/2|69201||va|nhr|o
+Pension U krbu|mh|||55|41901||fck|ww|o
+Pension Čížek|mh||||||s4|ndn|o
+Penzion Euro|mh|||Pavlovská 571/76|69201||vd|ni6|o
+Penzion Fontána|mh||||||st|nf5|o
+Penzion Garni - U sv. Urbana|mh||||||tt|ngm|o
+Penzion Hubert|mh|||Na hlavní 92|41901||fcd|x3|o
+Penzion Libuše|mh||||||v6|nhn|o
+Penzion Moravia|h||||||u0|ngc|o
+Penzion Mušketýr|mh||||||sj|nev|o
+Penzion Panorama, s.r.o.|mh|||Hliniště 1528/9|69201||vj|nhv|o
+Penzion Pod Platanem|mh|||Pod Platanem 15|69201||si|nfq|o
+Penzion Pod Vinici|mh||||||un|nhu|o
+Penzion Růže|mh|||Lidická 1270/10|69201||uz|ngl|o
+Penzion U kocoura|mh|||Pavlovská 477/75|69201||v1|nhf|o
+Penzion U Žabáka|mh||||||t9|nfw|o
+Slávia|mh||||||uk|ner|o
+U Havranů|mh||||||s4|nfy|o
+U Hořáků|mh||||||f1y|vk|o
+Ubytovna ZŠ Mikulov|ah||||||sn|nee|o
+Vitiška|mh|||114|41901||ffb|wt|o
+Zahrada|ah|||Gagarinova 1616/9|69201||vm|neu|o
+Zuzana Šťastná - Rodinný penzion|mh||||||ui|ngl|o
+vila Kiwi|mh||||||rv|nh4|o
+Ubytovani Lila|ap||||||u4|nh0|mo

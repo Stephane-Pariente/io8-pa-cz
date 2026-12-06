@@ -1,0 +1,15 @@
+@cz_vsetin|49.1|17.7|cz|Vsetín
+Dům nad Pržnem|mh||||||288|1tf|o
+Ho Ra|mh||||||20w|1hl|o
+Hospoda Kameňak|mh||||||1l7|1zz|o
+Hotel Britannia|h|||Žerotínova 923|75501||1tl|29m|o
+Hotel Magistr|h||||||1ul|29d|o
+Hotel Sirákov|h||||||1c6|1l1|o
+Hotel Vsacan|h||||||1tt|29s|o
+Kamu|h||||||1un|27n|o
+Kapka Resort|h||||||1ml|23f|o
+Nová radnice|h||||||1v2|2b6|o
+Pančava|h||||||1uf|29o|o
+Penzion Janová|mh||||||1ms|2h0|o
+Penzion Salis|h||||||1h9|1qi|o
+Penzion U Hromadů|mh||||||1mw|2gv|o

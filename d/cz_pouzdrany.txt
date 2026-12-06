@@ -1,0 +1,6 @@
+@cz_pouzdrany|48.8|16.4|cz|Pouzdřany
+Hotel Termal|h||||||sy|1dm|o
+Hotel Termal Mušov|h||||||t0|1dq|o
+Penzion Vinný Tunel|mh|||Sklepní 23|69126||102|1qc|o
+Penzion Vrkoč|mh||||||xe|17s|o
+Penzion pod vinohrady|mh||||||10c|20l|o

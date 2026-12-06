@@ -1,0 +1,11 @@
+@cz_kremesnik|49.2|15.1|cz|Křemešník
+Apartmány kocourek|mh||6||||1z3|1ol|o
+Farma Rybníček|mh||3||||215|1kc|o
+Beachwell|mh||||||1tc|ty|o
+Hotel Křemešník|h|||4|39301||1kh|1qi|o
+Hotel Slávie - Pelhřimov|h||||||1s0|yc|o
+Penzion Hory|mh||||||1kr|1h3|o
+Penzion Tichý mlýn|h||||||1xg|10f|o
+penzion U Zmátlů|mh||||||1hu|1rx|o
+ubytování na farmě|mh||||||1nn|1ic|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1si|yu|mo

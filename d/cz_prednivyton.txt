@@ -1,0 +1,6 @@
+@cz_prednivyton|48.5|14.0|cz|Přední Výtoň
+Barborka|h||||38273||10k|1b3|o
+Hotel Aktiv|mh||||||ze|1b2|o
+Hotel Svaty Tomáš|h|||Svatý Tomáš 121|38273||12v|sz|o
+Apartman Diana|ch|||154|38273||11d|1bg|mo
+Apartmány Bella Vista Lipno|ap|||Frýdava 181|38273||17g|18o|mo

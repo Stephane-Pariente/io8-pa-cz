@@ -1,0 +1,16 @@
+@cz_pastviny|49.9|16.3|cz|Pastviny
+Adamku|mh||||||1l9|2fb|o
+Chalupa pod Adamem|mh||||||1l3|2hr|o
+Chata Bublacka|h|||Pastviny 15|||1iq|20q|o
+Hotel na Zámku|h||||||11o|1jb|o
+Otmarka|ah||||||19l|2hi|o
+Penzion Pastviny|h||||||1en|22n|o
+Restaurace a penzion U Forchů|h||||||10p|1lo|o
+Wellness Apartmány Pastviny|ap||15|56|56401||1hf|1ze|mo
+Babeta|ch||||||1e7|213|mo
+Bobík|ch||||||1e6|214|mo
+Chalet (nom non renseigné)|ch||||||1eb|21e|mo
+Chalet (nom non renseigné)|ch||||||1dh|20i|mo
+Chata|ch||||||1cs|22j|mo
+Hôtel (nom non renseigné)|h||||||xu|1si|mo
+Lesovna|ch||||||1a7|2me|mo

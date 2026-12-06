@@ -1,0 +1,13 @@
+@cz_dolnihedec|49.9|16.6|cz|Dolní Hedeč
+Adlerberg|mh||||||1fe|1a1|o
+Apartmány Brychovi|mh||||||1js|1kj|o
+Beseda|h||||||1f9|189|o
+Chalupa u pramene|mh|||49|56169||1fm|1ec|o
+Falta|mh||||||1f5|18b|o
+Penzion Na Červeném Potoce|mh||||||1jy|1k6|o
+Penzion V aleji|mh||||||1ea|1aj|o
+Poutní dům|h||||||1cr|1ev|o
+U Divočáka|mh||||||1fc|17u|o
+Chata Dalibor|ch||||||1c1|1fm|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1fk|1ee|mo
+Pod Hůrkou|ap||||||1f7|1a7|mo

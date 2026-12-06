@@ -1,0 +1,5 @@
+@cz_prelouc|49.9|15.4|cz|Přelouč
+Hotel Fontána|h|||Pardubická 1422|53501||12e|17r|o
+Penzion Na Hrázi|mh||||||uh|1pd|o
+Chalet (nom non renseigné)|ch||||||w6|1c4|mo
+Hôtel (nom non renseigné)|h||||||126|190|mo

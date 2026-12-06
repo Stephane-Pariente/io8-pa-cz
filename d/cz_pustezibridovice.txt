@@ -1,0 +1,5 @@
+@cz_pustezibridovice|49.9|16.8|cz|Pusté Žibřidovice
+Na Trojce|h|3|21|3|78823||1g4|1lo|o
+Chata Anna Potůčník|mh||||||19m|1cz|o
+Diana|h||||||11z|1o3|o
+Pekařov|mh||||||1d6|1pn|o

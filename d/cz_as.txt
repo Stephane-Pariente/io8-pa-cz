@@ -1,0 +1,6 @@
+@cz_as|50.1|12.0|cz|Aš
+Hotel Goethe|h||||||vo|1ik|o
+Mondeso|h|||Selbská 2722|35201||vq|1ba|o
+Penzion & Restaurace Sokolovna|mh||||||11x|1bo|o
+Hôtel (nom non renseigné)|h|||Pivovarská|35201||y4|1h4|mo
+Ubytování Dukelská|ap|||Dukelská 4|35201||xp|1hv|mo

@@ -1,0 +1,5 @@
+@cz_valasskabystrice|49.3|17.9|cz|Valašská Bystřice
+Bar a Penzion Na Hřišti|mh|||Valašská Bystřice 614|75627||ui|1nq|o
+Penzion U Bušů|mh||||||wt|14e|o
+Horská chata Búřov|ch||||||uc|1jc|mo
+Maison d'hôtes (nom non renseigné)|mh||||||wk|12b|mo

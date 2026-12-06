@@ -1,0 +1,19 @@
+@cz_frymburk|48.5|14.0|cz|Frymburk
+Fontána Hrdoňov|h||||||1e1|108|o
+Hostel Sport|ah|||ev.33|38279||191|19p|o
+Hotel Maxant|h|3||80|38279||18x|19z|o
+Hotel Vltava|h|4||45|38279||18o|19z|o
+Hotel leyla|h||||||183|1bg|o
+Pension Axiom|mh||||||1gl|y8|o
+Pension Náměstí 10|mh|||10|38279||18s|1a8|o
+Pension U Kostela|mh|||40|38279||18i|1a2|o
+Penzion Florián|mh|||L.c. Tomášská 251|38279||199|1at|o
+Penzion Kovářov|mh||||||1gr|yf|o
+Penzion Stará Skola|mh|||36|38279||18c|19w|o
+Villa Frymburk|mh|||240|||19f|1c1|o
+Wellness Hotel Frymburk|h|||Frymburk 140|382 79||1am|19g|o
+Apartmány U jezera|ap||||38279||18b|19v|mo
+Hôtel (nom non renseigné)|h||||||18d|19z|mo
+Maison d'hôtes (nom non renseigné)|mh||||||18w|1a7|mo
+Otre|ap|||12|38279||18q|1a9|mo
+Restaurace Pohoda|ap|||Náměstí 7|||18w|1a8|mo

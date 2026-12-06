@@ -1,0 +1,3 @@
+@cz_sokolov|50.0|12.5|cz|Sokolov
+Parkhotel Sokolov|h|||Husovy sady 2044|35601||1dd|149|o
+Penzion PIANO & Apartment Sokolov|mh|||Staré náměstí 35|35601||1ec|12r|o

@@ -1,0 +1,13 @@
+@cz_turnov|50.4|15.0|cz|Turnov
+Bartošova pec|mh||||||1q6|17f|o
+Bohemia Inn Hotel|h|3||5. května 63|51101||1g9|189|o
+Grill restaurant a penzion U Medvěda|mh||||||1h6|1ew|o
+Hotel Karel IV.|h|||Žižkova 501|51101||1hk|191|o
+Hotel Korunní Princ|h|3||Hluboká 137|51101||1g0|17i|o
+Na Výšince|h|||Výšinka 459|51101||1f0|17r|o
+Penzion Eden|mh|||Palackého 179|51101||1fu|15t|o
+Penzion U svatého Jana|mh|||Hluboká 142|51101||1fy|17c|o
+V Údolí|mh||||||1ya|u1|o
+Věra Šulcová|mh|||Nádražní 1090|51101||1h4|10j|o
+Apartments Šimákova Vila|ap|||Skálova 465|51101||1gp|17u|mo
+Apartmány Bejby Turnov|ap||||||1hg|193|mo

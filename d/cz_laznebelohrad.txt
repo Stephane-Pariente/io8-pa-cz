@@ -1,0 +1,5 @@
+@cz_laznebelohrad|50.3|15.4|cz|Lázně Bělohrad
+Penzion Petra|mh||3|náměstí K. V. Raise 11|50781||105|1ep|o
+Hotel u Kapra|h|||Náměstí K. V. Raise 115|50781||10e|1et|o
+Restaurace Bohumilka|h|||Lázeňská 177|50781||zy|1fj|o
+Sarmo|mh|||T. G. Masaryka 286|50781||zr|1en|o

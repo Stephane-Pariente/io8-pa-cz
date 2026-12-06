@@ -1,0 +1,6 @@
+@cz_petrvald1petrvald|49.6|17.9|cz|Petřvald 1-Petřvald
+Hotel Palfrig|h|4|22||||xm|28s|o
+Hotel Brušperk|h|3|12||||rs|2i3|o
+Hotel Sýpka|h|||181|74260||u6|1ze|o
+Penzion Florian|mh||||||15p|2c3|o
+Turistická ubytovna Kotvice|ah||||||sq|1i7|o

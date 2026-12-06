@@ -1,0 +1,7 @@
+@cz_chodskyujezd|49.6|12.4|cz|Chodský Újezd
+Garni Hotel|h||||||1ht|1r5|o
+Park Hotel Tachov|h||||||1iv|1s2|o
+Penzion Obora|mh||||||1ni|14i|o
+Penzion U Bernardýna|mh|||57|34815||1ww|1q8|o
+Hôtel (nom non renseigné)|h||||||1jv|1s3|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1sa|1dt|mo

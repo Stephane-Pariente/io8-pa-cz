@@ -1,0 +1,5 @@
+@cz_dolniujezd|49.4|17.3|cz|Dolní Újezd
+Hotel Horse Riding|h||||||14c|12m|o
+MonTexas|mo|||52|75125||18f|1li|o
+Penzion Myslivna|mh||||||1dm|1d5|o
+Restaurace na Náměstí|mh||||||1dp|1f1|o

@@ -1,0 +1,37 @@
+@cz_praha5|49.9|14.2|cz|Praha 5
+White House|h|3|28||||17r|1am|o
+Akát Pension|mh||||||194|1m6|o
+Angelis|h|||Pivovarská 597/5|15000||1an|1lw|o
+Angelo Hotel Prague|h|4||Radlická 3216/1g|15000||1be|1jz|o
+Aparthotel City 5|h|||Vltavská 667/11|15000||1b4|1li|o
+Aparthotel Nitsch|h||||||16q|13n|o
+Augustus et Otto|h||||||1bi|1m7|o
+Botel Admirál|h|||Hořejší nábřeží 1714/13|15000||1bg|1mp|o
+Botel Vodník|mo|2|||||19a|1mr|o
+Hotel Anette|h|||Svornosti 28|15000||1bt|1lz|o
+Hotel Coubertin Garni|h|3|||||1dq|1fe|o
+Hotel Energie|h||||||1ap|zz|o
+Hotel General|h|||Svornosti 1143/10|15000||1bb|1m4|o
+Hotel Golf|h|||Plzeňská 103/215c|15000||1ae|148|o
+Hotel Herrmes|h||||||176|1bm|o
+Kavalír|h||||||1b6|1bn|o
+Klamovka|ah||||||1b7|1dw|o
+La Boutique|h|||Vltavská 728/9|15000||1b5|1lk|o
+Mamaison Riverside Hotel|h|||Janáčkovo nábřeží 1115/15|||1cg|1m1|o
+Motel grado|mo|||Mezi Lány 504/15|15800||161|1av|o
+Nová Hospoda|mh|||Butovická 24/64|15800||16d|18k|o
+Onefam Arbes Hostel Prague|ah|||Arbesovo náměstí 258/6|15000||1cx|1kv|o
+Penzion Velká Ohrada|mh|||Ohradské náměstí|||11x|118|o
+Popelka|h||||||1ay|1fe|o
+Rambousek|h||||||19p|1i5|o
+Rezidence Santoška|h|||U Santošky 20|15000||1an|1jf|o
+Rooms 5|h||||||16o|13o|o
+Starý pivovar|h||||||1ad|104|o
+U Martina|h||||||1d4|1kj|o
+Volcano complex|h||||||14c|143|o
+Zleep Hotel Prague|h|||Radlická 366/156|15000||17e|1dw|o
+St.Terezie - Baroque Residence apartment|ap||2|U Pernikářky 2a|15000||1cm|1er|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||164|ys|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||15s|yc|mo
+Honest Apartments|ap|||Strakonická 1856/11|||19n|1mf|mo
+Riverside Appartments|ap|||Janáčkovo nábřeží 19|150000||1cv|1lw|mo

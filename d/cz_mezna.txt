@@ -1,0 +1,11 @@
+@cz_mezna|50.7|14.1|cz|Mezná
+Apartmány Petra|ah|||Mezná 28|40717||1aj|1jb|o
+Hotel Hubert|h|||76|40502||1ai|1jy|o
+Hotel Mezní Louka|h||||||1c5|1oc|o
+Pension Nad Soutěskami|mh||||||1au|1io|o
+Penzion Na Vyhlídce|mh||||||1au|1ij|o
+The Forest Garden Hotel|h|||90|40502||1b2|1j9|o
+U Fořta|mh||||||1ca|1oa|o
+U Marešů|mh|||21|40502||1ay|1io|o
+Apartmány Celnice|ap||||||1ca|1om|mo
+Appartement touristique (nom non renseigné)|ap|||8|40502||1ad|1jb|mo

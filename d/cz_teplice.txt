@@ -1,0 +1,14 @@
+@cz_teplice|50.4|13.7|cz|Teplice
+Hotel Giovanni Giacomo|h|4|25|Vrchlického 1243/17|41501||1vh|11l|o
+Antonietta|h||||||1vc|12u|o
+Hotel Panorama|h|||U Panoramy 2959|41501||1us|169|o
+Hotel Paradies|h|||Laubeho náměstí 258/4|41501||1ud|10e|o
+Hotel Restaurant Aladdin|h|||Masarykova třída 159/72|41501||1wl|11f|o
+Lázeňský dům Florentini|mh||||||1vc|12w|o
+Manhattan|mh||||||1xl|131|o
+Miami|mh||||||1zs|sv|o
+Pivovar Monopol|h||||||1vd|109|o
+Prince de Ligne|h|4||Zámecké náměstí 136/8|41501||1u1|yn|o
+U Kozičky|mh|||Rooseveltova 262/11|||1tw|zt|o
+Zlatý Kříž|h|||Masarykova třída 2417/43|41501||1wd|10t|o
+Maison d'hôtes (nom non renseigné)|mh||||||1hw|1bk|mo

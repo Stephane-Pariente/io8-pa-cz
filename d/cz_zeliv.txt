@@ -1,0 +1,9 @@
+@cz_zeliv|49.3|15.0|cz|Želiv
+Váňův statek|mh||33||||119|1dh|o
+Ekofarma Křišťan|mh||||||1ee|154|o
+Gurmania|mo||||||12j|1j2|o
+Hotel klášter Želiv|h||||||1rs|1nd|o
+Hotel na Kocandě|h|3||4|39444||1r4|1o5|o
+Motel Farma|mo||||||18p|1vk|o
+Ubytovna u Pípalů|h||||||1nn|1dh|o
+Stodola Želiv|ap||||||1q3|1q8|mo

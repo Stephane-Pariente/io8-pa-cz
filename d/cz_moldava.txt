@@ -1,0 +1,8 @@
+@cz_moldava|50.5|13.5|cz|Moldava
+Moldavská Šatlava|mh||||||1pa|1e6|o
+Pension u studánky|mh|||ev.192|41781||1gq|1iz|o
+Penzion Florian|mh||||||1om|1gs|o
+Santén|h|||6|41781||1p0|1dc|o
+Holiday Home Moldava|ap||5|Moldava 158|41781||1pa|17m|mo
+Chata u Koníků|ap|||Moldava 157|41781||1p8|179|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1h4|1ie|mo

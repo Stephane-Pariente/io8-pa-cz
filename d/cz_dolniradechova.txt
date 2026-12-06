@@ -1,0 +1,12 @@
+@cz_dolniradechova|50.3|16.0|cz|Dolní Radechová
+Hotel Hron|h|4|16||||vq|1ba|o
+Pension Komfort Náchod|mh||2||||vq|1b5|o
+Apartmán Maršík|mh||||||xt|1ar|o
+Elko|h||||||ua|17l|o
+Hotel Tommy|h||||||101|1cj|o
+Penzion Tereza|mh|||Náchodská 269|54911||10v|17v|o
+Slavie|h||||||v8|19i|o
+U Beránka|h||||||wi|192|o
+U města Prahy|h||||||wd|18z|o
+Zimní stadion|h||||||tq|18u|o
+Zámecký hotel Náchod|h||||||xc|18l|o

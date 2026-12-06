@@ -1,0 +1,6 @@
+@cz_kokorin|50.3|14.4|cz|Kokořín
+Penzion Malba|mh||31|Kokořínský Důl 38|||125|1e9|o
+Milča|mh||5|Kokořínský Důl 54|||14z|1dj|o
+Kokořín|h||||||133|1ec|o
+U báby Šubrový|mh|||Kokořínský Důl 12|||zd|1d5|o
+Apartments Kokořín|ap||||||105|1ac|mo

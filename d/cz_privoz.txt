@@ -1,0 +1,11 @@
+@cz_privoz|49.7|18.1|cz|Přívoz
+Quality Hotel Ostrava City|h|4|185||||13i|1au|o
+AM Caffe|mh||||||1df|177|o
+Green Hotel|h||||||1ag|16j|o
+Hotel Max Šimek|h|||Nádražní 839/186|70200||15q|1bg|o
+Hotel-ISORA, s.r.o.|h||||||1ca|1f2|o
+Nikolas|h|3|||70200||14y|1dz|o
+Slezská zahrada|mh||||||1d4|1b7|o
+city-city|h||||||15v|1cn|o
+Vila Liběna|ap||||||1aq|19c|mo
+Vila Na Landeku|ap||||||1an|188|mo

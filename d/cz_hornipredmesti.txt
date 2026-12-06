@@ -1,0 +1,18 @@
+@cz_hornipredmesti|50.3|15.7|cz|Horní Předměstí
+Horal-trutnov|h||||||228|1iv|o
+Hostinec u Kopeckých|mh||||||21i|1pi|o
+Hotel Adam|h|4|||||206|1mz|o
+Hotel Alfa|h||||||20g|1kx|o
+Hotel Davídek|h|4|||||24q|1ig|o
+Hotel Nelly Kelly´s|h|4|||||20e|1mq|o
+Krakonoš|h|||Barvířská 41|54101||20m|1mh|o
+Patria|h||||||21m|1qj|o
+Penzion Jaroslav|mh||||||2bo|2as|o
+Penzion Kuželna|mh||||||21p|1qa|o
+Penzion Oáza|mh||||||1s8|xo|o
+Penzion Pohoda|mh|4|||||20t|1mp|o
+Penzion TADEÁŠOVY DOMKY|h||||||1ha|1gt|o
+Penzion U Skutilů|mh|||Tovární 292|54242||1ta|xn|o
+Restaurace a penzion Sokolovna|mh||||||210|1nl|o
+Trutnov Upa Valley hotel (Penzion Úsvit)|mh||||||208|1ri|o
+Apartmány Sklípek|ap||||||259|1vs|mo

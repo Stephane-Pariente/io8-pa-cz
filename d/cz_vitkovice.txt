@@ -1,0 +1,9 @@
+@cz_vitkovice|50.5|15.4|cz|Vítkovice
+Chata Mísečky|mh||||||1t4|1a7|o
+Horské zátiší|mh||||||1ti|1ak|o
+Hotel Jasmín|h|||280|51238||1el|zb|o
+Pension Jilemnická bouda|mh|||140|51238||1ti|1av|o
+Praha|h||||||1hl|107|o
+Wellnes Hotel IDOL|h|3|||||1tg|16w|o
+Chata Lom|ch||||||1tg|175|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1sf|159|mo

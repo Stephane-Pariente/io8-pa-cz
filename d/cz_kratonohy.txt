@@ -1,0 +1,4 @@
+@cz_kratonohy|50.0|15.5|cz|Kratonohy
+Motel Roudnice|mo||||||1bp|14h|o
+Motorest TIR|mo|||150|50324||1af|sc|o
+Svatby od srdce|mh||||||1bl|1ky|o

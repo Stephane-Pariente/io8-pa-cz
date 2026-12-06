@@ -1,0 +1,160 @@
+@cz_karlovyvary|50.0|12.7|cz|Karlovy Vary
+Grandhotel Pupp|h||228|Mírové náměstí 310/8|36001||1ov|1do|o
+Bristol Palace|h|4|57|Zámecký vrch 918/34|36001||1qm|1dq|o
+Karlsbad Grande Madonna|h|4|54|Moravská 2093/2a|36000||1pr|1fb|o
+Hotel Pavlov|h|4|38|I. P. Pavlova 71/9|36001||1rd|1dr|o
+Romania|h|3|32|Zahradní 948/49|36001||1rk|1ce|o
+Hotel Pilgrim|h|3|22|Krále Jiřího 40|36001||1rm|1bb|o
+Atlantic Palace|h|5|21|Tržiště 37/23|36001||1pt|1eq|o
+Hotel Tereza|h|4|17|Zámecký vrch 916/32|36001||1qs|1dz|o
+Rudolf II|h|3|17|Zahradní 29|36001||1ra|1cs|o
+Pension Lukas|mh||10|Slovanská 78|36018||1nb|ur|o
+Villa Vlasta|mh||5|Slovanská 239|36018||1na|uo|o
+ADDA Pension|mh|||Skalní 342/39|36007||1n3|10g|o
+Adria|h||||||1rs|19u|o
+Alisa|h|4||Mariánskolázeňská 301/1|36001||1p4|1du|o
+Ambiente|h|4|||||1pt|1fe|o
+Anglický dvůr|h||||||1qr|1d5|o
+Apartments Victoria|h|3|||||1s0|1bf|o
+Apartmán Mariánka|mh|||Mariánskolázeňská 37|36001||1op|1ew|o
+Apartmány 5. května|mh||||||1sb|1dv|o
+Apartmány Thalia|h|||Nová louka 5|36001||1pc|1ea|o
+Aphrodite Suite Hotel Karlovy Vary|h|||I. P. Pavlova 568/38|36001||1rw|1cp|o
+Astoria|h|||Vřídelní 92|36001||1qn|1er|o
+Boutique Hotel Corso|h|||Stará Louka 460/38|360 01||1pi|1e5|o
+Boutique Spa Hotel Aqua Marina|h|4||Vřídelní 3|36001||1qt|1eh|o
+Boutique Spa Hotel Saxonia|h|||Pod Jelením skokem 2168/6|36001||1q6|1ek|o
+Carlsbad Plaza|h|5||Mariánskolázeňská 25|36001||1oy|1ek|o
+Castle Hill Residence|h|||Zámecký vrch 2062/6a|36001||1q9|1er|o
+Chebský dvůr|h|||Tržiště 386/39|36001||1q2|1ep|o
+Diamant|mh|||Tyršova 4|36001||1q2|1gx|o
+Domov mládeže Karlovy Vary|ah|||Lidická 590/38|36001||1sl|1g6|o
+Dvořák Spa Hotel|h|4||Nová louka 11|36001||1pa|1e4|o
+EA Hotel Elefant|h|3||Stará Louka 30|36001||1pk|1ea|o
+EA Hotel Esplanade|h|3||Stará Louka 4|36001||1ps|1em|o
+EA Hotel Jessenius|h|3||Stará Louka 36|36001||1pj|1e7|o
+EA Hotel Mozart|h|3||Stará Louka 18|36001||1pp|1ei|o
+Embassy|h|4||Nová louka 21|36001||1p8|1dz|o
+Eurohotel Garni|h|||Stará Kysibelská 650/97|36001||1tl|1ie|o
+Europenzion|mh||||||1mn|z7|o
+Golden Key Boutique Hotel|h|4||Lázeňská 3|36001||1qd|1ev|o
+Grandhotel Ambassador Národní dům|h|||T. G. Masaryka 1028/24|36001||1rw|1b3|o
+Green Paradise|h|||Hamerská 147/3|||1ld|1bb|o
+Heluan|h|4||Tržiště 387/41|36001||1q4|1ep|o
+Hotel Bažant|h|3||Slovenská 576|36001||1mr|1cm|o
+Hotel Boston|h|3||Luční vrch 9|36001||1pn|1ea|o
+Hotel Bristol|h|||Sadová 2026/19|36001||1qr|1dg|o
+Hotel Concordia|h|||Zahradní 437/9|36001||1r3|1de|o
+Hotel Dvorana|h|||Chebská 394/44|36006||1ru|12l|o
+Hotel Ester|h|4||Tržiště 388/43|36001||1q5|1ep|o
+Hotel Ferdinadhof|h|||Moravská 200/28|36001||1pm|1fy|o
+Hotel Georgy House|h|4||Sadová 19|36001||1qo|1dk|o
+Hotel Imperial|h|||U Imperiálu 1212/18|36001||1p0|1fs|o
+Hotel Kavalír|h||||||1rw|1at|o
+Hotel Kolonada - Bristol Group|h|||I. P. Pavlova 77/6|36001||1r0|1ec|o
+Hotel Královská vila|h|||Zámecký vrch 766/30|36001||1qn|1dx|o
+Hotel Kučera|h|3||Stará Louka 375/2|36001||1pt|1en|o
+Hotel Lafonte|h|||Majakovského 707/29|36005||1td|16x|o
+Hotel Livia|h|||Zámecký vrch 1161/28|36001||1qj|1e3|o
+Hotel Maltézský Kříž|h|||Stará Louka 50|36001||1pe|1dy|o
+Hotel Millenium|h||||||1qg|10b|o
+Hotel Ontario garni|h|3||Zámecký vrch 422/20|36001||1qf|1ef|o
+Hotel Palatin|h|4||Lázeňská 16/10|36001||1qc|1es|o
+Hotel Petr|h|||Vřídelní 13|36001||1qq|1em|o
+Hotel Promenáda|h|4||Tržiště 31|36001||1py|1ep|o
+Hotel Růže|h||||||1ra|1e2|o
+Hotel Slovan|h|||Sadová 33|36001||1qn|1d8|o
+Hotel St. Joseph Royal Regent (I.)|h|4||Zahradní 7|36001||1r0|1dc|o
+Hotel St. Joseph Royal Regent (II.)|h|4||Zahradní 7|36001||1r5|1d7|o
+Hotel Thermal|h|||I. P. Pavlova 2001/11|36001||1rk|1d8|o
+Hotel Vítkova hora|h|||Olšová Vrata 59|360 01||1l2|1ij|o
+Hotel Čajkovskij|h|4|||||1qq|1cn|o
+Humboldt spa|h||||||1ra|1cv|o
+Interhotel Central|h|4||Divadelní náměstí 17|36001||1pg|1er|o
+Jean de Carro|h|4||Stezka Jeana De Carro 4|36001||1q2|1ff|o
+Kriváň|h||||||1qz|1dq|o
+Lázeňský dům Morava|h|3||Pod Jelením skokem 26|36001||1py|1eg|o
+Lázeňský hotel Sadový Pramen|h|||Mlýnské nábřeží 574/7|36001||1r4|1dy|o
+Malta|h||||||1r8|1e6|o
+Malé Versailles|h||||||1q6|1c8|o
+Mignon|h|||Sadová 1049/55|36001||1qf|1cu|o
+Olympia|h|4||Divadelní náměstí 43/5|36001||1pk|1eu|o
+Olympic Palace Spa Hotel|h|5|||||1qg|1e6|o
+Ostende|h|4||Stará Louka 60|36001||1pb|1ds|o
+Palacký|h|4||Stará Louka 40|36001||1ph|1e3|o
+Parkhotel Richmond|h|4||Slovenská 567/3|36001||1od|1h5|o
+Pension Anna|h||||||1qd|10z|o
+Pension Betty|mh|||Skalní 350/18|36007||1n5|109|o
+Pension Bonjour|mh|||Studentská 91/58|36007||1lj|yw|o
+Pension Daniela|mh|||Šikmá 153|36018||1nk|w7|o
+Pension Family|mh|||Tyršova 49/11|||1qa|1hb|o
+Pension Napoleon|mh|||Nová louka 24|36001||1p5|1du|o
+Pension Rainbow|mh||||||1vs|19d|o
+Pension Villa Hofmann|mh|||Libušina 1157/20|36001||1pc|1fx|o
+Penzion 33|ah|||Na Vyhlídce 690/33|36001||1qb|1g6|o
+Penzion Alena|mh|||Šikmá 163|36018||1ni|wa|o
+Penzion Amadeus|mh|||Ondřejská 1097/37|36001||1r4|1eh|o
+Penzion Apartma 27|mh|||K Přehradě 323/27|36007||1ku|10d|o
+Penzion Asila|h||||||1q8|1eo|o
+Penzion Beskyd|mh|||Lidická 362/9|36001||1s8|1eb|o
+Penzion Blanka|mh|||K Přehradě 332/23|36007||1ku|105|o
+Penzion EDEN|mh|||Pod Lesem 1777/9|36001||1p4|12f|o
+Penzion Fan|mh|||U Trati 57/5|36004||1v2|1dm|o
+Penzion Hestia|mh|||Stará Kysibelská 602/45|36001||1tx|1hh|o
+Penzion JAS|mh|||Pod Lesem 1773/3|36001||1p0|128|o
+Penzion Tašovice|mh|||Sopečná 58|36018||1nd|uj|o
+Penzion U Draka|mh|||Plzeňská 1483/31|36001||1pn|12t|o
+Penzion Villa Rosa|mh|||Na Vyhlídce 2064/22|36001||1qg|1fb|o
+Penzion Village|mh|||Čankovská 676/61|36005||1v2|169|o
+Praga|h||||||1qm|1cx|o
+Premium apartment|mh||||||1qn|1cy|o
+Prezident Luxury Spa & Wellness Hotel|h|||Moravská 2111/3a|36001||1pr|1fj|o
+Quisisana Palace|h|5||Mariánskolázeňská 298/3|36001||1p3|1dw|o
+Residence Sadová|h||||||1qo|1cz|o
+Romance Puškin|h|4||Tržiště 384/37|36001||1q1|1ep|o
+SPA Hotel Iris|h||||||1qn|1d1|o
+SPA Hotel Villa Ritter|h|||Krále Jiřího 991/1|36001||1qg|1cc|o
+Saint Petersburg|h|3||Mariánskolázeňská 13|36001||1p0|1e6|o
+Salvator|h|4||Vřídelní 39|36001||1qf|1f1|o
+Salve|h|4||Mariánskolázeňská 9|36001||1p2|1e1|o
+Savoy Westend|h||||||1qg|1d0|o
+Schlosspark|h|4||Kolmá 13-19|36001||1q0|1fj|o
+Spa Hotel Marttel|h|||Lidická 447/12|36020||1s3|1ep|o
+Spa Hotel Panorama Karlovy Vary|h|||Na Vyhlídce 158/20|36001||1qg|1fg|o
+Spa Hotel Purkyně|h|||Tržiště 3/26|||1q6|1f2|o
+Spa Resort Sanssouci - Blue House|h|4|||||1oz|1h7|o
+Spa Resort Sanssouci - Green House|h|4||U Imperiálu 198/11|36001||1ox|1gp|o
+Sport Resort Hotel Gejzírpark|h|||Slovenská 2021/5a|36001||1nh|1d3|o
+Star Hotel|h|||I. P. Pavlova 846/28|36001||1rg|1dv|o
+Trocnov|h|||Krále Jiřího 1053/3|36001||1qk|1cd|o
+Ubytovna Drahomíra|mh||||||1tg|1ep|o
+Ubytovna vodáků Karlovy Vary|ah|||Dolní Kamenná 1029/16|36005||1sa|18w|o
+Ubytování Dana|mh|||Komenského 226/20|36007||1mt|zv|o
+Ubytování Záboj|mh|||Komenského 299/18|36007||1ms|zt|o
+Ulrika|h||||||1qs|1db|o
+Venus|h||||||1qz|1dj|o
+Vila Eliška|h||||||1qc|1cn|o
+Villa Basileia|h|3||Mariánskolázeňská 4|36001||1om|1f0|o
+Villa Smetana|h||||||1qp|1ch|o
+Windsor Spa Hotel|h|4||Mlýnské nábřeží 507/5|36001||1qy|1e5|o
+Wolker|h|||Tržiště 17|36001||1px|1et|o
+Zlatý Sloup|h|||Mariánská 318/2|36001||1p6|1dm|o
+penzion Hubertus|h||||||1tz|1ra|o
+Apartmány U Arény|ap||3|Plzeňská 1775/9|36001||1q0|13r|mo
+Villa Bricola|ap||2|U Dětské vesničky 502/10|36007||1lg|y6|mo
+Apartment Karlovy Vary|ap||||||1um|1hj|mo
+Apartments Nicol|ap|||Scheinerova 194/2|||1q1|1h7|mo
+ApartmentsCarlsbad|ap|||Kolmá 786/50|36001||1q2|1gc|mo
+Apartmán Maxmilián|ap|||T. G. Masaryka 20|360 01||1rt|1bb|mo
+Apartmány Svatošské skály|ap||||||1hh|vq|mo
+Festival|ap|||Kolmá 538/9|36001||1q2|1fh|mo
+Holiday Apartments|ap||||||1t7|1cq|mo
+Holiday Apartments|ap||||||1sz|1br|mo
+Holiday Apartments|ap||||||1rx|1bc|mo
+Karlsbad Prestige|ap||||||1q1|1ez|mo
+Nostalgia|ap|||Zeyerova 1121/19|36001||1s3|1b2|mo
+Panorama Apartments|ap|||Na Vyhlídce 627/1|36001||1qo|1f8|mo
+Petrin14|ap|||Petřín 2096/14|360 01||1pq|1g8|mo
+Residence IRON CUBE|ap|||Foersterova 1241/22|36001||1t8|1bn|mo
+U Zabora|ap|||Kolmá 632|36001||1py|1fo|mo
+Zeyerova17|ap|||Zeyerova 17|360 01||1s1|1b2|mo

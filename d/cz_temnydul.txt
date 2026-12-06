@@ -1,0 +1,5 @@
+@cz_temnydul|50.5|15.6|cz|Temný Důl
+Pension Vesely Vylet|mh|||46|54226||19r|1ln|o
+Penzion Temný Důl|mh||||||19o|1ly|o
+Penzion Union|mh||||||19o|1ks|o
+Chata Honzík|ch||||||18z|1jk|mo

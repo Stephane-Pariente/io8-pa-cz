@@ -1,0 +1,6 @@
+@cz_rejstejn|49.0|13.3|cz|Rejštejn
+Chata Čeňkovka|mh||17||||tk|1hk|o
+Klášterský mlýn|mh|||Klášterský Mlýn 9|34192||13i|1nf|o
+Penzion Rejštejn|mh|||Klostermühle 3|34192||13m|1nf|o
+Penzion U Dračí skály|mh||||||vp|1ld|o
+Čeňkova Pila|mh|||Čeňkova pila 151|34192||ub|1hs|o

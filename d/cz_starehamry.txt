@@ -1,0 +1,11 @@
+@cz_starehamry|49.3|18.2|cz|Staré Hamry
+Chalupa Pod nebem|h||3|Staré Hamry 334|||193|1j1|o
+Hotel Bauer|h||||||13y|1zp|o
+Hájenka pod sjezdovkou|mh||||||13g|1y1|o
+Ledovec|mh||||||yu|1ln|o
+Ondrášův dvůr|h|4|||||z4|1kj|o
+Srdce Beskyd|h|3|||||1cg|18c|o
+Zámeček|mh||||||12p|1wa|o
+Apartmány Na Faře|ap||||||13i|1yq|mo
+Chalet (nom non renseigné)|ch||||||z7|1k7|mo
+ubytovací zařízení SOŠ Frýdek-Místek|ch||||||13p|1z6|mo

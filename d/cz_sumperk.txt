@@ -1,0 +1,24 @@
+@cz_sumperk|49.7|16.8|cz|Šumperk
+Apartmány Elektra|mh||||||20p|1c8|o
+Chata|mh||||||1h3|1qq|o
+Habermannova vila|mh|3|||||1r6|xk|o
+Hansa|h||||||220|1av|o
+Hotel ELEGANCE|h|3|||||226|1d8|o
+Hotel Koruna|h||||||21x|1am|o
+Korzo|ah||||||21a|1ct|o
+Moravan|mh||||||21s|1eo|o
+Na nové|ah||||||1vb|10b|o
+Pension Villa Ancora|mh||||||212|1di|o
+Penzion D|mh|2|||||22e|1jk|o
+Penzion G|mh|||Fialova 3|78701||21l|1dw|o
+Penzion JIRSÁK|mh|3|||||228|1k1|o
+Penzion Trámky|mh||||||26r|1nj|o
+Penzion U Jelena|ah||||||24j|24m|o
+Penzion Vlčí Důl|h||||||1xw|uv|o
+Penzionek|mh||||||22c|1f6|o
+Perk|h|||17. listopadu 413|78701||21v|1e1|o
+Pod Hájem|mh||||||251|16g|o
+Rotunda|mh||||||20t|1c4|o
+Sport|h|3|||||1z2|1dw|o
+penzion Na Domkách|mh||||||270|1fm|o
+Černý havran|mh||||||222|1cg|o

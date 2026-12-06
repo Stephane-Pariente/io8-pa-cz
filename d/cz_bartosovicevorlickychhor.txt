@@ -1,0 +1,10 @@
+@cz_bartosovicevorlickychhor|50.0|16.3|cz|Bartošovice v Orlických horách
+Chata Orlice|mh||9|93|51761||1u3|1qa|o
+Samota u Hadince|mh||9|72|51761||1en|1ye|o
+Kunštát|h||||||25f|1c9|o
+Penzion Hruška|mh||||||196|1zv|o
+Poutní Dům|mh||||||1nr|1xe|o
+Zemská brána|h||||||198|206|o
+Chalet (nom non renseigné)|ch||6|94|51761||1ue|1po|mo
+Chalet (nom non renseigné)|ch||||||1wk|1hy|mo
+Motel (nom non renseigné)|mo||||||24e|1d4|mo

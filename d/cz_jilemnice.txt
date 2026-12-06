@@ -1,0 +1,9 @@
+@cz_jilemnice|50.5|15.3|cz|Jilemnice
+Hotel Jizera|h||||||10k|19c|o
+Hotel Na Staré poště|h|||Masarykovo náměstí 9|51401||uf|1ld|o
+Hotel Sumó|h|||Jungmannova 147|51401||tz|1kt|o
+Hotel Vyhlídka|h|||K Vodojemu 275|51401||wf|1jo|o
+Sokolovna|ah||||||u2|1kn|o
+U Labutě|h||||||vi|1l4|o
+V Jilmu|h||||||rt|1ns|o
+Maison d'hôtes (nom non renseigné)|mh||||||xo|1ls|mo

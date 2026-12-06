@@ -1,0 +1,87 @@
+@cz_spindleruvmlyn|50.6|15.4|cz|Špindlerův Mlýn
+Horal - OREA Resort|h|4|164|Svatopetrská 280|54351||zc|1qv|o
+Adam|h||||||z6|1s9|o
+Alpina|h|3||7|54351||xp|1io|o
+Aneta|mh|||155|54351||zb|1jc|o
+Anna|mh|||171|54351||107|1md|o
+Apollo|mh|||42|54351||zt|1n2|o
+Aquapark Hotel Reception|h|||Špindlerův Mlýn 300|543 51||119|1lz|o
+Barbora|h|3||Školní;Krakonošova 37|54351||z1|1mr|o
+Belmonte|h|3|||||yz|1lp|o
+Borůvka|mh|||145|54351||yw|1i0|o
+Brněnka|mh|||18|54351||zx|1ms|o
+Bystřenka|mh|||209|54351||yi|1ma|o
+Centrum|mh|||169|54351||z0|1lx|o
+David|mh||||||17z|1th|o
+Devětsil|mh|||191|54351||101|1lz|o
+Diana|h|3||189|54351||10z|1m1|o
+Domovina|h|3||186|54351||107|1m7|o
+Elisabeth|mh|||38|54351||yw|1mf|o
+Erika|mh|3||223|||z3|1lu|o
+Erlebachova bouda|h|3||109|54351||185|1t0|o
+Fontána|mh|||4|54351||wy|1gi|o
+Fortuna|mh|||160|54351||yg|1mb|o
+Fuka|mh|||290|54351||10b|1n8|o
+Gebas|mh|||27|54351||101|1nk|o
+Hana|mh|||283|54351||zc|1ni|o
+Happy|mh|||113|54351||z6|1it|o
+Horalka|mh|||5|54351||w5|1hy|o
+Horský hotel Hromovka|h|||6|54351||we|1hz|o
+Hotel Eden|h|3||121|54351||z4|1lq|o
+Hotel Esprit|h||||||z9|1wb|o
+Hotel Horni Pramem|h|2||Horní 25|54351||10a|1o3|o
+Hotel Praha|h|3||118|54351||yy|1m9|o
+Hotel Sněžka|h|3||155|54351||zn|1md|o
+Hořec|mh|||132|54351||104|1mx|o
+Hradec|h|||Vrchlabská 41|54351||yh|1ku|o
+Hátlik|mh||||54351||z2|1ip|o
+Jaruška|mh|||166|54351||10e|1mg|o
+Josefova bouda|h|3||194|54351||17n|1ti|o
+Karolína|mh|||117|54351||z7|1iq|o
+Kristyna|h|||59|54351||y7|1rc|o
+Kubát|mh|||107|54351||yx|1io|o
+Lenka|h|3||282|54351||x7|1of|o
+Letka|mh|||145|54351||zt|1nh|o
+Lomnice|h|||125|54351||yq|1lp|o
+Lucerna|mh|||29|54351||zn|1nf|o
+Lucie|mh|||54|54351||z3|1j7|o
+Martin|h|||292|54351||y3|1r2|o
+Martin|mh||||||17x|1tk|o
+Miluška|mh|||117|54351||zh|1mz|o
+Moravěnka|mh|||60|54351||y0|1rt|o
+Neuman|mh|||250|54351||107|1mv|o
+Palace Club|h|3||16|54351||zi|1mo|o
+Pension SYNEK|h|||124|54351||ys|1lr|o
+Pension Seidl|mh|||Okružní 192|54351||10g|1mf|o
+Pension Slunečnice|h|||Svatopetrská 67|54351||z7|1rx|o
+Penzion 41|mh|||41|54351||ya|1mg|o
+Pestalozza|ah|||181|54351||10m|1mj|o
+Pod Jasany|h|3||213|54351||10t|1ml|o
+Privat Kobr|mh|||245|54351||ze|1n5|o
+Rosa|mh|||112|54351||z4|1iz|o
+Savoy|h|||23|54351||z9|1l3|o
+Silva|mh|||242|54351||yx|1n7|o
+Slavie|mh|||134|54351||104|1ng|o
+Stoh|h|3|||||yj|1s9|o
+Tony|mh|||143|54351||yx|1ij|o
+U Klepšů|mh|||154|54351||yq|1md|o
+U Komárků|mh|||157|54351||yz|1lx|o
+U Krakonoše|mh|||40|54351||yk|1mc|o
+U Petra|mh|||330|54351||y8|1mk|o
+U Čeňků|mh|||Okružní 12|||yw|1lz|o
+Venuše|h|3||23|54351||109|1n1|o
+Vila Tereza|mh||||||17v|1tn|o
+Villa Czernin|mh|||36|54351||yu|1n1|o
+Věra|mh|||161|54351||z2|1lw|o
+Věra|mh|||261|54351||10r|1mh|o
+Věra|mh|||61|54351||y3|1s3|o
+Windsor|h|4||13|54351||z2|1m4|o
+Švýcarský dům|mh|||170|54351||109|1mb|o
+Apartman 3|ap||2|3|54351||w0|1g1|mo
+Chalet (nom non renseigné)|ch||||||11z|1lq|mo
+Chata Špindler|ch||||||1b8|1l8|mo
+Dalibor|ch|||17|54351||zp|1mm|mo
+Dvořákova bouda|ch||||||1b5|1l1|mo
+Felicity Grand Apartments|ch|||224|54351||yr|1lu|mo
+George|ap||||||z7|1je|mo
+Happy House|ch||||||10c|1ml|mo

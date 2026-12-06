@@ -1,0 +1,18 @@
+@cz_ustinadlabem|50.4|13.8|cz|Ústí nad Labem
+Clarion Congress Hotel Ústí nad Labem|h|4|83||||20x|1sw|o
+Hotel Penzion Srdíčko|mh||5||||1p1|255|o
+B&B Royal Liberty|mh||||||1w2|1xb|o
+CMYK hostel|ah||||||20m|1u9|o
+Hotel Vladimir|h||||||21j|1sq|o
+Hotel Větruše|h||||||1yt|1uh|o
+Interhotel Bohemia|h||||||20g|1v5|o
+Pension Duel|mh||||||21a|1se|o
+Pension Šimek|mh|||Sebuzínská 4|40321||1ov|257|o
+Penzion Na Hvězdě|mh||||||22h|1ny|o
+Pivovar & Hotel Na Rychtě|h|||Klášterní 75/9|||205|1v8|o
+Sebuzínka (Bed and Breakfast)|mh|||Sebuzín 40|40302||1i3|21n|o
+U Horáčků|mh||||||1ro|2zi|o
+Ubytovna u Teplárny|ah||||||1w2|1hf|o
+Ubytování Stará|mh|||Stará 1295/64|40001||231|1rn|o
+Apartmány Olšinky|ap|||Olšinky 510|40322||201|26a|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||21w|1nd|mo

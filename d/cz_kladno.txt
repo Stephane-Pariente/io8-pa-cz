@@ -1,0 +1,21 @@
+@cz_kladno|49.9|13.8|cz|Kladno
+Hotel Kladno|h||60|náměstí Sítná 3113|272 01||1tv|2bt|o
+Sport Hotel Sletiště|h|3|22||||1tg|27q|o
+Areál Botanika|h||||||1e1|25u|o
+Astra|h||||||1ty|1sg|o
+Bechnerův statek|mh|||Masarykovo náměstí 18|||1qf|15f|o
+Hotel Merkur|h||||||1vs|2a1|o
+Penzion 68|mh||||||1xn|285|o
+Penzion Iris|mh||||||1vc|1zv|o
+Penzion Lika|mh|||Osvobození 135|||18z|28i|o
+Penzion Tonička|mh||||||1uf|2ay|o
+Penzion Vila Sítná|mh||||||1ty|2aw|o
+Ponte|mh||||||1vx|2ew|o
+Restaurace Racek|mh||||||1vq|1ou|o
+Turistická ubytovna Centrum|ah|||Váňova 322|272 01||1w6|2bn|o
+U Admirála|mh||||||1vb|268|o
+U Sajdlů|mh||||||1ap|1oa|o
+U Zlatého selátka|h||||||1u6|21d|o
+Ubytovna Na zvonečku|mh||||||1u1|22m|o
+Ubytovna Racanda|mh||||||1u9|21u|o
+Ubytovna U Konvalinků|mh||||||1tv|22k|o

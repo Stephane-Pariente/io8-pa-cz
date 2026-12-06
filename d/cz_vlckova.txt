@@ -1,0 +1,37 @@
+@cz_vlckova|49.1|17.5|cz|Vlčková
+Apartmány Rusava|mh||||||1uv|1f5|o
+Chata Pod Tesákem|mh||||||22f|23w|o
+Horská chata Čerňava|mh||||||22a|24e|o
+Hotel Harmonie|h||||||27r|1fz|o
+Hotel Rusava|h||||||1vl|1g8|o
+Kamenná chata na Tesáku|mh||||||222|244|o
+Marek Horák|h||||||1tj|1id|o
+Na Kempinku|mh||||||1px|29l|o
+Nad přehradou|h|||ev.59|76319||1tv|1qt|o
+Oneness Centrum|h||||||1x9|1ki|o
+Penzion Brusenka|mh||||||214|18n|o
+Penzion Karolína|mh||||||1k2|2pv|o
+Penzion Kopná|mh||||||1mb|2hv|o
+Penzion Na Škole|mh||||||1l6|2k3|o
+Penzion Pivovar Vraník|mh||||||1j5|2nj|o
+Penzion U Ráztoky|h||||||1te|1ia|o
+Penzion a restaurace U bílého koně|mh||||||1ss|1nq|o
+Poutní dům 1|mh||||||24t|1jg|o
+Poutní dům 2|mh||||||24q|1jh|o
+Poutní dům 3|mh||||||24p|1jm|o
+RS Jestřabí|mh||||||1uh|1jo|o
+RZ ČS Rusava|h||||||1tc|1l1|o
+Reastaurace a penzion Pod Kyčerou|mh||||||21t|23r|o
+Rekreační areál NA TROJÁKU|h||||||1ys|2fg|o
+Rolimpex|mh||||||1mu|2jb|o
+TESÁK Rekreační středisko TON|h||||||22m|258|o
+Tuskulum|h||||||1hc|1v6|o
+U Kůlu|h||||||1t6|1ka|o
+Apartmán Rusava|ch||2||||1xt|1ja|mo
+Apartmány Fux, s.r.o.|ap||||||1wr|1gb|mo
+Apartmány Fux, s.r.o.|ap||||||1yb|1jl|mo
+Chalupa Barunka|ap||||||1x2|1da|mo
+Horská chata Slovan|ch||||||22y|25m|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1vm|1gr|mo
+Schweigrovka|ch||||||25f|1nr|mo
+Valašská chalupa|ap||||||1wq|1g8|mo

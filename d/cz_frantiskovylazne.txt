@@ -1,0 +1,70 @@
+@cz_frantiskovylazne|50.0|12.2|cz|Františkovy Lázně
+Diana|h|4|70|Klostermannova 122/1a|35101||v5|160|o
+Francis Palace|h|4|42|Jezerní 15/2|35101||va|158|o
+Lázeňský Hotel Pyramida II|h||35||||uh|18o|o
+Pension Villa Altona|mh||14||||y8|13p|o
+Pension Josef I.|mh||8|Česká 203/16|35101||yl|154|o
+Pension Three|mh||8||||y5|13w|o
+Pension Josef II.|mh||7|Americká 27/35|35101||yr|14s|o
+Apartment Pension Stark|mh||||||yg|14x|o
+Apartmány Villa|mh||||||yy|15a|o
+Bajkal|h|4|||||y5|157|o
+Belvedere|h|3|||||wp|16k|o
+Dr. Adler|h|3|||||ww|16k|o
+EM Garni|mh||||||108|14z|o
+Evropa|h||||||12c|y5|o
+Francis|h|||Ruská 357/18|35101||x4|17x|o
+Goethe|h||||||x6|163|o
+Hotel Bohemia Relax|h|||Klostermannova 92|35101||vk|15m|o
+Hotel Garni Vildštejn|h||||||1bi|18u|o
+Hotel Hubert|h|3||Nezvalova 8|35101||ut|16d|o
+Hotel Luisa|h|3||Ruská 67/15|35101||xf|177|o
+Hotel Melodie|h|||Francouzská 112/25|35101||y4|168|o
+Hotel Zátiší|h|||Zátiší 47|350 02||x4|1bf|o
+Hrad Vildštejn|h||||||1b5|18p|o
+Kijev|h|4|||||wt|15y|o
+Kurhotel Brussel|h|4|||||xt|150|o
+Loren apartmány|mh|||Americká 79/38|351 01||z3|14v|o
+Lázeňský Hotel Imperial|h|4||Dr. Pohoreckého 151/3|35101||wk|16z|o
+Lázeňský dům Erika|h||||||y3|15i|o
+Lázeňský dům Metropol|h|3|||||y4|160|o
+Lázeňský hotel Goethe|h|3|||||x4|160|o
+Monti Spa Hotel|h|4||Kollárova 170/4|35101||xm|171|o
+Máj|h|2|||||x1|15y|o
+Otava|h|3|||||x1|167|o
+Palace Bellaria|h|4|||||x6|16m|o
+Palace I|h|4|||||x4|168|o
+Palace II|h|4|||||x6|16e|o
+Pawlik|h|4||5. května 106/9|35101||wt|17q|o
+Pension Abbazia|mh||||||xz|14w|o
+Pension Gábi|mh|||Česká 52/13|35101||yp|14n|o
+Pension U Dubu|mh||||||101|13s|o
+Pension U slunečné brány|mh||||||yq|12z|o
+Penzion Kirch|mh||||||1bk|18l|o
+Penzion Lionetta|mh|||Národní 10/3|35101||x9|15z|o
+Penzion Lipka|mh||||||x7|16d|o
+Penzion Marcela|mh||||||zl|15l|o
+Penzion Selský dvůr|mh||||||12l|1hn|o
+Pyramida|h||||||ue|18d|o
+Radbuza|h|2||Dr. Pohoreckého 12|35101||x3|16m|o
+Reza|h|4|||||xs|158|o
+Rezidence zámeček - boutique hotel|h|||Františkovy Lázně 225|351 01||x9|1ap|o
+Rossini|mh||||||y6|14j|o
+Royal|h||||||wt|167|o
+Sanatorium Mariot|h||||||yj|15q|o
+Savoy|h|4|||||xc|160|o
+Sevilla|h|3|||||x9|15l|o
+Spa & Kur Hotel Harvey|h|4||Dlouhá 222/2|35101||xo|14r|o
+Spa & Kur Hotel Praha|h|3|||||xb|16d|o
+Spa Hotel Centrum|h|3||Anglická 392/5a|35101||xh|158|o
+Tři lilie|h|4||Národní 3|35101||wz|15p|o
+Tři růže|h|2||Boženy Němcové 227/13|35101||wz|16e|o
+Vild II|mh||||||1az|18n|o
+Wellness Hotel Ida|h|4|||||wy|169|o
+Apartma Františkovy Lázně|ap||||||ya|154|mo
+Apartments Dream|ap||||||z1|156|mo
+Apartmán Provence|ap||||||yv|153|mo
+HD Apartmán|ap|||Americká 149/31|35101||ym|14u|mo
+Hôtel (nom non renseigné)|h||||||wk|16x|mo
+Maison d'hôtes (nom non renseigné)|mh|||Americká 24/33|351 01||yp|14t|mo
+Česká|ap|||Americká 66/39|35101||yz|14o|mo

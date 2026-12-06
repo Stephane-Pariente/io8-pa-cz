@@ -1,0 +1,5 @@
+@cz_skutec|49.7|15.8|cz|Skuteč
+Hotel Vídeň|h||||||1ht|1rk|o
+Penzion U Palečků|mh|||Vítězslava Nováka 44|||136|1id|o
+Hôtel (nom non renseigné)|h||||||z4|1dj|mo
+Penzion Karafiát|ch|||Štěpánov 50|53973||1bb|1h6|mo

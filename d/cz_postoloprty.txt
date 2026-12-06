@@ -1,0 +1,3 @@
+@cz_postoloprty|50.2|13.5|cz|Postoloprty
+Koruna|h|||Masarykova 302|43942||18t|1hf|o
+Penzion Palma|mh|||Mírové náměstí 62|43942||18n|1k0|o

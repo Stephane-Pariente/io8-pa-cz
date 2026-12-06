@@ -1,0 +1,16 @@
+@cz_brodnaddyji|48.6|16.2|cz|Brod nad Dyjí
+Hotel Zetocha|h|3|20||||15r|1eb|o
+Pastuška|mh||8||||23g|2j4|o
+Berunka|ah||5|109|69181||23x|2ju|o
+14 dveří|h||||||1zy|26v|o
+Hotel Drnholec|h|3|||||1zi|27m|o
+Jáňův dvůr|mh||||||1lr|29q|o
+Penzion Kovács|h||||||1td|2d9|o
+Penzion Kristýna|mh||||||1t7|2cd|o
+Penzion U Ježů|mh|||Pasohlávky 120|69122||2cp|2mc|o
+Penzion U dvou lip|mh||||||1zf|277|o
+Sportcentrum Šanov|mh||||||1lk|1ev|o
+U Císařské cesty|h||||||2sc|1si|o
+U Fousáče|mh||||||1ij|1is|o
+Slunečné domy u Mušova|ch||||||25t|2mh|mo
+Vinosedly|ap||||||1tm|2ct|mo

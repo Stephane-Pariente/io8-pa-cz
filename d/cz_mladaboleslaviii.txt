@@ -1,0 +1,4 @@
+@cz_mladaboleslaviii|50.3|14.8|cz|Mladá Boleslav III
+Hotel Stefanie|h|4|31||||to|wt|o
+Hotel La Romantica|h||||||uz|ua|o
+Viva Residence|mh|||Viničná 153|29301||um|uu|o

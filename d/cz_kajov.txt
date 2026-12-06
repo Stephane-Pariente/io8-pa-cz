@@ -1,0 +1,9 @@
+@cz_kajov|48.6|14.1|cz|Kájov
+Motorest Krumlov|mo||||||1nt|1fi|o
+Orange House|mh|||Kladenské Rovné 34|38101||1i6|xv|o
+Penzion Zelená zahrada|mh|||Kladenské Rovné 11|38101||1ic|xe|o
+Ubytovna Dvorská 163|ah|||Dvorská 163|38221||1nl|181|o
+Ubytování ve Mlýně|mh|||Kladenské Rovné|38101||1h9|yl|o
+penzion Kájovská hospoda|mh|||120|38221||1n1|19t|o
+Kamenný Potok|ap|||Novosedly 1|38101||1hg|16k|mo
+Orange Loft Apartment|ap|||Okružní 310|38221||1my|160|mo

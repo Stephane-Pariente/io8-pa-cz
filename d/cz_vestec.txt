@@ -1,0 +1,7 @@
+@cz_vestec|49.7|15.3|cz|Vestec
+Club hotel Třemošnice|h||||||1a5|23t|o
+Pension Lanete|h||||||w4|1d7|o
+Penzion Slávka|mh|||16|53843||145|281|o
+Penzion U Mnicha|mo||||||uv|1s1|o
+Turistická ubytovna města Třemošnice|ah||||||1a8|23v|o
+Chata Pařížov|ap||||||105|22x|mo

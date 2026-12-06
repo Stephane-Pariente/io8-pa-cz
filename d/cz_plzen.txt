@@ -1,0 +1,45 @@
+@cz_plzen|49.5|13.2|cz|Plzeň
+Hotel Purkmistr Beer & Spa Resort|h||32|Selská náves 21/2|32600||1j9|1ni|o
+Avenue Pallova 28|h|4||Pallova 2814/28|||1wx|1ey|o
+Best Western Hotel Panorama|h|4|||||23e|187|o
+Courtyard by Marriott Pilsen|h|4|||||1x2|1ei|o
+Enjoy Inn Hotel|h|3|||||1we|1dn|o
+Hotel Central|h|4|||||1wr|1cz|o
+Hotel Continental|h|3||Zbrojnická 312/8|30100||1wc|1dt|o
+Hotel Green gondola|h|4|||||1ws|1em|o
+Hotel Ibis|h|3|||||1qi|zc|o
+Hotel Plzeň|h|3|||||1wl|1bc|o
+Hotel Rango|h||||||1wt|1dw|o
+Hotel Roudná|h|3|||||1y9|1e0|o
+Hotel Rous|h|4|||||1wg|1ds|o
+Hotel Sport Zruč|h||||||2cj|1qk|o
+Hotel Trend|h|3|||||1wo|1b2|o
+Hotel U Pramenů|h|4|||||204|1eq|o
+Hotel Victoria|h|3||Borská 1155/19|30100||1ul|1aw|o
+Hotel York|h|3||Prvomájová 7/10|||1zf|t1|o
+Hrádecký Dvůr|mh|||K Haltýři|31200||1zl|1zu|o
+Kolej Bolevecká, Univerzita Karlova|h||||||20g|1c2|o
+Kolej Šafránkův pavilon|ah||||||22h|1ah|o
+Lions|h|3||Zborovská 85/18|30100||1ri|1er|o
+Parkhotel|h||||||1pd|1be|o
+Pension City|mh|||sady 5. května 301/52|30100||1wy|1e8|o
+Pension K|mh|||U Velkého rybníka 1419/44|32300||24t|1ea|o
+Penzion Bory|mh||||||1rb|1ai|o
+Penzion Emma|mo|||Husova 430/22|30100||1w8|1az|o
+Penzion Pod Radyní|mh||||||1gw|24a|o
+Penzion U Gigantu|mh|3||Chvojkova 71|30100||1pg|1f3|o
+Penzion a ubytovna Bukovec|mh||||||254|1os|o
+Primavera Hotel|h|4|||||1mg|1n3|o
+Restaurace a penzion Na Jízdárně|mh||||||1j6|23t|o
+Riverside|h||||||1xv|1d6|o
+Slovan|h|3|||||1vu|1co|o
+U Zvonu|h||||||1wm|1ef|o
+U kostela|mh|||Klatovská 105/251|32100||1i8|166|o
+Ubytovna Palackeho 6|ah||||||1wr|1bv|o
+Wallis|mo|||Palackého 74/11|30100||1wq|1bs|o
+pension v Solní|h||||||1wz|1cy|o
+Appartement touristique (nom non renseigné)|ap||||||1wt|1bb|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Sámova 139|||1uz|104|mo
+Chalet (nom non renseigné)|ch||||||2fp|1x1|mo
+Hôtel (nom non renseigné)|h||||||1pe|1f8|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1we|15b|mo

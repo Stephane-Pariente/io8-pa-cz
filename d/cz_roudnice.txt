@@ -1,0 +1,3 @@
+@cz_roudnice|50.5|15.3|cz|Roudnice
+Aldrov|h|||70|51401||1d1|1m1|o
+Sokolská chata Babeta|ch||||||18d|18f|mo

@@ -1,0 +1,4 @@
+@cz_libus|49.9|14.3|cz|Libuš
+Lifestyle Hotel|h|||V lužích 999/1|14200||st|1a9|o
+Pension Mettis|mh|||Krameriova 6|||v4|1du|o
+Penzion U Bati|mh||||||tu|19b|o

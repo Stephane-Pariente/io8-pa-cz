@@ -1,0 +1,7 @@
+@cz_klecany|50.0|14.3|cz|Klecany
+Allegro|ah||9|Čsl. armády 281/5|25067||1de|uq|o
+Milada|mh||||||1d6|wq|o
+Olga|mh||||||1e2|yg|o
+U sv. Václava|mh||||||1d2|v0|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1cz|ux|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1k0|10s|mo

@@ -1,0 +1,9 @@
+@cz_laznekynzvart|49.9|12.5|cz|Lázně Kynžvart
+Hotel Garni Lovecký zámeček Kladská|h||||||z1|1ao|o
+Hotel Restaurant Metternich|h||||||sn|u7|o
+Hubertus|h|||nám. Republiky 131|35491||u8|z2|o
+Penzion Kladská|mh||||||yf|1ad|o
+Restaurace a penzion u Tetřeva|mh||||||yv|1al|o
+Zámecký hotel Metternich|h||||||sp|u4|o
+Apartmán U Trnků|ap|||Lazy 58|35491||15h|10e|mo
+Hôtel (nom non renseigné)|h|||Nádražní 384|35491||sv|za|mo

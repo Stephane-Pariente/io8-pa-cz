@@ -1,0 +1,7 @@
+@cz_cervenykostelec|50.3|15.9|cz|Červený Kostelec
+Hotel Karolína|h||||||1m6|1ir|o
+Hotel Černý Kůň|h||||||1d3|1i8|o
+Hotel Šrejber|h|||náměstí T. G. Masaryka 92|54941||1cy|1ho|o
+Penzion Lhota|h||||||1eg|1b4|o
+Chalet (nom non renseigné)|ch||||||174|yn|mo
+Maison d'hôtes (nom non renseigné)|mh||||||16a|13g|mo

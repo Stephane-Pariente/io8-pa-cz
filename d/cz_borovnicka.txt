@@ -1,0 +1,7 @@
+@cz_borovnicka|50.4|15.5|cz|Borovnička
+Jiří Burda|h|||42|54475||s7|1a0|o
+Městský hotel Dorinka|h||||||136|1pv|o
+Pension 14|h||||||13c|1pv|o
+Pension Pod Farou|mh||||||12s|139|o
+Pension v Ráji|mh||||||12f|16w|o
+Techtex sport hotel|h|3|||||137|1nx|o

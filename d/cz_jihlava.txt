@@ -1,0 +1,28 @@
+@cz_jihlava|49.2|15.4|cz|Jihlava
+Alzheimer centrum|h|4|||||1mr|1d3|o
+Atlet|mh||||||1l0|1h2|o
+EA Business Hotel Jihlava|h|||Havlíčkova 5625/28|586 01||1k9|1gc|o
+Grandhotel Garni|h|||Husova 1|58601||1iu|1gi|o
+Gustav Mahler|h|3|||||1iz|1gy|o
+Hotel Rytířsko|h||||||1rf|2c0|o
+Hotel Villa EDEN|h|3|||||1ir|1dx|o
+Hotel Vivaldi|h|4|||||19a|1h0|o
+Mlýnhotel|h||||||10y|1dd|o
+Mlýnhotel 2|h||||||11f|1d3|o
+Na Hradbách|mh||||||1hx|1ib|o
+Penzion Atrium|h||||||1ip|1fy|o
+Penzion Jostovka|mh||||||1i1|1i4|o
+Penzion Pod kaplí|mh||||||t5|25a|o
+Penzion Willa|mh|||Masarykovo náměstí 3|58601||1if|1h7|o
+Penzion Šacberk|mh||||||1u9|1dk|o
+Savorsky|h|||Komenského 11|58601||1it|1gk|o
+Sepan and Misha home|mh||||||1wh|2ws|o
+Zlatá hvězda|h|||Masarykovo náměstí 32|58601||1hx|1h0|o
+dena|mh||||||1hd|1gj|o
+B1|ch||||||1wn|1j3|mo
+B2|ch||||||1wo|1j3|mo
+B3|ch||||||1wo|1j2|mo
+B4|ch||||||1wo|1j1|mo
+B5|ch||||||1wp|1j1|mo
+Chalet (nom non renseigné)|ch||||||1wt|1iw|mo
+Rekreační chata Okrouhlík|ch||||||16g|1bi|mo

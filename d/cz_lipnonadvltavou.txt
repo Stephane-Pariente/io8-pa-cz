@@ -1,0 +1,119 @@
+@cz_lipnonadvltavou|48.5|14.0|cz|Lipno nad Vltavou
+Hotel Element|h||96||38278||13t|1pd|o
+Chalupa Václav Lipno|mh|||11|382 78||12g|1jo|o
+Chata Lipno U Hájenky|mh|||423|38278||127|1v0|o
+Chata Valkovi - Lipno nad Vltavou|mh|||29|38278||12a|1tl|o
+Hotel BouCZECH|h|||16|38278||12k|1rn|o
+Hotel BouCzech Economy|h|||5|38278||12n|1sb|o
+Hotel Restaurant Admiral|h|||92|||136|1qj|o
+Hotel Riviera Lipno|h|||36|38278||12i|1r2|o
+Hotel Slunecná Louka|h||||38278||141|1q4|o
+Hotel Star Lipno|h|||49|382 78||11x|1ki|o
+Lesní pension|h|||48|38278||11f|1ix|o
+Lipno Home - Dům U Hájenky|mh|||420|38278||123|1uu|o
+Lipno Home - Dům U Hájenky 5L|mh|||424|38278||129|1v1|o
+Lipno Lake Resort|h|||302|38278||13u|1q0|o
+Mahrina residence|mh|||98|38278||12w|1qu|o
+Pension HUBERT|mh||||||12i|1sm|o
+Penzion Kobylnice|mh|||47|38278||126|1jb|o
+Penzion Modrý jelen|mh||||||12t|1u4|o
+Penzion Pristav|mh|||515|||11s|1qf|o
+Penzion U Draka|mh|||40|38278||12r|1sr|o
+Rezidence Club Canada|h|||25|38278||12o|1rm|o
+Villa Victoria|mh|||144|38278||13g|1sf|o
+Aparmány Beach and Ski Promenáda|ap|||89|38278||12s|1qp|mo
+Apartman DvacetSedm|ap|||25|38278||12q|1rn|mo
+Apartmany Tereza|ap|||70|38278||13e|1rd|mo
+Apartments JBX Lipno|ap|||493|38278||12b|1qv|mo
+Apartmán 206|ap|||206|38278||13q|1t6|mo
+Apartmán 22|ap|||25|38278||12q|1rl|mo
+Apartmán 23|ap|||25|38278||12o|1rk|mo
+Apartmán Adam|ap|||506|38278||122|1qd|mo
+Apartmán Anemos Lipno|ap|||25|38278||12n|1rk|mo
+Apartmán DOKY Lipno|ap|||496|38278||120|1qk|mo
+Apartmán Galerie|ap|||4|38278||12o|1s2|mo
+Apartmán Klárka|ap|||4|38278||12o|1s3|mo
+Apartmán Linda|ap||||||12p|1s3|mo
+Apartmán Lipno|ap||||||12u|1qy|mo
+Apartmán Lipno 20|ap|||25|38278||12q|1rp|mo
+Apartmán Lipno nad Vltavou|ap|||25|38278||12o|1ro|mo
+Apartmán Lipno nad Vltavou|ap|||930|382 78||11p|1k0|mo
+Apartmán Lipno Šumava|ap|||1|38278||12k|1s5|mo
+Apartmán Lipánek|ap|||35|38278||12k|1r6|mo
+Apartmán Lukáš|ap|||4|38278||12q|1s3|mo
+Apartmán Marta|ap|||67|38278||13e|1rg|mo
+Apartmán Nikolka|ap|||4|38278||12p|1s2|mo
+Apartmán Riviera 41|ap|||35|38278||12l|1r6|mo
+Apartmán na Lipně s výhledem na jezero|ap|||145|38278||13e|1s9|mo
+Apartmán u Šedů|ap|||150|38278||136|1sg|mo
+Apartmánový dům Pink Antik 104|ap|||104|38278||12k|1je|mo
+Apartmány Aktiv Lipno|ap|||218|38278||122|1up|mo
+Apartmány Allis|ap|||142|38278||13b|1sa|mo
+Apartmány Doky - PLA|ap||||38278||128|1qr|mo
+Apartmány Ernesta Club Lipno|ap|||50|38278||12c|1rr|mo
+Apartmány Exclusive|ap|||1|38278||12l|1s6|mo
+Apartmány INSAP|ap|||120|38278||130|1qc|mo
+Apartmány Kobylnice|ap|||922|382 78||11q|1k9|mo
+Apartmány Lipno 11|ap|||11|38278||12g|1sa|mo
+Apartmány Lipno-1|ap|||1|38278||12j|1s6|mo
+Apartmány Pinie Lipno|ap|||912|38278||11t|1k5|mo
+Apartmány Sunny Lipno|ap|||492|38278||11y|1qv|mo
+Apartmány u Macháčků|ap|||63|38278||13f|1rl|mo
+Appartement touristique (nom non renseigné)|ap|||12|38278||12f|1sf|mo
+Appartement touristique (nom non renseigné)|ap|||210|38278||13t|1sx|mo
+Canada Lipno|ap|||124|38278||12w|1qe|mo
+Chalupa na Lipně 1|ap|||928|382 78||11n|1k2|mo
+Chalupa na Lipně 2|ap|||933|382 78||11t|1k8|mo
+Chata Kobylnice Lipno|ap|||188|38278||11h|1j7|mo
+Chata Lipno-Dvorecna|ch||||||13m|1xk|mo
+Chata Mrazkovi|ap|||215|38278||13l|1t5|mo
+Chata Pišanka|ap|||42|38278||11t|1jg|mo
+Chata Sandra|ap||||38278||11r|1j5|mo
+Chata Sára|ap||||38278||11p|1j5|mo
+Chata na Kobylnici|ap|||21|382 78||119|1jl|mo
+Chata u Lipna|ap||||||11s|1j9|mo
+DOKY Holiday resort|ap|||498|38278||127|1qu|mo
+Element Lakeside Apartments|ap|||490|38278||11v|1r0|mo
+FajnUbytko|ap||||||12m|1rn|mo
+Harmonie Apartment|ap|||50|38278||12c|1rm|mo
+HausLipno|ap|||914|382 78||11l|1ka|mo
+INDEX NOSLUŠ Apartmán Lipno|ap|||204|38278||13r|1ta|mo
+Landal Marina Lipno|ap|||310|38278||13i|1ol|mo
+Lipa v ceste|ap|||58|38278||13i|1rg|mo
+Lipno 207|ap|||207|38278||13s|1t3|mo
+Lipno Home|ap|||123|38278||12x|1qe|mo
+Lipno Home - Apartmán Korzo 318/3|ap||||||12v|1r3|mo
+Lipno Home - Apartmán Korzo 319/7|ap||||38278||12x|1qy|mo
+Lipno Home - Apartmán Lipnoapartment 88A|ap|||88|38278||12t|1qp|mo
+Lipno Home - Apartmán Orange Antik 97|ap|||97|38278||130|1qu|mo
+Lipno Home - Dům U Hájenky 9P|ap|||429|38278||12a|1vb|mo
+Lipno Home - Řadový dům Blue Antik 101|ap|||101|||12u|1qu|mo
+Lipno Home - Řadový dům Orange Antik 112|ap|||112|38278||135|1qu|mo
+Lipno Pearl|ap|||23|38278||12c|1s3|mo
+Lipno Relax|ap||||||13b|1rw|mo
+Lipno Serafin - Holiday Apartments|ap|||148|38278||13c|1sg|mo
+Lipno Vision|ap||||||11u|1k6|mo
+Lipno-Apartman29|ap|||25|38278||12m|1rm|mo
+Lipnoapartments|ap|||88|38278||12u|1qo|mo
+Lipnoport Lakeside Apartment|ap|||491|38278||11u|1qt|mo
+Mezonet Lipno nad Vltavou|ap||||||130|1r4|mo
+Moderní Domek Lipno|ap|||921|382 78||11r|1k6|mo
+Myši v botě|ap|||59|38278||13i|1rf|mo
+Penzion Jája|ap|||31|38278||12k|1sx|mo
+Promenáda Lipno|ap||||38278||12y|1lq|mo
+Prázdninový Domek Kobylnice|ap|||926|382 78||11m|1k5|mo
+Residence Lipno|ap|||880|382 78||11z|1k4|mo
+Sfinx|ap|||163|38278||12d|1jf|mo
+Sunny House|ap|||924|38278||11s|1kf|mo
+Ubytováni U Effoucha|ap||||38278||15n|1oj|mo
+Ubytování Irová|ap|||107|38278||12q|1qu|mo
+Ubytování Kobylnice|ap|||935|382 78||11x|1k4|mo
+Ubytování Lipno - Koutský, KTA electronic s.r.o.|ap|||56|38278||13j|1rj|mo
+Ubytování Lipno 99|ap|||99|38278||12w|1qu|mo
+Ubytování U Vongrejů|ap|||137|38278||133|1s4|mo
+Ubytování U Žižků|ap|||106|38278||12r|1qu|mo
+Vila Lanovka|ap|||200|38278||13t|1tb|mo
+Villapark Lipno 205 Lipno -in|ap|||205|38278||13o|1t8|mo
+Villapark Lipno 212|ap|||212|38278||13q|1t3|mo
+apartmán U Dvou boxerů|ap|||135|38278||137|1s5|mo
+lipno-dovolena.cz|ap|||510/8|38278||128|1qh|mo

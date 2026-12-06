@@ -1,0 +1,10 @@
+@cz_veselinadluznici|49.0|14.5|cz|Veselí nad Lužnicí
+Hotel Lucia|h||49|Třída Čs. armády 598|39181||1g0|1k1|o
+Hotel Trilobit|h||14|A. Jiráska 333|39181||1df|1ir|o
+Pension Na Soutoku|mh|||Třída Čs. armády 612|39181||1g5|1k5|o
+Penzion Nad Lékárnou|mh|||Třída Čs. armády 579|39181||1fs|1ji|o
+Penzion Veronica|mh|||Foglarovo nábřeží 934|39181||1g7|1kg|o
+Penziónek s hospůdkou na Mlýně Krkavci|mh||||||1bs|1si|o
+Ubytovna|ah|||Nádražní 132|39181||1hj|1o4|o
+Ubytování U Lávky|ah|||Maredova 27|39181||1gq|1kv|o
+Ubytování na Kopečku|mh|||5. května 426|39181||1en|1ib|o

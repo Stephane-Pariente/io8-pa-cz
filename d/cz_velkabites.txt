@@ -1,0 +1,7 @@
+@cz_velkabites|49.1|16.1|cz|Velká Bíteš
+Domeček na Vysočině|mh||||||21v|17s|o
+Hotel Jelínek|h||||59501||1gg|z2|o
+Hotel U Raušů|h|3||Masarykovo náměstí 13|59501||1g9|z0|o
+Nostop ubytování|ah||||||1gj|ym|o
+Pension Lesacka|ah|||Masarykovo náměstí 6|59501||1g8|z9|o
+Chalet (nom non renseigné)|ch||||||1wj|1e4|mo

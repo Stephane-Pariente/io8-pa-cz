@@ -1,0 +1,9 @@
+@cz_huntirov|50.6|14.2|cz|Huntířov
+Apartman|mh||||||13a|v0|o
+Apartments Benešov Nad Ploučnicí|h||||||14a|up|o
+Bikerhouse Walhalla|mh||||||yz|zc|o
+Hotel Jelen|h||||||135|ux|o
+Hotel Praha|h||||||119|uh|o
+Penzion Vyhlídka|mh|||ev.136|40502||1hx|14o|o
+Chalet (nom non renseigné)|ch||||||1hz|14s|mo
+Maison d'hôtes (nom non renseigné)|mh||||||178|139|mo

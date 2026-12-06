@@ -1,0 +1,47 @@
+@cz_jesenik|50.1|17.0|cz|Jeseník
+Penzion Slezský dům|mh||30||||ze|1eb|o
+Penzion U Petra|mh||24||||zi|1dy|o
+Penzion Je-sen|mh||6|Nová 326|79001||v4|1re|o
+Vila Elis|mh||5||||zh|1id|o
+Dependance Slezský dvůr|mh||4||||103|1e6|o
+Ubytování Na Stezce|mh||2||||1k2|1em|o
+AHR ubytování|mh||||||1jy|13k|o
+Apartments under the Cross hill|mh||||||y7|1qr|o
+Apartmán v centru|mh|||Školní 230/7|||10b|1ko|o
+Bezruč|h|||Priessnitzova 302/25|79001||12z|1fq|o
+Bílý kříž|h|||Priessnitzova 235/16|79001||133|1fr|o
+Hotel Koruna|h||||||zq|1ko|o
+Hotel Křížový vrch|h||||||z2|1qj|o
+Hotel Praděd|h||||||zl|1ki|o
+Hotel Rychleby|h||||||1ku|146|o
+Hotel Slovan|h||||||106|1ku|o
+Hotel Staříč|h||||||zo|1k6|o
+Jubilejní vila|h|||Priessnitzova 308/33|79001||12u|1gm|o
+Krásná vyhlídka|mh||||||x9|1rx|o
+Lékařská vila|h|||Priessnitzova 913/26|79001||13j|1ga|o
+Maryčka|h|||Priessnitzova 287/10|79001||12t|1fk|o
+Mír|h|||Priessnitzova 115/31|79001||12r|1gi|o
+Nigra Aqua Bike Pension|h|||47|||1m8|16r|o
+Penzion Gräfenberg|mh|||Priessnitzova 224/3|79001||11k|1gj|o
+Penzion Iva|mh||||||ug|1rk|o
+Penzion Jeseník|mh||||||101|1jl|o
+Penzion Laguna|mh||||||zf|1it|o
+Penzion Na Úbočí|mh||||||10e|1jr|o
+Penzion Peklo|mh||||||12k|1c3|o
+Penzion Vera|mh|||Žižkova 846/17|||yp|1lc|o
+Pišlikdum|mh|||110|79053||1k6|1ei|o
+Priessnitz|h|||Priessnitzova 912/45|79001||137|1gn|o
+Radost|ah||||||1jn|17w|o
+Ripper|h|||Priessnitzova 174/27|79001||12x|1g3|o
+Rychlebské stezky - Ubytovna|ah||||||1m7|16z|o
+Slunný dvůr|h||||||12f|1g3|o
+Ubytování Na Staré faře|mh||||||1mj|17o|o
+Ubytování Pod mlýnem|mh||||||1o8|19v|o
+Ubytování u Antošů|mh||||||zf|1ix|o
+Vila na kolonádě|h|||Priessnitzova 1345/49a|79001||12y|1h3|o
+Vojenská lázeňská léčebna|h|||Myslbekova 309/6|79001||12l|1fe|o
+Wellness & Spa hotel Villa Regenhart|h|4||Josefa Hory 673/11|79001||10c|1md|o
+Wolker|h|||Priessnitzova 268/14|79001||130|1fk|o
+Černá perla|mh||||||1m9|167|o
+Kovárna Černá Voda|ap|||170|79054||1mg|16i|mo
+Vila U Parku|ap|||Karla Čapka 553/6|||z9|1me|mo

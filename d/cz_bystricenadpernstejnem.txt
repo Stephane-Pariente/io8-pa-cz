@@ -1,0 +1,5 @@
+@cz_bystricenadpernstejnem|49.3|16.1|cz|Bystřice nad Pernštejnem
+Ala hotel|h|||K Ochozi 1405|59301||1n0|170|o
+Slovácka Chalupa|mh||||||1cd|146|o
+Chalet (nom non renseigné)|ch||||||1mi|157|mo
+Penzion U statkářky|ap||||||zz|yc|mo

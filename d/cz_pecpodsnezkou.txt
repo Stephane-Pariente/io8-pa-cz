@@ -1,0 +1,67 @@
+@cz_pecpodsnezkou|50.5|15.6|cz|Pec pod Sněžkou
+Bouda v Obřím Dole|mh||11||||1nu|yf|o
+Alena|mh||||||1ht|13y|o
+Apartmány Firn|mh|||295|54221||1hm|101|o
+Apartmány Zelený potok|h||||||1h0|zt|o
+Avia|mh||||||1j8|zy|o
+Barborka u Holečků|mh||||||1il|zt|o
+Bivoj|mh|||133|54221||1je|11g|o
+Bouda Máma|h|4||124|54221||1ls|10t|o
+Bílá labuť|mh||||||1f2|10k|o
+Chata Orlik|h||||||1hi|11u|o
+Děčínská bouda|mh|||181|54221||1mi|15j|o
+Havlova bouda|mh||||||1fu|113|o
+Hotel / Restaurant PECR Deep|h|||356|54221||1it|128|o
+Hotel Corso|h||||||1i8|12m|o
+Hotel Emerich|h||||||1fk|11i|o
+Hotel Energetik|h||||||1gm|vt|o
+Hotel Horizont|h||||||1ij|11p|o
+Hotel Krokus|h||||||1im|12h|o
+Hotel Oddech|h||||||1b5|z5|o
+Hotel PECR Well|h|4||344|||1if|12m|o
+Hotel Tetřívek|mh|||159|54221||1gt|17w|o
+Irena|mh||||||1i8|14p|o
+Kladenka|h|3|||||1ea|144|o
+Kolínská bouda|h||||||1bb|128|o
+Květa|mh||||||1gi|zj|o
+Lidická bouda|h||||||1bj|z9|o
+Lékařský dům|mh||||||1i0|11e|o
+Mikeš|mh||||||1gn|zn|o
+Pension Horsky|mh||||||1hl|149|o
+Pension Skalický|mh||||||1e6|y0|o
+Pension Snezna|mh||||||1h2|14t|o
+Pension Toska|mh||||||1h0|163|o
+Pension Říp|mh||||||1gp|1d3|o
+Penzion A+A|mh||||||1iw|10j|o
+Penzion Doulík|mh|||Okolo Pece 174|542 21||1hc|105|o
+Penzion Karkulka|mh|||185|54221||1gp|107|o
+Penzion Kobr|mh||||||1hj|1dp|o
+Penzion Logla|h|||200|54221||1j1|zh|o
+Penzion U Potoka|mh||||||1g9|za|o
+Penzion Veronika|mh||||||1i9|10x|o
+Penzion Zákon|mh||||||1fb|x3|o
+Pražská bouda|h||||||1bf|106|o
+Residence Post|mh||||||1i7|11q|o
+Roubenka Kristýnka|h||||||1i8|14q|o
+Slunečná|mh|||132|54221||1jj|11g|o
+Sluníčko|mh||||||1ir|12l|o
+Sněžka - penzion & restaurace|mh||||||1ij|12j|o
+Starý mlýn|mh|||240|54221||1gf|1dl|o
+U Bláhů|mh||||||1hj|10m|o
+U Kapličky|mh|||298|54221||1j0|122|o
+U Marie|mh|||136|54221||1iy|11q|o
+Vysoká stráž|mh||||||1jd|zb|o
+Zuzana|mh||||||1gz|16a|o
+chata Protěž|mh|||30|54221||1cv|yc|o
+horská chata Dimrovka|mh|||Zahrádky 28|54221||1d9|ye|o
+hotel Děvín|h||||||1jg|z8|o
+hotel Hořec|h||||||1ig|12g|o
+hotel Hvězda|h||||||1hx|119|o
+penzion Karel Hofman|mh||||||1fz|z9|o
+penzion Koula|mh||||||1ik|10z|o
+penzion Míša|mh||||||1gm|17p|o
+Čapkova chata|mh|||42|54221||1ee|xp|o
+Žižkova bouda|h||||||1df|z9|o
+Chata pod Studničnou|ch||||||1m2|z0|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1cx|yn|mo
+Svatý Vavřinec|ap||||||1ib|123|mo

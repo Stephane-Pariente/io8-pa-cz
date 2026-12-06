@@ -1,0 +1,14 @@
+@cz_zlatehory|50.1|17.2|cz|Zlaté Hory
+Farma Foltis|mh||||||16d|26a|o
+Hotel Minerál|h|||Polská 392|79376||1a8|1i7|o
+Hotel Praděd Thamm|h||||||185|1j8|o
+Hotýlek U Pekina|h|||44|79376||12y|14v|o
+Penzion Eden|mh||||||16j|2hm|o
+Penzion Modrý zvonek|mh|||Náměstí Svobody 88|79376||19e|1ih|o
+Penzion a restaurace U Horáků|mh||||||1d9|1h1|o
+Roubenky - Horní údolí|mh||||||x0|15g|o
+Středisko Doubrava|mh|||Ondřejovice 53|79376||17r|15i|o
+V Gruntě|mh||||||12u|14m|o
+Vilka Anna|mh||||||15i|2lt|o
+Mezi pařezy|ap||2||||1e3|vc|mo
+Na samotě u lesa|ap||2||||1dz|vi|mo

@@ -1,0 +1,30 @@
+@cz_stachy|48.9|13.5|cz|Stachy
+Chata Na Losenici|h||14||||1jl|s9|o
+Chata Churanov|h|||Zadov 157|38473||1bf|xd|o
+Chata Mládí|h||||||1b1|zk|o
+Cihelny|h||||||1aw|z8|o
+Dobrá chata|h||||||1c4|10z|o
+Ekostatek Michalov|mh||||||1l8|14f|o
+Elsyn dvůr|h||||||1ck|15z|o
+Hotel Churáňov|h|||Zadov 13|38473||1b2|yv|o
+Hotel Zadov|h||||||1ap|yf|o
+Josef Trázník|mh||||||1kw|134|o
+Penzion Anna|mh||||||1a5|y0|o
+Penzion Lucie|mh|||Zadov 352|38473||1bb|za|o
+Penzion Rybářská bašta|mh|||432|38473||1ka|18k|o
+Rankel Sepp|mh||||||1l0|12h|o
+Sporthotel Olympia|h|||Zadov 349|38473||1ak|xj|o
+U Andresu|mh||||||1fy|139|o
+U Churanu|mh||||||1bn|w9|o
+U Dvou rysů|h||||||1c3|164|o
+U Horejšů|h||||||1as|yp|o
+U Jakobu|mh||||||1e3|ze|o
+U Krystalu|mh||||||1bh|wd|o
+U Lanovky|h||||||1bh|zh|o
+U Lenců|mh|||Zadov 18|38473||19x|xw|o
+U Ryplů|h||||||1aj|ys|o
+U Sýkorů|mh||||||1az|12r|o
+Ubytování U Vyhlídky|mh|||Zadov 433|38473||1a0|y6|o
+Visitky|mh||||||1a7|y7|o
+penzion Lucie|mh||||||1l7|14f|o
+U Josefů|ch||||||1fn|z1|mo

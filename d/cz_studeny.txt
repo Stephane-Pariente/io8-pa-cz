@@ -1,0 +1,5 @@
+@cz_studeny|50.7|14.3|cz|Studený
+Pension Kamzík|h|||35|40502||141|12d|o
+Stará škola|h|||ev.46|40502||148|126|o
+Zámeček|h||||||168|xp|o
+Chalupa Hanička|ap||||||14f|110|mo

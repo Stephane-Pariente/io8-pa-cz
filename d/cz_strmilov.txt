@@ -1,0 +1,12 @@
+@cz_strmilov|49.0|15.0|cz|Strmilov
+Dajan|mh||||||17f|1ir|o
+Gambit|mh||||||180|1k3|o
+Hotel Bartušek|h||||||1g2|27h|o
+Hotel Komorník|h||||||18a|1k9|o
+Pension Pod Šibeňákem|mh||||||18m|1lh|o
+Penzion Pražák|mh||||||19a|1le|o
+Chalet (nom non renseigné)|ch||||||185|1jj|mo
+Hezká chalupa|ch|||Obcizna 199|37853||18t|1j4|mo
+Hezká chalupa 2.0|ch||||||197|1jd|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1j6|1up|mo
+Prázdninový dům Cihelna|ch||||||19h|1i0|mo

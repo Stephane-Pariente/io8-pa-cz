@@ -1,0 +1,9 @@
+@cz_bykovice|49.2|16.3|cz|Býkovice
+Phlora|mh||3||||1y1|1sy|o
+Artis|mh||||||20p|1a1|o
+Fara Bedřichov|ah||||||20v|1ae|o
+Hotel Lysice|h||||||1y1|1tk|o
+Hotel Sladovna|h||||||1nt|26h|o
+Jižní portál|mh||||||1dy|1vk|o
+Porčův mlýn|mh||||||1rg|1sn|o
+U tří volů|mh|||30|67971||1rw|1u0|o

@@ -1,0 +1,20 @@
+@cz_hlinsko|49.5|15.7|cz|Hlinsko
+Hotel Čertovina|h||11||||25o|1tz|o
+Chata na Stráni|h||||||1xh|1j6|o
+Penzion Betlém|mh||||||212|1le|o
+Penzion Střela Krucemburk|h|||Mikuláše Střely 223|||1h1|13b|o
+Penzion U Kaštanu|h||||||298|16j|o
+Penzion U Tvrze|h||||||20c|1li|o
+Penzion Zlatá studna|h||||||23a|1pk|o
+Stanský mlýn|h||||||1xp|19u|o
+Styl|h||||||1yk|1je|o
+U Pecinů|mh||||||1tf|xy|o
+Ubytování BBS|h||||||20p|1m8|o
+Ubytování v chaloupce na Betlémě|h|||Čelakovského 183|539 01||20t|1li|o
+Youth For Christ Immanuel, z.s.|h||||||1y6|vv|o
+Appartement touristique (nom non renseigné)|ap||||||26r|1cd|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||200|1lo|mo
+Chalupa Dřevíkov 10|ch||||||21i|zn|mo
+Hôtel (nom non renseigné)|h||||||1yn|1j3|mo
+Roubenka U Veselého Kopce|ch||||||20l|zk|mo
+Ubytování u Drapalíků|ch||||||21g|zx|mo

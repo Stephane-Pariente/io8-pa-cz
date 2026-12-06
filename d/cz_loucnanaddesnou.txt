@@ -1,0 +1,30 @@
+@cz_loucnanaddesnou|49.9|16.9|cz|Loučná nad Desnou
+Valdes|h|3|10||||1br|1gs|o
+Biograf|mh||||||1dj|1gd|o
+Brněnka|mh||||||114|zj|o
+Fara hostinec|mh|||Loučná nad Desnou 42|78811||1bh|1gt|o
+Holba|mh||||||1ce|1gv|o
+Horinka|mh||||||10l|12f|o
+Laštovicová|mh||||||121|13g|o
+Mlýn|mh||||||zg|124|o
+Míla|mh||||||12s|15e|o
+Na staré poště|mh||||||1am|1hh|o
+Nonstop|mh||||||121|13z|o
+Oáza|mh||||||1cg|1fy|o
+Penzion FIT|mh||||||13i|15p|o
+Penzion Terasa|mh||||||11x|13w|o
+Penzion Trombly|mh||||||1hx|1if|o
+Penzion Zálesí|mh||||||1hg|1i2|o
+Pod Kamencom|mh||||||1dd|1gf|o
+Praděd|h||||||10n|12z|o
+Přerovka|mh||||||13p|160|o
+Relax centrum Gól|mh||||||1e0|1g4|o
+Ubytování Milan Okoun|mh||||||11z|155|o
+Ubytování u Loupanců|mh||||||11c|13y|o
+Vaněk|mh||||||yj|yl|o
+Švihák lázeňský|mh||||||11m|14d|o
+Žerotín|mh||||||zf|12a|o
+Apartmán U Zámku|ap|||Loučná nad Desnou 95|788 11||1bh|1gr|mo
+Apartmány Pod Zálesím|ap||||||1hc|1hz|mo
+Apartmány Vojtěška|ap||||||1hb|1hy|mo
+Chalupa Ludmila|ch||||||1fc|1gv|mo

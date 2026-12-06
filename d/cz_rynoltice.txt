@@ -1,0 +1,10 @@
+@cz_rynoltice|50.6|14.7|cz|Rynoltice
+Hotel U Pekaře|h|||210|46353||1hx|14p|o
+Jítrava|h||||||1hg|175|o
+Sportturia|mh|||59|46353||1jt|vn|o
+U Budulínka|mh||||||1jn|vh|o
+Black Cattle Camp|ch||||||1aw|114|mo
+Fara Jítrava|ap||||||1gw|17c|mo
+U sloních kamenů|ap|||Jitrava 174|46353||1hx|15q|mo
+U sloních kamenů|ap||||||1ha|17f|mo
+Černá Louže|ch||||||1jl|ya|mo

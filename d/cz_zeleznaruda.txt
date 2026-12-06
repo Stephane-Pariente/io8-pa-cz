@@ -1,0 +1,46 @@
+@cz_zeleznaruda|49.0|13.0|cz|Železná Ruda
+Orea Resort Horizont|h|4|117|Pancíř 126|34004||1ah|1w0|o
+Hotel Magnetit|h||34|Klatovská 129|34004||128|1tc|o
+Hotel Šumava|h||10|1. máje 18|340 04||12b|1sh|o
+Belveder|h||||||13r|1uj|o
+Bohmerwald|mh||||||11s|1sv|o
+Buk|h||||||1hb|1q8|o
+Casino & Hotel ADMIRAL Alžbětín|h||||||z0|1n0|o
+Chata Obzor|h||||||12i|1s4|o
+Chata Ořovský|h|||ev.35|34004||14d|1w8|o
+Chata Pancíř|h||||||1dg|1yj|o
+Diana|mh||||||138|1ss|o
+Horská chata Kamzík|mh||||||19u|1ov|o
+Hotel Bohemia|h||||||19w|1pq|o
+Hotel Certova Chata|h||||||18b|1ov|o
+Hotel Gradl|h|||299|34004||125|1wl|o
+Hotel Ostrý|h|||1. máje 127|34004||127|1sh|o
+Hotel Sirotek|h|||89|34004||19i|1qh|o
+Hotel Stella|h|||91|34004||19l|1qx|o
+Karl|h||||||1c1|1qm|o
+Kemp Keramika|mh||||||12b|1sq|o
+Malá Paříž|h||||||18r|1qb|o
+Pension Pamferka - Restaurant|mh||||||16j|1yx|o
+Penzion Avalanche|h||||||18k|1qy|o
+Penzion Bečvářův srub|mh|||201|34022||1kv|1lu|o
+Penzion Bobešova bouda|h||||||12h|1tz|o
+Penzion Habr|h||||||12m|1ry|o
+Penzion Havelka|mh||||||131|1s3|o
+Penzion Lucie|h||||||1bh|1ri|o
+Penzion N07|h||||||18p|1qf|o
+Penzion Sport|h||||||12m|1uh|o
+Penzion St. Moritz|h||||||12q|1ud|o
+Pohádka|mh||||||1i6|1qh|o
+Rebel|mh||||||17h|1ob|o
+Resort Šumava Javorná|ah||||||1om|2dk|o
+Rychta|mh|||67|34022||1my|1ig|o
+Spitzberg|h||||||18n|1qr|o
+U Jelena|mh||||||12a|1s4|o
+U Larvů|mh||||||zp|1oi|o
+Ubytovna Maxa|h||||||18o|1qi|o
+Čertův Mlýn|h||||||16n|1q3|o
+Apartmány Elisabeth|ap||||||xu|1m4|mo
+Chata Rozhlas|ap||||||15e|1pn|mo
+Restaurant Javor|ap|||Javorská 23|34004||122|1sr|mo
+Rezidence Klostermann|ap||||||124|1sw|mo
+Rezidence Šumava|ap||||||123|1sv|mo

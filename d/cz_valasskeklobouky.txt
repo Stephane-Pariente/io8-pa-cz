@@ -1,0 +1,12 @@
+@cz_valasskeklobouky|49.0|17.8|cz|Valašské Klobouky
+Alfacentrum|h||||||12u|1lk|o
+Hostinec u Sedmi Kulí|mh||||||sr|255|o
+Hotel u nádraží|h||||||13o|1ps|o
+Jelenovská|h||||||yl|1k9|o
+Penzion na Sychrově|mh||||||138|1j4|o
+Penzion Čertovy skály|mh||||||1o2|1xg|o
+Ranč u Sedmi Kulí|mh||||||sr|256|o
+Turistická ubytovna|mh||||||17h|276|o
+Chata Lyžařská|ch||||||yq|1km|mo
+Rekreačním Středisku Královec|ch||||||11g|1w6|mo
+Spartak|ch||||||ya|1kq|mo

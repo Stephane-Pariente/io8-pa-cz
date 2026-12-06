@@ -1,0 +1,8 @@
+@cz_suchdolnadluznici|48.7|14.6|cz|Suchdol nad Lužnicí
+Dana Kavinová|mh|||Pražská 406|37806||1if|269|o
+Penzion Kamínek|mh||||||vm|1te|o
+Penzion Červené Blato|mh||||||177|1g3|o
+Turistická ubytovna U jezera|ah||||||1j6|2cc|o
+U Jezárka|h||||||1ku|26b|o
+U Látalů|mh|||Lužnická 86|37806||1jj|275|o
+U kostela|mh||||||1g7|24b|o

@@ -1,0 +1,7 @@
+@cz_hrubaskala|50.4|15.0|cz|Hrubá Skála
+EA Zámecký hotel Hrubá Skála|h|||3|51101||14a|1hu|o
+Hotel Lázně Sedmihorky|h||||||16n|1il|o
+Hotel Štekl|h|||5|51101||144|1ho|o
+Penzion Vyskeř|ah||||||101|17z|o
+Polepšovna|ah||||||ys|1fe|o
+Ubytování HS|ah||||||132|1j5|o

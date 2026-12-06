@@ -1,0 +1,13 @@
+@cz_borovalada|48.8|13.5|cz|Borová Lada
+Apartmány 009|mh||||||1gp|186|o
+Apartmány Borová Lada|mh||||||1gs|180|o
+Apartmány Zlatá Lada|mh||||||1gk|19m|o
+Apartmány u Hojdarů|mh||||||1lt|1an|o
+Penzion Borováček|mh|2|||||1gs|18k|o
+Penzion Borůvka|mh||||||1gs|18a|o
+Penzion Kavalier|mh||||||1gv|18l|o
+Penzion Na radnici|mh||||||1gr|18e|o
+Penzion Pod homolí|mh||||||1gn|19l|o
+U krále Šumavy|mh||||||1h1|183|o
+Appartement touristique (nom non renseigné)|ap|||Svinná Lada 27|384 92||1ig|16y|mo
+Maison d'hôtes (nom non renseigné)|mh||||||17q|z2|mo

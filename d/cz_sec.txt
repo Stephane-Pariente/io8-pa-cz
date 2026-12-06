@@ -1,0 +1,10 @@
+@cz_sec|49.7|15.5|cz|Seč
+Hotel Kapitán|h|3|||||xd|16a|o
+Hotel Seč|h|||Chrudimská 235|53807||14x|17w|o
+Hájenka|mh||||||yt|160|o
+Jezerka|h|4|||||xq|18a|o
+Penzion U čtyřlístku|mh||||||12a|1da|o
+Chata U Hráze|ap||9|167|53807||125|17n|mo
+Apartmány 13 Seč|ap||5|nám. Prof. Č. Strouhala 13|53807||14s|17f|mo
+Apartmán U Louky|ap|||náměstí Míru 333|53807||16f|17e|mo
+Rekreační středisko Tramo|ch||||||xf|17v|mo

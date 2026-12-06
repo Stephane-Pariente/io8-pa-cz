@@ -1,0 +1,6 @@
+@cz_suchdol|50.0|14.2|cz|Suchdol
+Carl Inn|h|||Sídlištní 1167/1|16500||107|1eg|o
+Elio Garni|h|3|||||zp|1e3|o
+Hotel Galaxie|h|4|||||11p|1ed|o
+Milada|h||||||y2|1g4|o
+Hôtel (nom non renseigné)|h||||||y9|1b8|mo

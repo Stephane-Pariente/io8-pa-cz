@@ -1,0 +1,6 @@
+@cz_svetlanadsazavou|49.5|15.2|cz|Světlá nad Sázavou
+Aparthotel František|h||12|Komenského 240|58291||1b5|1l3|o
+Hotel Barbora|h||||||1ah|1kl|o
+Mariadol|mh||||||17o|1d7|o
+Penzion 104|mh||||||1a7|1l9|o
+Villa Amenity|mh||||||1as|1km|o

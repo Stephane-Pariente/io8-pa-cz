@@ -1,0 +1,13 @@
+@cz_tynecnadsazavou|49.6|14.4|cz|Týnec nad Sázavou
+Amber Hotel Konopiště|h||||||1c9|23k|o
+Hotel Atlas|h||||||1eb|26w|o
+Hotel Benica|h||||||1cw|24r|o
+Hotel Konopiště Nová Myslivna|h||||||1f0|1zh|o
+Hotel Týnec|h|||Klusáčkova 2|25741||1ru|1gz|o
+Majka am See|ah||||||1a3|1yc|o
+Mlýn Brejlov|mh||||||1us|192|o
+Penzion Konopiště|mh||||||1eu|1zf|o
+Penzion Zámek Lešany|mh||||||1vd|yt|o
+PilotClub|mh||||||124|1vu|o
+Ubytování Netvořice|ah||||||1oi|wp|o
+Maison d'hôtes (nom non renseigné)|mh||||||125|1vv|mo

@@ -1,0 +1,9 @@
+@cz_dolnivestonice|48.7|16.5|cz|Dolní Věstonice
+Chalupa U studny|mh||3|Školní 89|69129||1fy|14i|o
+Chalupa V Dolních|mh||3|Školní 88|69129||1fy|14h|o
+Habánský Dům|mh||||||1gb|13q|o
+Hájovna|mh||||||1fr|12y|o
+Moravský statek Strachotín|mh||||||1kh|15t|o
+U Langrů|mh||||||1fz|16u|o
+Ubytovna ZŠ Dolní Věstonice|ah||||||1fr|143|o
+Vinařství Jova-Zůl|mh||||||1m5|13x|o

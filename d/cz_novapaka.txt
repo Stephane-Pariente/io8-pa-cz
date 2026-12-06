@@ -1,0 +1,11 @@
+@cz_novapaka|50.3|15.3|cz|Nová Paka
+Pension Kovárna|mh||4|Vidochov 4|50901||1nh|1zu|o
+Hotel Štikov|h||||||1gr|1u2|o
+Jaroslav Sláma - Lovecká chata|ah||||||1js|1sm|o
+Ježkův statek|mo||||||1hb|1po|o
+Oldřich Vrabec - Staropacká sokolovna|h||||||1nj|1gz|o
+Pension Mája|h||||||1ka|1sa|o
+Pension Novopacké sklepy|mo||||||1ih|1na|o
+Pension U Sklepáka|mo||||||1ih|1n9|o
+Penzion U Myšáka|h||||||1mk|2dg|o
+Tomáš Buchal - Chalupa Jana|h||||||1ni|207|o

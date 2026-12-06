@@ -1,0 +1,8 @@
+@cz_zdikov|48.9|13.5|cz|Zdíkov
+Adamův Dvur|mh||6||||1f6|1dq|o
+Hotel Bohemia|h|||243|38472||1f3|1il|o
+Kemp a penzion Kateřinský mlýn|h||||||1hv|1uh|o
+U Provazníka|mh||||||1d5|18z|o
+U Ratajů|mh||||||1et|1is|o
+U Rychtářů|mh||||||1fi|1dj|o
+Hôtel (nom non renseigné)|h|4||1|38472||1f1|1iv|mo

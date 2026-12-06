@@ -1,0 +1,10 @@
+@cz_ctyrkoly|49.7|14.5|cz|Čtyřkoly
+Hotel Lauřím|h||||||18a|187|o
+Penzion U Čerta|h|||82|25722||1ax|1oy|o
+Penzion s možností hodinového ubytování|mh||||||16r|1av|o
+Pyšelka|mh||||||18p|1is|o
+Sen|h||||||1iu|1nn|o
+Ve Mlejně|h||||||16i|1c2|o
+Auberge de jeunesse (nom non renseigné)|ah||||||ut|1qk|mo
+Hôtel (nom non renseigné)|h||||||1cf|1pp|mo
+Hôtel (nom non renseigné)|h||||||1e8|1s3|mo

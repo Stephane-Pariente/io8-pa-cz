@@ -1,0 +1,9 @@
+@cz_rudnik|50.4|15.5|cz|Rudník
+Bílý Dvůr Pension a restaurace|mh||||||1cd|1r2|o
+Hotel Auri|h|3|||||1ik|1t8|o
+Pension Heřman|mh||||||1i8|1ss|o
+Rodinný pension U Soudku|mh||||||14v|1pq|o
+Apartmán KLUGE 1909|ap|||Rudník 128|54372||1ib|1sq|mo
+Apartmán u starého pivovaru|ap|||Rudník 128|54372||1ia|1sr|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1a7|1ea|mo
+Soví Hnízdo Apartment De Lux|ap|||Rudník 128|54372||1ib|1sp|mo

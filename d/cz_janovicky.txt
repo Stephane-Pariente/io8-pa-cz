@@ -1,0 +1,6 @@
+@cz_janovicky|50.5|16.2|cz|Janovičky
+Chata Andrea|mh|||36|55001||134|18c|o
+Panorama|mh|3|||||12y|189|o
+Penzion Diana|mh|||29|55001||139|18n|o
+Penzion Zámeček|mh|||62|55001||13n|184|o
+Vyhlídka|mh|||63|55001||13j|18d|o

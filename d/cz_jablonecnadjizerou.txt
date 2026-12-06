@@ -1,0 +1,12 @@
+@cz_jablonecnadjizerou|50.5|15.3|cz|Jablonec nad Jizerou
+Apartmán Frantik|mh||||||1ls|yc|o
+Hotel Krakonoš|h|||425|51243||1ks|zm|o
+Hotel Prajsko|h||||||1k8|10c|o
+Penzion Breuer|mh||||||1kv|zk|o
+Penzion Prokop|mh|||348|512 43||1kz|zs|o
+Penzion U vleku|mh||||||1k0|z3|o
+Penzion u Zemánků|mh|||571|512 43||1jy|z2|o
+Ubytovna TJ Sokol|mh|||238|51243||1l7|zm|o
+Ubytování Novotná|mh||||||1jh|z8|o
+Ubytování Ulrich|mh||||||1k5|ys|o
+Apartmány Jabloneček|ap|||Jablonec nad Jizerou 246|51243||1kr|zt|mo

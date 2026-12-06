@@ -1,0 +1,5 @@
+@cz_oseknadbecvou|49.3|17.4|cz|Osek nad Bečvou
+Motorest Osečanka|mo||16|Osek nad Bečvou 76|75122||1mb|x6|o
+Ubytovna|ah||||||1l1|vq|o
+Myslivecka chata Pavlovice u Prerova|ch||||||19f|17r|mo
+Resort Radslavice|ap||||||1e6|wj|mo

@@ -1,0 +1,5 @@
+@cz_pustkovec|49.7|18.0|cz|Pustkovec
+Hotel Garni VŠB|h|3|||||11w|189|o
+Penzion Aida|mh|||Pustkovecká 4/108|70800||13b|19q|o
+Penzion Poruba|mo|||Opavská 89/115|70800||12p|17u|o
+Motel (nom non renseigné)|mo||||||12p|17v|mo

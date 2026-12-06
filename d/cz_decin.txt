@@ -1,0 +1,30 @@
+@cz_decin|50.6|13.9|cz|Děčín
+Belveder|h||10|105|407 14||1x9|2hh|o
+Penzion Lokotka|mh||7|Práce 1966/17|||1ca|2c0|o
+K-haus|h||5||||1cb|2ba|o
+Dřevák|mh||4||||1mw|26f|o
+Andy|mh|||Teplická 346/40a|40502||1cy|2a9|o
+Aqua Hotel|h|||Ploučnická 1297/10|||1c4|2fo|o
+Booking Tržní|mh|||Tržní 110/17|40502||1cm|2aj|o
+City Apartment Děčín|h||||||1dy|2cw|o
+Hostel Děčín|ah|||Čsl. mládeže 195/21|40502||1cf|2bi|o
+Hostel Děčín Na Skřivánce|h||||||1cy|2bk|o
+Hotel Faust|h||||||1dj|2f1|o
+Hotel Kocanda|h|||Rytířská 77/2|||1bw|2ep|o
+Hotel Post|h||||||1e9|2fb|o
+Hotel Pošta|h||||||1e8|2fb|o
+Hotel Výpřež - Děčín|h||||||1f7|2lw|o
+Hotel Zlatá Lípa|h|4||Sv. Čecha 57|40502||1gp|28l|o
+Hotel a kemp Formule|h|2||Pěší 113|407 11||10h|29h|o
+Hotel Česká Koruna|h|||Masarykovo náměstí 60|40501||1e4|2f8|o
+Kristin Hrádek|h||||||1qq|1np|o
+Maxičky|h||||40502||1lf|26f|o
+Penzion Blanka|mh||||||1bc|2ht|o
+Penzion Via Ferrata|mh||||||1dr|2cp|o
+Pod Rozhlednou|mh|||Sněžník 125|405 02||1hp|1m3|o
+Resort LUFT Sněžník|h|||Sněžník 106|||1fk|1it|o
+Ubytování v Jurtě|h|||Pěší 9|407 11||108|28u|o
+apartman.lara|h|||Družební 40|40502||10c|28a|o
+penzion Za větrem|mh||||||1ff|26q|o
+Apartment Deny|ap||||||1cp|2ad|mo
+Appartement touristique (nom non renseigné)|ap||||||1do|2dq|mo

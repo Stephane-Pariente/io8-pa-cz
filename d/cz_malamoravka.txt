@@ -1,0 +1,20 @@
+@cz_malamoravka|49.8|17.1|cz|Malá Morávka
+Neptun|h||60||||1r5|1n1|o
+Penzion Pohoda|mh||7||||1ob|1n7|o
+Brans|h||||||1te|1lo|o
+Chalupa u medvěda|mh||||||1pg|1kg|o
+Chata Eduard|h||||||2lj|tx|o
+Hotel Petrovy kameny|h||||||24n|yq|o
+Hotel Praděd – Vysílač|h|||ev.38|79336||26m|10f|o
+Hotel Slezan|h|3|||||1gt|2ur|o
+Kopřivná|h||||||1t5|1lk|o
+Montenegro|h||||||1ix|2wv|o
+Na rychtě|mh||||||1of|1nd|o
+Pension Ve mlýně|mh||||||1tv|1ly|o
+Penzion Mariana|mh||||||1on|1vt|o
+Penzion Pod Kapličkou|mh|2||75|79336||1pg|1mv|o
+Penzion Růženka|mh||||||1ov|1xi|o
+Penzion Sofie|mh||||||1nl|1o0|o
+Penzion U Pelikána|mh||||||1wl|2bl|o
+Chalupa Mezi Kopci|ap||||||1pk|1sb|mo
+Sedmikráska|ch||||||1r6|1nc|mo

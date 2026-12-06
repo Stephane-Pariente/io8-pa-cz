@@ -1,0 +1,5 @@
+@cz_prazmo|49.4|18.3|cz|Pražmo
+Hotel Morávka|h||||||1jv|1nr|o
+Hotel Travný|h|||88|73904||1mb|1g0|o
+Morávka Mountain Resort|h||||||1i5|1pt|o
+Pod Žorem|mh||||||1gg|1cw|o

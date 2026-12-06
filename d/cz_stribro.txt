@@ -1,0 +1,9 @@
+@cz_stribro|49.5|12.7|cz|Stříbro
+Hotel U Branky|h|3||Plzeňská 420|34901||1x6|2b6|o
+Pension Q|mh|||Benešova 482|34901||1yi|2bn|o
+Penzion Chanos|mh|||Havlíčkova 1341|34901||1yr|2b1|o
+Turistická ubytovna Na Rychtě|mh||||||21w|1mb|o
+Turistická ubytovna Na Zámku|mh||||||225|1mq|o
+Wellness hotel Alfredov|h|4|||||1ff|2k2|o
+Chalet (nom non renseigné)|ch||||||1x0|29s|mo
+Letní tábor Svojšín|ch||||||22h|1h1|mo

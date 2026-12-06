@@ -1,0 +1,5 @@
+@cz_velkepopovice|49.8|14.4|cz|Velké Popovice
+Hotel U Ledu|h|3||Ringhofferova 336|25169||yy|1ts|o
+Hotel zámek Berchtold|h|3|||||zt|22b|o
+Park Hotel Popovičky|h||||||191|1j5|o
+U Studny|mh||||||11o|2e1|o

@@ -1,0 +1,13 @@
+@cz_loket|50.0|12.6|cz|Loket
+Goethe|h|3|13|T. G. Masaryka 22/56|35733||1fp|16u|o
+Atmosféra restaurant & Rooms|h|||T. G. Masaryka 112|35733||1fl|16q|o
+Bílý kůň|h|||T. G. Masaryka 109/53|35733||1fl|16v|o
+Císař Ferdinand|h|||T. G. Masaryka 136/81|35733||1fw|16f|o
+Haus Stein Elbogen|h|||Rooseveltova 181/4|35733||1gb|17n|o
+Pension Hana|mh|||Československé armády 373/13|35733||1h1|16u|o
+Pension U Frídy|mh|||Zámecká 20/3|35733||1fs|16t|o
+Pension Ulrika|mh|||T. G. Masaryka 19/1|35733||1fq|16s|o
+Penzion Atmosféra|mh|||T. G. Masaryka 112/59|35733||1fm|16q|o
+Penzion Ve Skále|mh|||Nádražní 232/2|35733||1gi|179|o
+Pod jezem|mh|||Zahradní 359/38|35733||1fc|16w|o
+St. Florián|h|||T. G. Masaryka 135/70|35733||1fw|16j|o

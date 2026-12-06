@@ -1,0 +1,34 @@
+@cz_staremesto|48.9|16.7|cz|Staré Město
+Penzion Max|mh|4|6||||1ci|5ne|o
+Chata Erlina|ah|||20|788 32||9rb|1i6|o
+Dvůr pod Starýma Horama|mh||||||16i|53p|o
+Hospůdka na Haldě|mh||||||17k|53f|o
+Hotel Mlýn|h||||||1ke|5cg|o
+Hotel Skanzen|h|3|||||1kf|5gs|o
+Hotel Synot|h||||||1dp|5or|o
+Internát Stojanova gymnázia|ah||||||1kj|5cv|o
+Penzion Bobule|mh|||Tovární 497|686 03||1cw|5l2|o
+Penzion Břestek|mh||||||1kd|50d|o
+Penzion Ego|mh|3|||||1cd|5mh|o
+Penzion Iluze|mh||||||9q6|1w6|o
+Penzion Korzár|mh||||||1f1|5p2|o
+Penzion Maco|mh||||||1hq|4uh|o
+Penzion Na Přehradě|h||||||1d8|4wv|o
+Penzion Na náměstí|mh||||||1fu|4xk|o
+Penzion Národní dům|mh||||||9qi|1wd|o
+Penzion Villa Rozárka|mh||||||1d6|5pb|o
+Pod Kaštanem|mh||||||10x|59q|o
+Sněženka|h|3||Hynčice pod Sušinou 15|78832||9pe|1kk|o
+Studio Charis, s.r.o.|h||||||1d8|5nw|o
+TC Staré Město, z.s.|mh||||||1e7|5nq|o
+Ubytovna|ah||||||1cy|5ne|o
+Ubytovna U Cukrovaru|h||||||1bc|5jq|o
+Ubytovna Vrami|ah||||||1ce|5my|o
+Ubytování U Morisse|mh||||||9q4|1w5|o
+Ubytování na Slovácku|ah||||||1d5|5q0|o
+hotel Buchlovice|h||||||1fr|4x7|o
+Apartmány Břestek|ap||||||1l3|4zd|mo
+Hôtel (nom non renseigné)|h|||Kladská ev.35|78832||9rj|1wd|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1bu|4wn|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1f7|4w8|mo
+Maison d'hôtes (nom non renseigné)|mh||||||14z|5fb|mo

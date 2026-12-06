@@ -1,0 +1,4 @@
+@cz_stav|50.3|15.3|cz|Stav
+Penzion Kavka|mh||||||1b4|1jc|o
+U Bílého lva|h||||||118|129|o
+Zdeněk Beneš|mh|||23|50901||17v|1b6|o

@@ -1,0 +1,9 @@
+@cz_tisa|50.6|13.8|cz|Tisá
+Hotel Ostrov|h|4|31|Ostrov u Tisé 12|403 36||1kn|1wd|o
+Country House Tisá|mh|||538|40336||1fl|1nd|o
+Eva|mh||||||1f4|1t3|o
+Pension Na konci|mh||||||1f0|1uk|o
+Pension U Koupaliště|mh||||||1f8|1rf|o
+Penzion Na kovárně|mh||||||1fw|1on|o
+Restaurant Penzion Orion|mh||||||1g7|1dc|o
+Refugio|ap||||||1fm|1rt|mo

@@ -1,0 +1,14 @@
+@cz_novapec|48.6|13.8|cz|Nová Pec
+Chalupa pod jasanem|mh||2|20|38462||1dl|115|o
+Biofarma Slunečná|mh||||||1pg|1a4|o
+Hvozd|mh||||||1gz|15i|o
+Mauritz|mh||||||1ii|190|o
+Penzion ADÉLA|mh||||||1fg|17r|o
+Penzion Alma|mh|||19|38462||1ha|15b|o
+Penzion Klápa|mh||||||1a1|10v|o
+Penzion U Zárubů|mh||||||1gv|156|o
+Petrklíč|mh||||||1if|19f|o
+Wellness hotel Marlin|h|3|||||1gg|163|o
+Apartmány Nové Chalupy|ap||||||1gy|156|mo
+Chalupa EDEN|ch||||||1fh|18c|mo
+Nova Lake Resort|ap||||||1fr|188|mo

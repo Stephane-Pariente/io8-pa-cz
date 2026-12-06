@@ -1,0 +1,7 @@
+@cz_dolnimalaupa|50.6|15.7|cz|Dolní Malá Úpa
+Hotel Garni Spálený Mlýn|h||||||tk|te|o
+Modrá hvězda|mh|||23|||tf|tl|o
+Pension Pavlovka|h||||||tt|ss|o
+Pension Rusalka|mh|||45|54227||u9|u5|o
+Pension U Mlýna|mh|||24|54227||tq|tk|o
+Penzion Modrá hvězda|h||||||tf|tk|o

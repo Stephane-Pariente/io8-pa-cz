@@ -1,0 +1,6 @@
+@cz_hodonice|48.6|16.0|cz|Hodonice
+Malovaná chalupa|mh||3|U Kostela 18|67125||1tj|1ao|o
+U Hříbků|mh||2||||1by|2cr|o
+Penzion Podzámčí|mh||||||17b|1t7|o
+Penzion Čimera|mh|||Zahradní 421|67125||1tm|1au|o
+ubytovani-dyjakovice|ap||||||1ba|2bc|mo

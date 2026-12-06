@@ -1,0 +1,22 @@
+@cz_lipovalazne|50.1|16.9|cz|Lipová-lázně
+Villa Grohmann|h||15||||z6|1w7|o
+Penzion Bobrovník|mh||9||||xg|23e|o
+Apartmán Muller|mh||||||zc|1zy|o
+Chalupa Johann|mh|||425|79061||z0|1oc|o
+Chata Jesanka|mh||||||wv|22w|o
+Hotel Romantik|h||||||zt|1ws|o
+Hotýlek U Kance|mh||||||z5|1o0|o
+Na Rychtě|mh||||||zt|1xg|o
+Pension Náš Palác|mh||||||xg|236|o
+Penzion FaunaPark|mh||||||ym|1mx|o
+Penzion Pavel|mh||||||z7|1ve|o
+Penzion Satek|mh|||Lipová-lázně 292|79061||zn|1xi|o
+Penzion U lázní|mh||||||zt|1x2|o
+Penzion Vanessa|mh||||||ze|1px|o
+Poutník|ah||||||zs|1vv|o
+U Ztraceného potoka|mh||||||1dn|1j0|o
+Wellness hotel Helios|h||||||yu|1of|o
+Apartmá Domeček|ap||||||z4|1tm|mo
+Apartmány Růženka|ap||||||zt|1x6|mo
+Chata Smrčník|ch||||||12t|1sh|mo
+Chatová osada Bobrovník|ch||||||x6|239|mo
